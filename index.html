@@ -359,8 +359,8 @@ table.pred th{color:var(--faint);font-weight:600;font-size:12px;text-transform:u
 const DATA = {
  "edition": 26,
  "builtOn": "2026-11-30",
- "transcripts": 491,
- "voices": 306,
+ "transcripts": 495,
+ "voices": 310,
  "lastBatchLabel": "Edition 026 - the TOO-BIG-TO-FAIL edition (T389-T416, 25 sources): Nvidia brought Huang back with Washington in the room, stocks bounced hard from a washout while credit and the new AI stocks lagged, and the glut-versus-shortage fight opened",
  "lastBatchRange": "T389-T416",
  "newSinceLast": {
@@ -21609,6 +21609,182 @@ const DATA = {
     "ANTHROPIC": 1
    },
    "added": "2026-12-16"
+  },
+  {
+   "id": "T503",
+   "title": "Andy Jassy (All-In, with David Friedberg) - AWS heads for $1T, 2027 capex rises again, and open models must stay legal",
+   "date": "2026-12-16",
+   "type": "CEO interview - REPEAT house (All-In), REPEAT voice (Andy Jassy, Amazon)",
+   "bias": "Jassy runs Amazon and sells the cloud, chips, models and delivery service he praises. Friedberg is pro-market and did not press him. Heavy book-talk discount.",
+   "macro": "Jassy says AI demand still exceeds supply, with power, memory and chips as the limits. He sees the data-center buildout as a national need, on the scale of the 1950s highways. Local opposition and city labor rules are now real business costs.",
+   "message": "AWS runs at roughly $185B a year. Jassy expects about 40% growth in both 2027 and 2028. He sees AWS passing $1T in 10-20 years. AWS AI revenue is over $25B annualized, as of Q2. Backlog is roughly $580B. Capex is about $220B in 2026 and will be meaningfully higher in 2027. Servers break even in 2-3 years and last 5-6. Anthropic and OpenAI have both committed to multi-gigawatt, multi-year use of Trainium. About 80% of the Fortune 1000 use Bedrock. Jassy calls Amazon's Ergo the best open-weight model, at a lower price than closed rivals. He expects six to eight comparable Western models in about three years. He calls cyber attacks the most worrying near-term risk, since big companies can take months to deploy a fix. He says a proposed New York City law would push delivery operations out of the city.",
+   "opps": "Amazon, if growth holds near 40% and server spending pays back as described. Trainium's supply chain, with both top labs committed. Cyber and post-quantum security vendors, as old encryption gets replaced. Power suppliers, including nuclear.",
+   "risks": "Free cash flow stays weak while capex climbs. The margin and payback claims are Amazon's own. Two AI labs are very large customers, and he gave no share of backlog. An earlier ranking put Ergo second among open models, behind China's Kimi K3.1 Pro (T450). Data-center limits or copycat city labor laws could raise costs.",
+   "bottom": "Adds first-hand confirmation that Amazon will spend more in 2027, not less, which cuts against calls for hyperscaler capex cuts.",
+   "voice": "Andy Jassy (All-In)",
+   "house": "allin",
+   "book": true,
+   "themes": [
+    {
+     "id": "merchantsilicon",
+     "dir": 1
+    },
+    {
+     "id": "opensource",
+     "dir": 1
+    },
+    {
+     "id": "aicyber",
+     "dir": 1
+    },
+    {
+     "id": "backlash",
+     "dir": 0
+    }
+   ],
+   "tickers": {
+    "AMZN": 1,
+    "ANTHROPIC": 1,
+    "OPENAI": 1
+   },
+   "added": "2026-12-17"
+  },
+  {
+   "id": "T504",
+   "title": "Erik Bernhardsson, Modal (Odd Lots) - Neoclouds now want up to half the money up front, and there is no real GPU spot market",
+   "date": "2026-12-17",
+   "type": "Markets podcast - REPEAT house (Odd Lots), NEW guest (Erik Bernhardsson, Modal)",
+   "bias": "Bernhardsson rents GPUs wholesale and resells them, so scarce and messy supply helps him. He also gains if open models spread. One host is a customer.",
+   "macro": "Lenders are pulling back from neoclouds. Neoclouds are passing that funding gap to their customers. Citigroup sees AI companies raising even more in 2027 than the $1 trillion-plus of 2026, while free cash flow falls.",
+   "message": "Bernhardsson: Modal rents from about 30 neoclouds plus the big clouds. Deals often needed no prepayment two years ago; 30% was standard six months ago; now it is as much as 40-50%. Some startups pay about 2x for short SpaceX deals to avoid that. So part of the high short-term price reflects scarce cash, not extra demand. He has not found a true GPU spot market. Prices are up over 12 months but have eased in recent weeks. Chips once rented by Chinese labs in Southeast Asia are coming back to market. H100s fell to about $1.20 an hour and are now near $2. He counts about 300 neoclouds. Useful chip life now looks like 6-7 years. Modal's sandbox business, which runs AI-written code safely, is near $400M annualized.",
+   "opps": "Buyers with cash can pick up capacity in Southeast Asia now. SpaceX gains from demand for short deals. Safe places to run AI code are a fast-growing market. Older GPUs keep earning longer than lenders once assumed.",
+   "risks": "Rental indexes may overstate real demand. Customers could lose prepayments if a neocloud fails. Modal may buy its own GPUs, which would take business from neoclouds. He thinks the recent price easing is temporary. Weak neocloud security is a target for rogue AI agents, per a Sutskever post read by the host.",
+   "bottom": "Adds a large buyer's first-hand proof that neocloud credit stress is reaching customers, and a warning not to read GPU rent indexes as pure demand.",
+   "voice": "Odd Lots (Erik Bernhardsson)",
+   "house": "oddlots",
+   "book": true,
+   "themes": [
+    {
+     "id": "neocloudcredit",
+     "dir": 1
+    },
+    {
+     "id": "computeasset",
+     "dir": -1
+    },
+    {
+     "id": "stackexport",
+     "dir": 1
+    },
+    {
+     "id": "opensource",
+     "dir": 1
+    },
+    {
+     "id": "aicyber",
+     "dir": 1
+    }
+   ],
+   "tickers": {
+    "NVDA": 0,
+    "CRWV": 0,
+    "IREN": 0,
+    "ORCL": 0,
+    "SPCX": 1,
+    "GOOGL": 0,
+    "AMZN": 0,
+    "ANTHROPIC": 0
+   },
+   "added": "2026-12-17"
+  },
+  {
+   "id": "T505",
+   "title": "Prof G Markets (Elson with John Foley and Jonathan Kanter) - An early AI bust would hurt less, while regulators close in on big tech and AI labs",
+   "date": "2026-12-17",
+   "type": "Markets podcast - REPEAT house (Prof G), REPEAT guest (John Foley, FT Lex), NEW guest (Jonathan Kanter)",
+   "bias": "Elson is an open critic of Nvidia's leadership and a neocloud bear. Foley is a journalist with no disclosed positions. Kanter ran US antitrust enforcement and favors tougher rules.",
+   "macro": "The 2026 stock gains are almost gone, and Nvidia sets the mood. Money for new data centers is harder to find. After 25 years of light rules, regulators are moving on AI much sooner than they did on social media.",
+   "message": "The S&P 500 and Nasdaq are up only about 1% for 2026, and the Dow turned negative on December 15. Nvidia has lost about half its value, or $2.9T, since October. Foley: analyst forecasts have barely moved; faith in long-run pricing and demand has. Kalshi shows 55% odds that Huang is out by January 1, 2028. Anthropic is seeking $17B of debt to buy Nvidia chips. Nscale is struggling to fund a project for Anthropic. Foley says most AI spending so far came from big tech's own cash, so a burst now would do less damage than a later one. Google will pay $1B to settle FTC claims over Gemini and under-13s. Meta will limit teens to two hours a day from February. Four state attorneys general want a judge to halt training of new models at labs including OpenAI and Anthropic.",
+   "opps": "Big tech with large ad income can absorb an AI slowdown, in Foley's view. Vendors of AI testing, monitoring and audit gain if courts or states demand proof of safety.",
+   "risks": "Neoclouds could default if financing stays shut. Foley sees no obvious source of a 2027 recovery; staples and banks do not look cheap. The state lawsuit could slow model launches. Elson's case against Lutnick rests on press reports, and no charge has been brought. Foley notes that harsh hearings often fade without lasting effect.",
+   "bottom": "Adds a calm case that an AI bust would be painful but not systemic, and the first state lawsuit in our notes that seeks to stop model training.",
+   "voice": "Prof G Markets (Elson w/ John Foley)",
+   "house": "profg",
+   "book": false,
+   "themes": [
+    {
+     "id": "keyperson",
+     "dir": 1
+    },
+    {
+     "id": "neocloudcredit",
+     "dir": 1
+    },
+    {
+     "id": "airegulator",
+     "dir": 1
+    },
+    {
+     "id": "debt",
+     "dir": -1
+    },
+    {
+     "id": "circular",
+     "dir": 0
+    }
+   ],
+   "tickers": {
+    "NVDA": -1,
+    "CRWV": -1,
+    "NBIS": -1,
+    "IREN": -1,
+    "APLD": -1,
+    "OWL": -1,
+    "GOOGL": 0,
+    "META": 0,
+    "AMZN": 0,
+    "OPENAI": -1,
+    "ANTHROPIC": 0
+   },
+   "added": "2026-12-17"
+  },
+  {
+   "id": "T506",
+   "title": "11 a16z investors (Big Ideas 2027) - AI's next gains come from closing the loop between design and the real world",
+   "date": "2026-12-16",
+   "type": "VC podcast - REPEAT house (a16z), mostly NEW voices (Keil, Xu, Leão, Amble, Serafini, Wuollet, Steinman, de la Garza, Colby, Zhang); Lisha Li REPEAT",
+   "bias": "The speakers invest in the areas they describe. Diode and Etched are their own portfolio companies. Nobody argues the other side.",
+   "macro": "AI is strong at anything that is fully digital. The next gains need real-world testing in factories, labs and hospitals. Security becomes a basic cost of using AI.",
+   "message": "Keil: by the end of 2027 AI will fully handle turning a design file into machine instructions. Xu: Etched tests chips 24 hours a day in California and has cut months from the stage after design. Leão: Starlink's dish cost about $3,000 to make at first, with a goal of $500. Li: AI science improves once models learn from how scientists work, including failed tests. Amble: the test-and-repeat habit moves from coding to marketing, then finance and sales. Wuollet: brain tissue grown in a dish may first be used for drug testing. Steinman: one ultrasound technician could watch three rooms of robots; robot stitching could save 15-20 minutes per surgery. Colby: firms that run their own AI take on the safety problems labs face now. Zhang: break-in testing can now run all the time.",
+   "opps": "Hardware firms that own design, building and testing. Tools for agent identity, access and constant security testing. Robots for scans and stitching. Companies that record expert lab and surgery data.",
+   "risks": "The talk offers few numbers and no outside checks. Good designs often still cannot be built. Hospital robots mostly need a human operator. Reading and writing data to living tissue is unsolved. Extra security tools can add new ways in.",
+   "bottom": "Adds a map of where one big venture firm is looking in 2027, but little hard evidence, so it counts as a light vote.",
+   "voice": "a16z (Big Ideas 2027)",
+   "house": "a16z",
+   "book": true,
+   "themes": [
+    {
+     "id": "physical",
+     "dir": 1
+    },
+    {
+     "id": "assurance",
+     "dir": 1
+    },
+    {
+     "id": "digbio",
+     "dir": 1
+    },
+    {
+     "id": "agentic",
+     "dir": 1
+    }
+   ],
+   "tickers": {
+    "SPCX": 1,
+    "BOX": 0
+   },
+   "added": "2026-12-17"
   }
  ],
  "predictions": [
@@ -26574,27 +26750,27 @@ const DATA = {
   }
  ],
  "macro": {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "overnight": [
-   "Chip stocks are leading a rebound at Wednesday's open (9:31 AM ET): the chip index is up about 5%, the Nasdaq +0.9% to 23,313 and the S&P 500 +0.5% to 6,924. The Dow is down 0.2%.",
-   "Tuesday was rough. The Dow fell 1.6% to 47,714, its fifth straight loss. The S&P 500 lost 1.3% to 6,893 and the Nasdaq 0.9%. The Dow and Nasdaq ended the day down for 2026.",
-   "China says Trump told Xi at Tuesday's dinner that the US is willing to export more chips to China. The White House has not given its own account. No extension of the trade truce was announced, and it runs out January 10.",
-   "The House blocked the defense bill again, 212-216. The new AI-chip export limits inside it are stalled, with Congress about to leave for the holidays.",
-   "November retail sales were flat, as expected, because gasoline got cheaper. The core measure that feeds into GDP rose 0.7%, against 0.4% expected. Shoppers are still spending.",
-   "New York Fed President Williams said more rate hikes will likely be needed next year. Goldman Sachs now expects the next hike in January instead of March.",
-   "Jabil, which builds AI servers, beat forecasts and raised its full-year outlook to $50.4B of revenue, about $27.6B of it from AI. The stock jumped about 22%.",
-   "Nvidia hit a 2026 low on Tuesday at $119.22 (-3.6%), then rose about 3% at the open. New York's attorney general is investigating what its board knew about the CEO's relationships and a customer, Megaspeed.",
-   "Oracle will refund $13.3B that customers paid in advance, because of November's US rule on renting AI chips to Chinese-owned firms. The stock is up about 5% anyway, after a 10% gain Tuesday.",
-   "Two tankers were hit by drones near Basra, Iraq, and another was struck off Saudi Arabia. An Iranian officer threatened strikes on US ships enforcing the blockade. Brent rose about 1% to $83.90.",
-   "Bitcoin slipped to about $43,500. Bitcoin funds lost $251M on Tuesday, a fourth straight day of withdrawals that adds up to $778M."
+   "Stocks are jumping for a second day. At about 10:00 AM ET Thursday the S&P 500 is up 2.1% to 7,118, the Nasdaq 2.8% to 24,116 and the Dow 1.1% to 48,448. The chip index is up 5.7%.",
+   "Wednesday was already strong. The S&P 500 rose 1.2% to 6,974, the Nasdaq 1.5% and the chip index 6%. The Dow ended a five-day losing streak.",
+   "Nvidia is up about 8% to near $134. Anthropic is in early talks to borrow about $17B to buy its chips, per Bloomberg. Nvidia would guarantee up to 25% of what the chips are worth later.",
+   "Commerce Secretary Lutnick is testifying to the Senate about Nvidia chips reaching China. He agreed to hand over his messages with Jensen Huang. He made no new promise on export licenses in the coverage we could read.",
+   "The Bank of England surprised markets by holding its rate at 4% in a 5-4 vote. Traders had seen a better than 80% chance of a hike. The European Central Bank raised its rate to 2.75%, as expected.",
+   "New jobless claims fell to 181,000, below the 194,000-195,000 expected. The 10-year Treasury yield rose to about 4.98%, up from 4.90% on Wednesday.",
+   "Housing is getting worse. November housing starts fell 7.1% to a 1.19M pace, below forecasts. Homebuilder confidence slipped to 24, the lowest since 2012. Lennar's profit fell 97%.",
+   "Brent crude rose 3.6% on Wednesday to $86.18 and is near $87 today. Iran's Revolutionary Guards said four tankers were on fire in the Strait of Hormuz and declared a new phase of control there.",
+   "The defense bill failed in the House a third time, 205-216. The AI-chip export limits inside it are very unlikely to pass this year.",
+   "Apple will buy about $8.5B of US-made memory from Micron, with deliveries from 2028. Micron rose 7.9% Wednesday and reports earnings tonight.",
+   "Bitcoin bounced to about $45,900 after touching $42,450 Wednesday evening. Bitcoin funds still lost $282M on Wednesday, a fifth straight day and $1.06B in total."
   ],
   "drivers": [
    {
     "id": "geo",
     "name": "War & geopolitics",
     "status": "elevated",
-    "metric": "Trump-Xi dinner Dec 15: no truce extension, deadline Jan 10; China says Trump offered more chip exports; two tankers hit by drones near Basra and one by a projectile off Saudi Arabia on Dec 16; Iran says its forces have orders to break the US blockade; the Houthis claim strikes on Saudi energy sites, not confirmed by Riyadh",
-    "changed": "Trade tension eased in tone, not on paper. The Gulf got more dangerous: attacks moved into Iraqi waters and Iran is threatening US ships directly.",
+    "metric": "Iran's Guards said Dec 16 that four tankers were on fire in the Strait of Hormuz and declared a new phase of control over shipping; attacks now stretch from Iraq and Saudi Arabia to Djibouti; US-China trade truce still ends Jan 10 with no extension; China says Trump offered more chip exports, and Treasury Secretary Bessent says the H200 is the top chip the US will sell China for now",
+    "changed": "Attacks on ships spread across a wider area. The US-China tone is still friendlier than last week, but nothing is signed.",
     "themes": [
      "energy",
      "taiwan",
@@ -26604,9 +26780,9 @@ const DATA = {
    {
     "id": "energy",
     "name": "Oil & energy",
-    "status": "watch",
-    "metric": "Brent ~$83.90 (+0.8%), WTI ~$77.95 (+2.5%) early Dec 16; Brent settled at $83.17 on Dec 15, near a four-month low; Gulf exports are holding up despite the attacks; forecasters still see a 2027 surplus",
-    "changed": "Oil bounced on the new tanker attacks but stays close to its low. Traders still care more about next year's extra supply.",
+    "status": "elevated",
+    "metric": "Brent ~$87 (+1%) after settling at $86.18 on Dec 16 (+3.6%); WTI ~$80.50 (+2.8%); US crude stockpiles fell for the first time in six weeks; OPEC rejects forecasts of a 2027 surplus",
+    "changed": "Raised from watch to elevated. Oil has jumped from Monday and Tuesday's four-month low in two days. Gulf shipments have held up so far, so this is mostly fear of a cutoff.",
     "themes": [
      "energy",
      "batteries",
@@ -26617,8 +26793,8 @@ const DATA = {
     "id": "rates",
     "name": "Rates, Fed & Treasury",
     "status": "elevated",
-    "metric": "Fed funds 4.00-4.25%; Jan hike odds ~80-82% before the retail report; 10y 4.87%, 30y 5.28%, both up from Tuesday; 2y ~4.69% Tuesday; core retail sales +0.7% (0.4% expected); Williams: more hikes likely next year; ECB (hike expected) and BoE (hike odds cut to ~74% after weak UK data) decide Dec 17, BoJ (hike expected) Dec 18",
-    "changed": "Strong core spending and Williams both point to a January hike. Goldman moved its call up to January and thinks it will be the last one.",
+    "metric": "Fed funds 4.00-4.25%; Jan hike odds ~80-83%; 10y ~4.98%, 30y ~5.37%, 2y ~4.75%; BoE held at 4% (5-4) against >80% odds of a hike; ECB raised to 2.75%, its third hike this year; BoJ decides tonight (hike to 1.50% expected)",
+    "changed": "Central banks are starting to split. The UK paused and Lagarde called inflation risks more balanced, while US yields are heading back toward 5% on strong job data.",
     "themes": [
      "ratesmacro",
      "everythingtrade",
@@ -26630,8 +26806,8 @@ const DATA = {
     "id": "credit",
     "name": "Credit",
     "status": "elevated",
-    "metric": "CRWV default insurance costs 12.94 points a year (+1.23 in a week) vs 3.76 for ORCL (-0.25); Nvidia is reported to be the lender behind ORCL's $15.7B equipment loan at 5.5%; ORCL owes $13.3B in customer refunds, $6.5B of it within a year; CRWV stock ~$44 (+6.5%)",
-    "changed": "The gap is widening. Credit worries eased for the large AI names and grew for CoreWeave. Chip sellers are now lending to their own customers.",
+    "metric": "Anthropic in early talks for ~$17B of chip debt, the first use of Nvidia's $500B financing plan; CRWV ~$52 (+9.6%) after +14% on Dec 16; CRWV default insurance cost about 13 points a year on Dec 15 vs 3.74 for ORCL; OpenAI has struggled to fill a round of up to $20B at a $1.25T value",
+    "changed": "Wall Street may be ready to lend again for AI chips, but only with Nvidia sharing the risk. CoreWeave's stock is rebounding; we found no newer reading on its default insurance.",
     "themes": [
      "debt",
      "computeasset",
@@ -26645,9 +26821,9 @@ const DATA = {
    {
     "id": "policy",
     "name": "Elections & policy",
-    "status": "watch",
-    "metric": "The defense bill's procedural vote failed 212-216 on Dec 15, after 197-224 on Dec 10; the Senate is due to leave around Dec 18; Commerce Secretary Lutnick testifies on chip exports Dec 17 at 9:00 ET; Trump rejected global AI rules at the G20; Anthropic asked for mandatory AI safety testing",
-    "changed": "New chip export limits from Congress look unlikely this year. The November Commerce rule is already biting, as Oracle's refunds show.",
+    "status": "elevated",
+    "metric": "Lutnick hearing under way Dec 17; House rejected the defense bill 205-216 on Dec 16, its third defeat; four states sued US and Chinese AI companies over risky new models; Google will pay $1B to settle FTC claims over Gemini and children",
+    "changed": "Raised from watch to elevated. New chip limits from Congress look dead for this year. Pressure is moving to hearings, states and the courts.",
     "themes": [
      "regulation",
      "backlash",
@@ -26659,8 +26835,8 @@ const DATA = {
     "id": "aimacro",
     "name": "AI macro",
     "status": "elevated",
-    "metric": "NVDA ~$123 (+3%) after a $119.22 close; SOX ~9,290 (+5%); JBL ~$289 (+22%) on a raised AI outlook; MU ~$793 (+6.7%) before its Dec 17 report; ORCL ~$113 (+5%); ANT ~$133 (+2.7%) after passing its first lockup release; STM +8% on an optical-chip deal with Amazon",
-    "changed": "Jabil's outlook says AI hardware orders are still growing. The rebound is broad in chips, but Micron on Thursday night is the bigger test.",
+    "metric": "NVDA ~$134 (+8.5%) after a $119.22 close on Dec 15; SOX ~9,903 (+5.7%) after +6.0%; MU ~$824 (+2.8%) before tonight's report (consensus ~$38.38 EPS on ~$62.2B revenue); ORCL ~$119 (+5.9%); ANT ~$134 (+1.7%); Amazon's CEO says 2027 capex will be meaningfully above this year's ~$220B",
+    "changed": "The rebound got broader and faster. The fuel is new chip financing, hopes of sales to China and Jabil's outlook. Micron tonight tests whether demand backs it up.",
     "themes": [
      "capex",
      "paybackmath",
@@ -26675,8 +26851,8 @@ const DATA = {
     "id": "labor",
     "name": "Labor & consumer",
     "status": "watch",
-    "metric": "Nov retail sales flat, control group +0.7% vs 0.4% expected, sales up 6.2% from a year ago; gas station sales -5.3%; Nov industrial output -0.1% (+0.1% expected), factory output -0.2%; weekly jobless claims 193K, next report Dec 17; Nike reports Dec 17",
-    "changed": "Shoppers look solid once cheaper gasoline is set aside. Factories are softer. That mix keeps the Fed focused on inflation.",
+    "metric": "Jobless claims 181K vs ~195K expected; Nov housing starts 1.19M (-7.1%) vs 1.26M expected; homebuilder index 24, lowest since 2012; Lennar EPS $0.79 vs $1.43 and 2027 deliveries guided down to ~70,000; Philly Fed index 2.3 vs ~12 expected; flash composite PMI 51.3 from 53.7, a nine-month low; Accenture beat with $21.5B of bookings",
+    "changed": "The split is getting sharper. Few people are losing jobs, but housing is sinking and business surveys are slowing.",
     "themes": [
      "adoption",
      "macro",
@@ -26687,8 +26863,8 @@ const DATA = {
     "id": "crypto",
     "name": "Crypto",
     "status": "elevated",
-    "metric": "BTC ~$43,500 (-1.6%) and ETH ~$1,347 (-2.4%) early Dec 16; SOL ~$55; bitcoin funds -$251M on Dec 15, four straight days and -$778M in total; ether funds +$14M; dollar index ~106.3 (+0.6%)",
-    "changed": "Bitcoin did not join the rebound in chip stocks. The four days of withdrawals erased almost all of the inflows from Dec 7-9.",
+    "metric": "BTC ~$45,900 (+4.4%), ETH ~$1,478 (+8.8%), SOL ~$57.70 (+6.5%); BTC low of $42,450 on Dec 16; bitcoin funds -$282M on Dec 16 and -$1.06B over five days; dollar index ~106.4, down slightly from a 21-month high",
+    "changed": "Crypto joined the rebound today. Money is still leaving the funds, so the bounce is not yet backed by fund buyers.",
     "themes": [
      "crypto",
      "trustlayer",
@@ -26697,104 +26873,34 @@ const DATA = {
    }
   ],
   "sources": [
-   "https://www.fxstreet.com/analysis/pmis-disappoint-202612161036",
-   "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html",
-   "https://whyitmoved.substack.com/p/dow-drops-786-points-and-erases-its",
-   "https://cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-   "https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner",
-   "https://qz.com/trump-xi-dinner-export-more-chips-china-121626",
-   "https://www.stripes.com/theaters/us/2026-12-15/house-procedural-vote-defense-bill-fails-23770812.html",
-   "https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-as-expected-5090182",
-   "https://abcnews.com/US/wireStory/retail-sales-flatten-november-october-shoppers-spent-gas-138970349",
-   "https://www.roic.ai/news/us-industrial-production-slips-01-in-november-missing-forecasts-12-16-2026",
-   "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "https://whbl.com/2026/12/15/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks/",
-   "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590",
-   "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-First-Quarter-Results/default.aspx",
-   "https://www.investing.com/news/stock-market-news/how-nvidia-ceo-jensen-huang-got-entangled-in-china-chip-and-spy-scandal-5089594",
-   "https://www.techi.com/oracle-refund-customer-prepayments-us-chip-rule-10-q/",
-   "https://huggingnews.com/earnings/oracle-purchase-commitments-jump-82percent-to-622b-as-chip-curbs-force-1-a22aebad",
-   "https://www.newsminimalist.com/articles/coreweave-credit-risk-diverges-from-ai-peers-as-cds-spread-hits-1294-bps-cc9a52ae",
-   "https://www.iranintl.com/en/liveblog/202612126297",
-   "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
-   "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
-   "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
-   "https://stocknow.ai/en/breaking-news/uz6aov96x5n74o3ks9rtjj45/daily-us-equity-opening-news-16th-december-2026",
-   "https://www.tokenpost.com/news/investing/76519"
+   "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "https://www.zacks.com/stock/news/3046878/stock-market-news-for-dec-17-2026",
+   "https://www.techflowpost.com/en-US/article/36241/us-stocks-dec-17-chip-stocks-rebound-sox-up-6-micron-apple-deal",
+   "https://finance.yahoo.com/technology/ai/articles/anthropics-17b-chip-deal-takes-134609097.html",
+   "https://tickeron.com/blogs/why-is-nvidia-corporation-nvda-stock-up-7-81-today-66794/",
+   "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+   "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "https://qz.com/bank-england-holds-rate-ecb-raises-121726",
+   "https://unbiasedheadlines.com/article/ecb-raises-deposit-rate-to-275-while-bank-of-england-holds-at-4-on-a-5-4-vote",
+   "https://d2233.cms.socastsrm.com/2026/12/17/dollar-retreats-from-21-month-peak-ahead-of-central-bank-decisions/",
+   "https://cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+   "https://mlq.ai/news/us-jobless-claims-fall-to-181000-again-as-philly-fed-index-slips-to-23/",
+   "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+   "https://que.com/lennars-profit-fell-97-to-14-million-builder-confidence-just-hit-its-lowest-since-2012/",
+   "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/",
+   "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-09e",
+   "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12",
+   "https://www.financialmarkets.com/article/iran-declared-a-new-phase-of-control-in-hormuz-brent-extended-its-rebound-overni",
+   "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/",
+   "https://en.protothema.gr/2026/12/17/oil-brent-rises-to-88-as-tanker-attacks-in-the-persian-gulf-fuel-concerns/",
+   "https://political.org/2026/12/16/house-rejects-1-15-trillion-defense-bill-205-216-for-a-third-time-putting-65-year-ndaa-streak-at-risk/",
+   "https://fortune.com/2026/12/17/ceos-saying-si-washington-ai-everywhere-else",
+   "https://en.oninvest.com/article/protection-against-defaults-by-it-giants-has-become-cheaper-thanks-to-oracle-coreweave-was-not-affected-by-this",
+   "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/",
+   "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
   ]
  },
  "calendar": [
-  {
-   "date": "2026-11-16",
-   "time": "",
-   "cat": "policy",
-   "event": "Commerce tightens AI-chip export rules: licenses for shipments to Malaysia, Thailand, Indonesia, Singapore and Brazil (closes remote-rental loophole)",
-   "tickers": [
-    "NVDA",
-    "AMD"
-   ],
-   "themes": [
-    "stackexport",
-    "keyperson"
-   ],
-   "imp": "high",
-   "confirmed": true,
-   "result": "Announced; S&P -1.9%, Nasdaq -2.5%, NVDA -4.1% to $156.14",
-   "src": "https://eurasiabusinessnews.com/2026/11/17/stock-market-today-nasdaq-slides-2-5-as-nvidia-turmoil-and-chip-restrictions-hit-tech/"
-  },
-  {
-   "date": "2026-11-16",
-   "time": "",
-   "cat": "markets",
-   "event": "Market close (third straight loss)",
-   "tickers": [],
-   "themes": [],
-   "imp": "med",
-   "confirmed": true,
-   "result": "S&P 7,417 (-1.9%), Nasdaq 24,510 (-2.5%), Dow 51,608 (-1.4%); VIX 22.9; Brent $92.44 (-3.6%); 10y ~5.12%",
-   "src": "https://cappnotes.substack.com/p/closing-look-monday-november-16-2026"
-  },
-  {
-   "date": "2026-11-16",
-   "time": "10:00 ET",
-   "cat": "fed",
-   "event": "Fed Governor Barr speaks",
-   "tickers": [],
-   "themes": [
-    "ratesmacro"
-   ],
-   "imp": "med",
-   "confirmed": true,
-   "src": "https://www.tradingkey.com/analysis/stocks/us-stocks/262307008-us-nvda-nasdaq-futures-nvidia-jensen-huang-anthropic-ipo-tradingkey",
-   "result": "No market-moving remarks reported"
-  },
-  {
-   "date": "2026-11-16",
-   "time": "12:00 ET",
-   "cat": "fed",
-   "event": "Fed Chair Warsh speaks (first remarks since hot October CPI)",
-   "tickers": [],
-   "themes": [
-    "ratesmacro",
-    "fedrisk"
-   ],
-   "imp": "high",
-   "confirmed": true,
-   "src": "https://hawksmoorcapital.substack.com/p/daily-standup-nov-16",
-   "result": "Spoke on AI's economic impact (staff scenarios incl. job losses); no rate guidance"
-  },
-  {
-   "date": "2026-11-16",
-   "time": "8:30 ET",
-   "cat": "data",
-   "event": "Empire State manufacturing survey, November (consensus 19, prior 25.5)",
-   "tickers": [],
-   "themes": [],
-   "imp": "med",
-   "confirmed": true,
-   "src": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-16-dow-sp-500-nasdaq-nvidia-oil-091631084.html",
-   "result": "Fell to 7.8 vs 16.7 est. (prior 25.5); employment 18.1, best since Jun 2022; prices paid eased to 45.9"
-  },
   {
    "date": "2026-11-17",
    "time": "",
@@ -28929,7 +29035,8 @@ const DATA = {
    "event": "S&P Global flash PMIs, December",
    "imp": "med",
    "confirmed": true,
-   "src": "https://www.economies.com/investing/stocks/stock-market-this-week-oracle-ecb-ppi-14-18-dec-2026-223"
+   "src": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-wednesday-09e",
+   "result": "Composite 51.3 from 53.7, a nine-month low; factory output shrank (49.2) for the first time since May 2025"
   },
   {
    "date": "2026-12-16",
@@ -28958,7 +29065,8 @@ const DATA = {
    "themes": [],
    "imp": "med",
    "confirmed": true,
-   "src": "https://kalkine.com/news/earnings/what-will-lennar-corporation-nyselen-say-about-housing-on-wednesday-with-a-65-move-priced-in"
+   "src": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/",
+   "result": "Missed: adj. EPS $0.79 vs $1.43 est.; profit down 97% to $14M; plans about 70,000 deliveries in 2027, down from 77,670; stock fell after hours"
   },
   {
    "date": "2026-12-16",
@@ -28969,7 +29077,47 @@ const DATA = {
    "themes": [],
    "imp": "med",
    "confirmed": true,
-   "src": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+   "src": "https://que.com/lennars-profit-fell-97-to-14-million-builder-confidence-just-hit-its-lowest-since-2012/",
+   "result": "24, down a point; the lowest since April 2012"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "",
+   "cat": "markets",
+   "event": "Market close",
+   "tickers": [
+    "NVDA",
+    "MU",
+    "AMD",
+    "CRWV",
+    "JBL"
+   ],
+   "themes": [
+    "semiscyc",
+    "memory",
+    "ratesmacro"
+   ],
+   "imp": "med",
+   "confirmed": true,
+   "src": "https://www.techflowpost.com/en-US/article/36241/us-stocks-dec-17-chip-stocks-rebound-sox-up-6-micron-apple-deal",
+   "result": "S&P 500 6,974.08 (+1.17%); Nasdaq 23,448.50 (+1.48%); Dow 47,916.42 (+0.43%, ended a five-day slide); SOX +6.0%; NVDA $123.28 (+3.4%); MU +7.9%; CRWV +14%; Brent $86.18 (+3.6%)"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "",
+   "cat": "policy",
+   "event": "House votes a third time on the defense bill (NDAA), under fast-track rules",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [
+    "stackexport",
+    "regulation"
+   ],
+   "imp": "med",
+   "confirmed": true,
+   "src": "https://political.org/2026/12/16/house-rejects-1-15-trillion-defense-bill-205-216-for-a-third-time-putting-65-year-ndaa-streak-at-risk/",
+   "result": "Rejected 205-216 (two-thirds needed); the AI-chip export limits in it are very unlikely this year; the Senate is still working on its own version"
   },
   {
    "time": "8:15 ET",
@@ -28982,7 +29130,8 @@ const DATA = {
    "date": "2026-12-17",
    "cat": "geo",
    "event": "ECB policy decision (hike to 2.75% expected by all 73 economists in a Reuters poll)",
-   "src": "https://babypips.com/news/headline-boe-ecb-boj-decide-three-hikes-fed-edge-2026-12-14"
+   "src": "https://unbiasedheadlines.com/article/ecb-raises-deposit-rate-to-275-while-bank-of-england-holds-at-4-on-a-5-4-vote",
+   "result": "Raised 0.25 point to 2.75%, the third hike of 2026; Lagarde called upside inflation risks more balanced"
   },
   {
    "date": "2026-12-17",
@@ -29009,7 +29158,8 @@ const DATA = {
    "themes": [],
    "imp": "med",
    "confirmed": true,
-   "src": "https://www.financecalendar.com/weekly-jobless-claims/"
+   "src": "https://mlq.ai/news/us-jobless-claims-fall-to-181000-again-as-philly-fed-index-slips-to-23/",
+   "result": "181K vs about 195K est. (prior week revised to 195K)"
   },
   {
    "date": "2026-12-17",
@@ -29028,7 +29178,7 @@ const DATA = {
    "date": "2026-12-17",
    "time": "AMC",
    "cat": "earnings",
-   "event": "Micron FQ1 2027 results; call 4:30 ET (consensus about $38.28 EPS on about $62B revenue)",
+   "event": "Micron FQ1 2027 results; call 4:30 ET (consensus about $38.38 EPS on about $62.2B revenue)",
    "tickers": [
     "MU"
    ],
@@ -29050,7 +29200,8 @@ const DATA = {
    "event": "Bank of England policy decision (hike to 4.25% expected)",
    "imp": "med",
    "confirmed": true,
-   "src": "https://babypips.com/news/headline-boe-ecb-boj-decide-three-hikes-fed-edge-2026-12-14"
+   "src": "https://qz.com/bank-england-holds-rate-ecb-raises-121726",
+   "result": "Surprise hold at 4% in a 5-4 vote; markets had priced better than 80% odds of a hike; February hike still possible"
   },
   {
    "tickers": [],
@@ -29061,7 +29212,8 @@ const DATA = {
    "event": "November housing starts and building permits",
    "imp": "med",
    "confirmed": true,
-   "src": "https://www.moomoo.com/community/feed/what-to-expect-in-the-week-ahead-anthropic-lockup-expiry-117777713594374"
+   "src": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+   "result": "Starts fell 7.1% to a 1.191M pace vs 1.255M est."
   },
   {
    "tickers": [
@@ -29074,7 +29226,8 @@ const DATA = {
    "event": "Accenture FQ1 2027 results",
    "imp": "med",
    "confirmed": true,
-   "src": "https://uk.investing.com/news/stock-market-news/key-earnings-reports-for-the-week-of-dec-1418-2026-93CH-5035810"
+   "src": "https://finance.yahoo.com/markets/stocks/articles/accenture-tops-q1-estimates-shares-121415708.html",
+   "result": "Beat: revenue $19.44B (+4%), EPS $4.06, bookings $21.5B; full-year outlook kept"
   },
   {
    "date": "2026-12-17",
@@ -29098,7 +29251,19 @@ const DATA = {
    "themes": [],
    "imp": "med",
    "confirmed": true,
-   "src": "https://finance.yahoo.com/economy/policy/articles/u-economic-data-fed-speakers-211136902.html"
+   "src": "https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/mbos-2026-12",
+   "result": "2.3 vs about 12 est. (6.3 in Nov), a fourth straight drop; new orders jumped to 21.5; prices received halved to 23.2"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "10:00 ET",
+   "cat": "data",
+   "event": "Pending home sales, November (forecast +0.5%, prior -4.7%)",
+   "tickers": [],
+   "themes": [],
+   "imp": "med",
+   "confirmed": true,
+   "src": "https://www.almfirst.com/resources/beyond-the-headlines/december-14-2026-headlines"
   },
   {
    "date": "2026-12-18",
@@ -29504,22 +29669,6 @@ const DATA = {
   },
   {
    "date": "2027-01-14",
-   "time": "",
-   "cat": "earnings",
-   "event": "TSMC Q4 2026 results (typical mid-January timing; not confirmed)",
-   "tickers": [
-    "TSM"
-   ],
-   "themes": [
-    "taiwan",
-    "capex"
-   ],
-   "imp": "med",
-   "confirmed": false,
-   "src": "https://days.to/tsmc-earnings/q4-2026"
-  },
-  {
-   "date": "2027-01-14",
    "time": "8:30 ET",
    "cat": "data",
    "event": "December PPI",
@@ -29620,6 +29769,22 @@ const DATA = {
   },
   {
    "date": "2027-01-21",
+   "time": "",
+   "cat": "earnings",
+   "event": "TSMC Q4 2026 results, around 1:00 AM ET (expected; not yet on TSMC's calendar)",
+   "tickers": [
+    "TSM"
+   ],
+   "themes": [
+    "taiwan",
+    "capex"
+   ],
+   "imp": "med",
+   "confirmed": false,
+   "src": "https://www.cmelitegroup.com/knowledge-hub/tsmc-earnings-date/?cmeg_geo=tt"
+  },
+  {
+   "date": "2027-01-21",
    "time": "AMC",
    "cat": "earnings",
    "event": "Netflix Q4 2026 results",
@@ -29675,12 +29840,42 @@ const DATA = {
    "imp": "med",
    "confirmed": false,
    "src": "https://siliconanalysts.com/earnings"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "AMC",
+   "cat": "earnings",
+   "event": "Tesla Q4 2026 results (estimated date; not company-confirmed)",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [
+    "physical"
+   ],
+   "imp": "med",
+   "confirmed": false,
+   "src": "https://www.wallstreethorizon.com/tesla-earnings-calendar"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "AMC",
+   "cat": "earnings",
+   "event": "Meta Q4 2026 results (estimated date; not company-confirmed)",
+   "tickers": [
+    "META"
+   ],
+   "themes": [
+    "capex"
+   ],
+   "imp": "med",
+   "confirmed": false,
+   "src": "https://days.to/when-is/tesla-earnings"
   }
  ],
- "calendarAsOf": "2026-12-16",
+ "calendarAsOf": "2026-12-17",
  "watch": {
-  "asOf": "2026-12-16",
-  "pricesAsOf": "2026-12-16",
+  "asOf": "2026-12-17",
+  "pricesAsOf": "2026-12-17",
   "rules": {
    "half": 90,
    "active": 30,
@@ -29702,77 +29897,77 @@ const DATA = {
     {
      "bench": "SPY",
      "name": "S&P 500 (SPY)",
-     "r": -0.0657
+     "r": -0.0301
     },
     {
      "bench": "QQQ",
      "name": "Nasdaq-100 (QQQ)",
-     "r": -0.041
+     "r": -0.0002
     },
     {
      "bench": "SMH",
      "name": "Semiconductors (SMH)",
-     "r": -0.0713
+     "r": -0.0106
     },
     {
      "bench": "IGV",
      "name": "Software (IGV)",
-     "r": -0.0138
+     "r": 0.039
     },
     {
      "bench": "XLV",
      "name": "Health care (XLV)",
-     "r": -0.0728
+     "r": -0.0485
     },
     {
      "bench": "XLF",
      "name": "Financials (XLF)",
-     "r": -0.0952
+     "r": -0.0595
     },
     {
      "bench": "BTC-USD",
      "name": "Bitcoin",
-     "r": -0.3287
+     "r": -0.292
     },
     {
      "bench": "AGG",
      "name": "US bonds (AGG)",
-     "r": 0.0123
+     "r": 0.006
     },
     {
      "bench": "XLP",
      "name": "XLP",
-     "r": -0.0604
+     "r": -0.0424
     },
     {
      "bench": "XLK",
      "name": "XLK",
-     "r": -0.0549
+     "r": -0.0072
     },
     {
      "bench": "XLI",
      "name": "Industrials (XLI)",
-     "r": -0.0368
+     "r": -0.0128
     },
     {
      "bench": "XLY",
      "name": "Consumer discretionary (XLY)",
-     "r": -0.0461
+     "r": -0.0188
     },
     {
      "bench": "XLU",
      "name": "Utilities (XLU)",
-     "r": -0.0539
+     "r": -0.0214
     },
     {
      "bench": "GLD",
      "name": "Gold (GLD)",
-     "r": -0.0533
+     "r": -0.0475
     },
     {
      "bench": "SLV",
      "name": "Silver (SLV)",
-     "r": -0.1032
+     "r": -0.084
     }
    ]
   },
@@ -29787,8 +29982,8 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 50.13,
-    "lastMention": "2026-12-16",
+    "score": 49.77,
+    "lastMention": "2026-12-17",
     "quietDays": 0,
     "fadingSince": null,
     "fadeReason": null,
@@ -29815,8 +30010,20 @@ const DATA = {
      }
     ],
     "houses": 72,
-    "mentionCount": 249,
+    "mentionCount": 251,
     "mentions": [
+     {
+      "id": "T504",
+      "date": "2026-12-17",
+      "who": "Odd Lots (Erik Bernhardsson)",
+      "s": 0
+     },
+     {
+      "id": "T505",
+      "date": "2026-12-17",
+      "who": "Prof G Markets (Elson w/ John Foley)",
+      "s": -1
+     },
      {
       "id": "T498",
       "date": "2026-12-16",
@@ -29852,21 +30059,9 @@ const DATA = {
       "date": "2026-12-14",
       "who": "Prof G Markets (Galloway, Elson)",
       "s": -1
-     },
-     {
-      "id": "T491",
-      "date": "2026-12-14",
-      "who": "The Compound (Nick Colas, Jessica Rabe)",
-      "s": 0
-     },
-     {
-      "id": "T492",
-      "date": "2026-12-14",
-      "who": "Pomp (Clement Delangue)",
-      "s": 1
      }
     ],
-    "lean": -5,
+    "lean": -6,
     "leanFlag": "",
     "history": [
      {
@@ -29934,33 +30129,33 @@ const DATA = {
      "sincePx": 203.28,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 123.01,
-     "lastDate": "2026-12-16",
+     "last": 133.338,
+     "lastDate": "2026-12-17",
      "benchSince": 558.83,
-     "benchLast": 428.98,
-     "r": -0.3949,
-     "rb": -0.2324,
-     "rel": -0.2117,
-     "days": 149,
+     "benchLast": 455.24,
+     "r": -0.3441,
+     "rb": -0.1854,
+     "rel": -0.1948,
+     "days": 150,
      "frozen": false,
      "addPx": 203.28,
      "g": {
       "from": "2026-12-15",
       "to": null,
-      "days": 1,
-      "r": 0.0318,
-      "rb": 0.0474,
-      "rel": -0.0149,
-      "adj": 0.0149,
+      "days": 2,
+      "r": 0.1184,
+      "rb": 0.1115,
+      "rel": 0.0062,
+      "adj": -0.0062,
       "graded": false,
-      "gradeIn": 89,
+      "gradeIn": 88,
       "stance": "bear"
      }
     },
     "stanceSince": "2026-12-15",
     "recent": {
-     "n": 93,
-     "share": 0.32
+     "n": 92,
+     "share": 0.31
     },
     "periods": [
      {
@@ -30016,9 +30211,9 @@ const DATA = {
     "bench": "QQQ",
     "benchName": "Nasdaq-100 (QQQ)",
     "status": "active",
-    "score": 42.32,
-    "lastMention": "2026-12-15",
-    "quietDays": 1,
+    "score": 42.09,
+    "lastMention": "2026-12-17",
+    "quietDays": 0,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-09-28",
@@ -30044,8 +30239,20 @@ const DATA = {
      }
     ],
     "houses": 58,
-    "mentionCount": 201,
+    "mentionCount": 203,
     "mentions": [
+     {
+      "id": "T505",
+      "date": "2026-12-17",
+      "who": "Prof G Markets (Elson w/ John Foley)",
+      "s": null
+     },
+     {
+      "id": "T503",
+      "date": "2026-12-16",
+      "who": "Andy Jassy (All-In)",
+      "s": null
+     },
      {
       "id": "T497",
       "date": "2026-12-15",
@@ -30081,18 +30288,6 @@ const DATA = {
       "date": "2026-12-13",
       "who": "Jordi Visser",
       "s": null
-     },
-     {
-      "id": "T487",
-      "date": "2026-12-13",
-      "who": "Dario Amodei",
-      "s": null
-     },
-     {
-      "id": "T477",
-      "date": "2026-12-12",
-      "who": "Jordi Visser",
-      "s": null
      }
     ],
     "lean": 0,
@@ -30118,24 +30313,24 @@ const DATA = {
      "sincePx": 83,
      "sinceDate": "2026-11-19",
      "firstAfter": true,
-     "last": 132.84,
-     "lastDate": "2026-12-16",
+     "last": 133.11,
+     "lastDate": "2026-12-17",
      "benchSince": 736.53,
-     "benchLast": 634.65,
-     "r": 0.6005,
-     "rb": -0.1383,
-     "rel": 0.8574,
-     "days": 79,
+     "benchLast": 656.84,
+     "r": 0.6037,
+     "rb": -0.1082,
+     "rel": 0.7983,
+     "days": 80,
      "frozen": false,
      "addPx": 83,
      "g": {
       "from": "2026-09-28",
       "to": null,
-      "days": 79,
-      "r": 0.6005,
-      "rb": -0.1383,
-      "rel": 0.8574,
-      "adj": 0.8574,
+      "days": 80,
+      "r": 0.6037,
+      "rb": -0.1082,
+      "rel": 0.7983,
+      "adj": 0.7983,
       "graded": false,
       "gradeIn": null,
       "stance": "two"
@@ -30171,8 +30366,8 @@ const DATA = {
     "bench": "QQQ",
     "benchName": "Nasdaq-100 (QQQ)",
     "status": "active",
-    "score": 32.43,
-    "lastMention": "2026-12-16",
+    "score": 32.2,
+    "lastMention": "2026-12-17",
     "quietDays": 0,
     "fadingSince": null,
     "fadeReason": null,
@@ -30186,12 +30381,12 @@ const DATA = {
     "auto": false,
     "themes": [
      {
-      "id": "labvalue",
-      "name": "Foundation-lab value compression (now TWO-SIDED)"
-     },
-     {
       "id": "opensource",
       "name": "Open-source & inference-cost pressure on premium models"
+     },
+     {
+      "id": "labvalue",
+      "name": "Foundation-lab value compression (now TWO-SIDED)"
      },
      {
       "id": "neocloudcredit",
@@ -30199,8 +30394,20 @@ const DATA = {
      }
     ],
     "houses": 52,
-    "mentionCount": 132,
+    "mentionCount": 134,
     "mentions": [
+     {
+      "id": "T504",
+      "date": "2026-12-17",
+      "who": "Odd Lots (Erik Bernhardsson)",
+      "s": 0
+     },
+     {
+      "id": "T505",
+      "date": "2026-12-17",
+      "who": "Prof G Markets (Elson w/ John Foley)",
+      "s": 0
+     },
      {
       "id": "T498",
       "date": "2026-12-16",
@@ -30236,18 +30443,6 @@ const DATA = {
       "date": "2026-12-11",
       "who": "All-In",
       "s": 1
-     },
-     {
-      "id": "T479",
-      "date": "2026-12-11",
-      "who": "Moonshots (Diamandis)",
-      "s": null
-     },
-     {
-      "id": "T480",
-      "date": "2026-12-11",
-      "who": "a16z (Benedict Evans)",
-      "s": 0
      }
     ],
     "lean": 23,
@@ -30268,24 +30463,24 @@ const DATA = {
      "sincePx": 351.99,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 261.375,
-     "lastDate": "2026-12-16",
+     "last": 275.41,
+     "lastDate": "2026-12-17",
      "benchSince": 696.06,
-     "benchLast": 634.65,
-     "r": -0.2574,
-     "rb": -0.0882,
-     "rel": -0.1856,
-     "days": 149,
+     "benchLast": 656.84,
+     "r": -0.2176,
+     "rb": -0.0563,
+     "rel": -0.1708,
+     "days": 150,
      "frozen": false,
      "addPx": 351.99,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.2574,
-      "rb": -0.0882,
-      "rel": -0.1856,
-      "adj": -0.1856,
+      "days": 150,
+      "r": -0.2176,
+      "rb": -0.0563,
+      "rel": -0.1708,
+      "adj": -0.1708,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -30293,7 +30488,7 @@ const DATA = {
     },
     "stanceSince": "2026-07-20",
     "recent": {
-     "n": 41,
+     "n": 40,
      "share": 0.71
     },
     "periods": [],
@@ -30312,8 +30507,8 @@ const DATA = {
     "bench": "QQQ",
     "benchName": "Nasdaq-100 (QQQ)",
     "status": "active",
-    "score": 29.34,
-    "lastMention": "2026-12-16",
+    "score": 29.79,
+    "lastMention": "2026-12-17",
     "quietDays": 0,
     "fadingSince": null,
     "fadeReason": null,
@@ -30340,12 +30535,24 @@ const DATA = {
      }
     ],
     "houses": 40,
-    "mentionCount": 110,
+    "mentionCount": 112,
     "mentions": [
+     {
+      "id": "T504",
+      "date": "2026-12-17",
+      "who": "Odd Lots (Erik Bernhardsson)",
+      "s": 1
+     },
      {
       "id": "T498",
       "date": "2026-12-16",
       "who": "Animal Spirits (The Compound)",
+      "s": 1
+     },
+     {
+      "id": "T506",
+      "date": "2026-12-16",
+      "who": "a16z (Big Ideas 2027)",
       "s": 1
      },
      {
@@ -30377,21 +30584,9 @@ const DATA = {
       "date": "2026-12-11",
       "who": "Bill Gates and Brad Gerstner (CNBC)",
       "s": 0
-     },
-     {
-      "id": "T457",
-      "date": "2026-12-09",
-      "who": "Moonshots (Diamandis)",
-      "s": 0
-     },
-     {
-      "id": "T455",
-      "date": "2026-12-08",
-      "who": "Prof G Markets (Elson, Zitron)",
-      "s": 0
      }
     ],
-    "lean": 34,
+    "lean": 36,
     "leanFlag": "",
     "history": [
      {
@@ -30414,24 +30609,24 @@ const DATA = {
      "sincePx": 138.74,
      "sinceDate": "2026-08-10",
      "firstAfter": false,
-     "last": 149.4,
-     "lastDate": "2026-12-16",
+     "last": 150.595,
+     "lastDate": "2026-12-17",
      "benchSince": 720.87,
-     "benchLast": 634.65,
-     "r": 0.0768,
-     "rb": -0.1196,
-     "rel": 0.2231,
-     "days": 128,
+     "benchLast": 656.84,
+     "r": 0.0854,
+     "rb": -0.0888,
+     "rel": 0.1913,
+     "days": 129,
      "frozen": false,
      "addPx": 138.74,
      "g": {
       "from": "2026-08-10",
       "to": null,
-      "days": 128,
-      "r": 0.0768,
-      "rb": -0.1196,
-      "rel": 0.2231,
-      "adj": 0.2231,
+      "days": 129,
+      "r": 0.0854,
+      "rb": -0.0888,
+      "rel": 0.1913,
+      "adj": 0.1913,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -30439,8 +30634,8 @@ const DATA = {
     },
     "stanceSince": "2026-08-10",
     "recent": {
-     "n": 35,
-     "share": 0.79
+     "n": 37,
+     "share": 0.81
     },
     "periods": [],
     "nextEvents": [
@@ -30463,8 +30658,8 @@ const DATA = {
     "bench": "QQQ",
     "benchName": "Nasdaq-100 (QQQ)",
     "status": "active",
-    "score": 23.31,
-    "lastMention": "2026-12-16",
+    "score": 23.13,
+    "lastMention": "2026-12-17",
     "quietDays": 0,
     "fadingSince": null,
     "fadeReason": null,
@@ -30491,8 +30686,14 @@ const DATA = {
      }
     ],
     "houses": 32,
-    "mentionCount": 92,
+    "mentionCount": 93,
     "mentions": [
+     {
+      "id": "T505",
+      "date": "2026-12-17",
+      "who": "Prof G Markets (Elson w/ John Foley)",
+      "s": 0
+     },
      {
       "id": "T498",
       "date": "2026-12-16",
@@ -30534,12 +30735,6 @@ const DATA = {
       "date": "2026-12-11",
       "who": "a16z (Benedict Evans)",
       "s": 0
-     },
-     {
-      "id": "T457",
-      "date": "2026-12-09",
-      "who": "Moonshots (Diamandis)",
-      "s": -1
      }
     ],
     "lean": 12,
@@ -30580,26 +30775,26 @@ const DATA = {
      "sincePx": 645.85,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 664.29,
-     "lastDate": "2026-12-16",
+     "last": 708.11,
+     "lastDate": "2026-12-17",
      "benchSince": 696.06,
-     "benchLast": 634.65,
-     "r": 0.0286,
-     "rb": -0.0882,
-     "rel": 0.1281,
-     "days": 149,
+     "benchLast": 656.84,
+     "r": 0.0964,
+     "rb": -0.0563,
+     "rel": 0.1619,
+     "days": 150,
      "frozen": false,
      "addPx": 645.85,
      "g": {
       "from": "2026-12-15",
       "to": null,
-      "days": 1,
-      "r": 0.01,
-      "rb": 0.013,
-      "rel": -0.0029,
-      "adj": -0.0029,
+      "days": 2,
+      "r": 0.0766,
+      "rb": 0.0484,
+      "rel": 0.0269,
+      "adj": 0.0269,
       "graded": false,
-      "gradeIn": 89,
+      "gradeIn": 88,
       "stance": "bull"
      }
     },
@@ -30634,11 +30829,16 @@ const DATA = {
       "gradeIn": null
      }
     ],
-    "nextEvents": [],
+    "nextEvents": [
+     {
+      "date": "2027-01-27",
+      "event": "Meta Q4 2026 results (estimated date; not company-confirmed)"
+     }
+    ],
     "watchStale": false,
     "rank": 5,
     "isNew": false,
-    "delta": 1
+    "delta": 0
    },
    {
     "tkr": "AMZN",
@@ -30649,8 +30849,8 @@ const DATA = {
     "bench": "QQQ",
     "benchName": "Nasdaq-100 (QQQ)",
     "status": "active",
-    "score": 21.39,
-    "lastMention": "2026-12-16",
+    "score": 21.3,
+    "lastMention": "2026-12-17",
     "quietDays": 0,
     "fadingSince": null,
     "fadeReason": null,
@@ -30677,12 +30877,30 @@ const DATA = {
      }
     ],
     "houses": 31,
-    "mentionCount": 89,
+    "mentionCount": 92,
     "mentions": [
+     {
+      "id": "T504",
+      "date": "2026-12-17",
+      "who": "Odd Lots (Erik Bernhardsson)",
+      "s": 0
+     },
+     {
+      "id": "T505",
+      "date": "2026-12-17",
+      "who": "Prof G Markets (Elson w/ John Foley)",
+      "s": 0
+     },
      {
       "id": "T501",
       "date": "2026-12-16",
       "who": "Prof G Markets (Elson w/ Paul Kedrosky)",
+      "s": 1
+     },
+     {
+      "id": "T503",
+      "date": "2026-12-16",
+      "who": "Andy Jassy (All-In)",
       "s": 1
      },
      {
@@ -30708,27 +30926,9 @@ const DATA = {
       "date": "2026-12-11",
       "who": "Moonshots (Diamandis)",
       "s": 1
-     },
-     {
-      "id": "T480",
-      "date": "2026-12-11",
-      "who": "a16z (Benedict Evans)",
-      "s": 0
-     },
-     {
-      "id": "T484",
-      "date": "2026-12-11",
-      "who": "Bill Gates and Brad Gerstner (CNBC)",
-      "s": null
-     },
-     {
-      "id": "T470",
-      "date": "2026-12-10",
-      "who": "Odd Lots (Gorjan Alagic)",
-      "s": null
      }
     ],
-    "lean": 17,
+    "lean": 18,
     "leanFlag": "",
     "history": [
      {
@@ -30756,33 +30956,33 @@ const DATA = {
      "sincePx": 266.03,
      "sinceDate": "2026-11-04",
      "firstAfter": false,
-     "last": 247.88,
-     "lastDate": "2026-12-16",
+     "last": 257.38,
+     "lastDate": "2026-12-17",
      "benchSince": 691.95,
-     "benchLast": 634.65,
-     "r": -0.0682,
-     "rb": -0.0828,
-     "rel": 0.0159,
-     "days": 42,
+     "benchLast": 656.84,
+     "r": -0.0325,
+     "rb": -0.0507,
+     "rel": 0.0192,
+     "days": 43,
      "frozen": false,
      "addPx": 266.03,
      "g": {
       "from": "2026-12-10",
       "to": null,
-      "days": 6,
-      "r": -0.008,
-      "rb": 0.0032,
-      "rel": -0.0112,
-      "adj": -0.0112,
+      "days": 7,
+      "r": 0.03,
+      "rb": 0.0383,
+      "rel": -0.008,
+      "adj": -0.008,
       "graded": false,
-      "gradeIn": 84,
+      "gradeIn": 83,
       "stance": "bull"
      }
     },
     "stanceSince": "2026-12-10",
     "recent": {
-     "n": 25,
-     "share": 0.88
+     "n": 26,
+     "share": 0.89
     },
     "periods": [
      {
@@ -30825,9 +31025,9 @@ const DATA = {
     "bench": "QQQ",
     "benchName": "Nasdaq-100 (QQQ)",
     "status": "active",
-    "score": 21.36,
+    "score": 21.2,
     "lastMention": "2026-12-16",
-    "quietDays": 0,
+    "quietDays": 1,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-11-04",
@@ -30927,24 +31127,24 @@ const DATA = {
      "sincePx": 555.8,
      "sinceDate": "2026-11-04",
      "firstAfter": false,
-     "last": 423.54,
-     "lastDate": "2026-12-16",
+     "last": 435.44,
+     "lastDate": "2026-12-17",
      "benchSince": 691.95,
-     "benchLast": 634.65,
-     "r": -0.238,
-     "rb": -0.0828,
-     "rel": -0.1692,
-     "days": 42,
+     "benchLast": 656.84,
+     "r": -0.2166,
+     "rb": -0.0507,
+     "rel": -0.1747,
+     "days": 43,
      "frozen": false,
      "addPx": 555.8,
      "g": {
       "from": "2026-12-16",
       "to": null,
-      "days": 0,
-      "r": 0,
-      "rb": 0,
-      "rel": 0,
-      "adj": 0,
+      "days": 1,
+      "r": 0.0311,
+      "rb": 0.028,
+      "rel": 0.003,
+      "adj": 0.003,
       "graded": false,
       "gradeIn": null,
       "stance": "two"
@@ -30952,8 +31152,8 @@ const DATA = {
     },
     "stanceSince": "2026-12-16",
     "recent": {
-     "n": 31,
-     "share": 0.61
+     "n": 30,
+     "share": 0.6
     },
     "periods": [
      {
@@ -30961,10 +31161,10 @@ const DATA = {
       "from": "2026-11-04",
       "to": "2026-12-16",
       "days": 42,
-      "r": -0.238,
-      "rb": -0.0828,
-      "rel": -0.1692,
-      "adj": -0.1692,
+      "r": -0.2402,
+      "rb": -0.0766,
+      "rel": -0.1772,
+      "adj": -0.1772,
       "graded": false,
       "gradeIn": 48
      }
@@ -30978,166 +31178,7 @@ const DATA = {
     "watchStale": false,
     "rank": 7,
     "isNew": false,
-    "delta": -2
-   },
-   {
-    "tkr": "AAPL",
-    "ysym": "AAPL",
-    "name": "Apple",
-    "stance": "two",
-    "risk": "core",
-    "bench": "QQQ",
-    "benchName": "Nasdaq-100 (QQQ)",
-    "status": "active",
-    "score": 18.09,
-    "lastMention": "2026-12-15",
-    "quietDays": 1,
-    "fadingSince": null,
-    "fadeReason": null,
-    "added": "2026-07-20",
-    "since": "2026-07-20",
-    "readded": null,
-    "retiredOn": null,
-    "retiredReason": null,
-    "why": "On-device AI and restraint on capex; less exposed to the AI build",
-    "watch": "Siri and agent upgrades; memory costs in 2027 phones",
-    "auto": false,
-    "themes": [
-     {
-      "id": "positioning",
-      "name": "Positioning / market-structure"
-     },
-     {
-      "id": "memory",
-      "name": "Memory / HBM shortage"
-     },
-     {
-      "id": "backlash",
-      "name": "Data-center backlash / permitting risk"
-     }
-    ],
-    "houses": 25,
-    "mentionCount": 48,
-    "mentions": [
-     {
-      "id": "T500",
-      "date": "2026-12-15",
-      "who": "Moonshots (Diamandis)",
-      "s": 0
-     },
-     {
-      "id": "T482",
-      "date": "2026-12-12",
-      "who": "Ed Elson (Prof G)",
-      "s": -1
-     },
-     {
-      "id": "T470",
-      "date": "2026-12-10",
-      "who": "Odd Lots (Gorjan Alagic)",
-      "s": null
-     },
-     {
-      "id": "T454",
-      "date": "2026-12-07",
-      "who": "Steve Eisman (Moffett, Nathanson)",
-      "s": 0
-     },
-     {
-      "id": "T436",
-      "date": "2026-12-04",
-      "who": "The Compound and Friends (Saccocia, Lamont)",
-      "s": 1
-     },
-     {
-      "id": "T438",
-      "date": "2026-12-02",
-      "who": "Moonshots (Diamandis)",
-      "s": -1
-     },
-     {
-      "id": "T417",
-      "date": "2026-11-30",
-      "who": "Odd Lots (Louis-Vincent Gave)",
-      "s": 0
-     },
-     {
-      "id": "T391",
-      "date": "2026-11-24",
-      "who": "All-In (George Kurtz)",
-      "s": 1
-     }
-    ],
-    "lean": 4,
-    "leanFlag": "",
-    "history": [
-     {
-      "date": "2026-07-20",
-      "label": "Original list (Jul 20)",
-      "note": "Apple"
-     },
-     {
-      "date": "2026-11-23",
-      "label": "Stance changed",
-      "note": "Bullish to Two-sided (64% of recent sources positive)"
-     },
-     {
-      "date": "2026-12-06",
-      "label": "Why/watch refreshed",
-      "note": "Sunday review"
-     }
-    ],
-    "px": {
-     "sincePx": 326.59,
-     "sinceDate": "2026-07-20",
-     "firstAfter": false,
-     "last": 324.725,
-     "lastDate": "2026-12-16",
-     "benchSince": 696.06,
-     "benchLast": 634.65,
-     "r": -0.0057,
-     "rb": -0.0882,
-     "rel": 0.0905,
-     "days": 149,
-     "frozen": false,
-     "addPx": 326.59,
-     "g": {
-      "from": "2026-11-23",
-      "to": null,
-      "days": 23,
-      "r": -0.0698,
-      "rb": -0.0252,
-      "rel": -0.0458,
-      "adj": -0.0458,
-      "graded": false,
-      "gradeIn": null,
-      "stance": "two"
-     }
-    },
-    "stanceSince": "2026-11-23",
-    "recent": {
-     "n": 14,
-     "share": 0.56
-    },
-    "periods": [
-     {
-      "stance": "bull",
-      "from": "2026-07-20",
-      "to": "2026-11-23",
-      "days": 126,
-      "r": 0.0689,
-      "rb": -0.0647,
-      "rel": 0.1428,
-      "adj": 0.1428,
-      "graded": true,
-      "gradeIn": null
-     }
-    ],
-    "nextEvents": [],
-    "watchStale": false,
-    "rank": 8,
-    "isNew": false,
-    "delta": 0
+    "delta": -1
    },
    {
     "tkr": "BTC",
@@ -31148,9 +31189,9 @@ const DATA = {
     "bench": "SPY",
     "benchName": "S&P 500 (SPY)",
     "status": "active",
-    "score": 18.08,
+    "score": 17.95,
     "lastMention": "2026-12-16",
-    "quietDays": 0,
+    "quietDays": 1,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-28",
@@ -31270,24 +31311,24 @@ const DATA = {
      "sincePx": 77830.2891,
      "sinceDate": "2026-08-28",
      "firstAfter": false,
-     "last": 43537.18,
-     "lastDate": "2026-12-16",
+     "last": 45943.08,
+     "lastDate": "2026-12-17",
      "benchSince": 769.35,
-     "benchLast": 691.325,
-     "r": -0.4406,
-     "rb": -0.1014,
-     "rel": -0.3775,
-     "days": 110,
+     "benchLast": 710.43,
+     "r": -0.4097,
+     "rb": -0.0766,
+     "rel": -0.3607,
+     "days": 111,
      "frozen": false,
      "addPx": 77830.2891,
      "g": {
       "from": "2026-11-28",
       "to": null,
-      "days": 18,
-      "r": -0.2661,
-      "rb": -0.0508,
-      "rel": -0.2268,
-      "adj": -0.2268,
+      "days": 19,
+      "r": -0.2255,
+      "rb": -0.0246,
+      "rel": -0.206,
+      "adj": -0.206,
       "graded": false,
       "gradeIn": null,
       "stance": "two"
@@ -31295,8 +31336,8 @@ const DATA = {
     },
     "stanceSince": "2026-11-28",
     "recent": {
-     "n": 32,
-     "share": 0.49
+     "n": 31,
+     "share": 0.48
     },
     "periods": [
      {
@@ -31314,9 +31355,168 @@ const DATA = {
     ],
     "nextEvents": [],
     "watchStale": false,
+    "rank": 8,
+    "isNew": false,
+    "delta": 2
+   },
+   {
+    "tkr": "AAPL",
+    "ysym": "AAPL",
+    "name": "Apple",
+    "stance": "two",
+    "risk": "core",
+    "bench": "QQQ",
+    "benchName": "Nasdaq-100 (QQQ)",
+    "status": "active",
+    "score": 17.95,
+    "lastMention": "2026-12-15",
+    "quietDays": 2,
+    "fadingSince": null,
+    "fadeReason": null,
+    "added": "2026-07-20",
+    "since": "2026-07-20",
+    "readded": null,
+    "retiredOn": null,
+    "retiredReason": null,
+    "why": "On-device AI and restraint on capex; less exposed to the AI build",
+    "watch": "Siri and agent upgrades; memory costs in 2027 phones",
+    "auto": false,
+    "themes": [
+     {
+      "id": "positioning",
+      "name": "Positioning / market-structure"
+     },
+     {
+      "id": "memory",
+      "name": "Memory / HBM shortage"
+     },
+     {
+      "id": "backlash",
+      "name": "Data-center backlash / permitting risk"
+     }
+    ],
+    "houses": 25,
+    "mentionCount": 48,
+    "mentions": [
+     {
+      "id": "T500",
+      "date": "2026-12-15",
+      "who": "Moonshots (Diamandis)",
+      "s": 0
+     },
+     {
+      "id": "T482",
+      "date": "2026-12-12",
+      "who": "Ed Elson (Prof G)",
+      "s": -1
+     },
+     {
+      "id": "T470",
+      "date": "2026-12-10",
+      "who": "Odd Lots (Gorjan Alagic)",
+      "s": null
+     },
+     {
+      "id": "T454",
+      "date": "2026-12-07",
+      "who": "Steve Eisman (Moffett, Nathanson)",
+      "s": 0
+     },
+     {
+      "id": "T436",
+      "date": "2026-12-04",
+      "who": "The Compound and Friends (Saccocia, Lamont)",
+      "s": 1
+     },
+     {
+      "id": "T438",
+      "date": "2026-12-02",
+      "who": "Moonshots (Diamandis)",
+      "s": -1
+     },
+     {
+      "id": "T417",
+      "date": "2026-11-30",
+      "who": "Odd Lots (Louis-Vincent Gave)",
+      "s": 0
+     },
+     {
+      "id": "T391",
+      "date": "2026-11-24",
+      "who": "All-In (George Kurtz)",
+      "s": 1
+     }
+    ],
+    "lean": 4,
+    "leanFlag": "",
+    "history": [
+     {
+      "date": "2026-07-20",
+      "label": "Original list (Jul 20)",
+      "note": "Apple"
+     },
+     {
+      "date": "2026-11-23",
+      "label": "Stance changed",
+      "note": "Bullish to Two-sided (64% of recent sources positive)"
+     },
+     {
+      "date": "2026-12-06",
+      "label": "Why/watch refreshed",
+      "note": "Sunday review"
+     }
+    ],
+    "px": {
+     "sincePx": 326.59,
+     "sinceDate": "2026-07-20",
+     "firstAfter": false,
+     "last": 326.89,
+     "lastDate": "2026-12-17",
+     "benchSince": 696.06,
+     "benchLast": 656.84,
+     "r": 0.0009,
+     "rb": -0.0563,
+     "rel": 0.0607,
+     "days": 150,
+     "frozen": false,
+     "addPx": 326.59,
+     "g": {
+      "from": "2026-11-23",
+      "to": null,
+      "days": 24,
+      "r": -0.0636,
+      "rb": 0.0089,
+      "rel": -0.0719,
+      "adj": -0.0719,
+      "graded": false,
+      "gradeIn": null,
+      "stance": "two"
+     }
+    },
+    "stanceSince": "2026-11-23",
+    "recent": {
+     "n": 14,
+     "share": 0.56
+    },
+    "periods": [
+     {
+      "stance": "bull",
+      "from": "2026-07-20",
+      "to": "2026-11-23",
+      "days": 126,
+      "r": 0.0689,
+      "rb": -0.0647,
+      "rel": 0.1428,
+      "adj": 0.1428,
+      "graded": true,
+      "gradeIn": null
+     }
+    ],
+    "nextEvents": [],
+    "watchStale": false,
     "rank": 9,
     "isNew": false,
-    "delta": 1
+    "delta": -1
    },
    {
     "tkr": "CRWV",
@@ -31327,8 +31527,8 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 17.45,
-    "lastMention": "2026-12-16",
+    "score": 17.54,
+    "lastMention": "2026-12-17",
     "quietDays": 0,
     "fadingSince": null,
     "fadeReason": null,
@@ -31355,8 +31555,20 @@ const DATA = {
      }
     ],
     "houses": 22,
-    "mentionCount": 82,
+    "mentionCount": 84,
     "mentions": [
+     {
+      "id": "T504",
+      "date": "2026-12-17",
+      "who": "Odd Lots (Erik Bernhardsson)",
+      "s": 0
+     },
+     {
+      "id": "T505",
+      "date": "2026-12-17",
+      "who": "Prof G Markets (Elson w/ John Foley)",
+      "s": -1
+     },
      {
       "id": "T498",
       "date": "2026-12-16",
@@ -31392,21 +31604,9 @@ const DATA = {
       "date": "2026-12-11",
       "who": "The Compound and Friends (Tom Lee)",
       "s": -1
-     },
-     {
-      "id": "T461",
-      "date": "2026-12-10",
-      "who": "Invest Like the Best (Ben & Asher Spector)",
-      "s": 1
-     },
-     {
-      "id": "T458",
-      "date": "2026-12-09",
-      "who": "Prof G Markets (Elson/Luria)",
-      "s": -1
      }
     ],
-    "lean": -50,
+    "lean": -51,
     "leanFlag": "",
     "history": [
      {
@@ -31439,33 +31639,33 @@ const DATA = {
      "sincePx": 93.17,
      "sinceDate": "2026-08-18",
      "firstAfter": false,
-     "last": 44,
-     "lastDate": "2026-12-16",
+     "last": 51.41,
+     "lastDate": "2026-12-17",
      "benchSince": 569.77,
-     "benchLast": 428.98,
-     "r": -0.5277,
-     "rb": -0.2471,
-     "rel": -0.3728,
-     "days": 120,
+     "benchLast": 455.24,
+     "r": -0.4482,
+     "rb": -0.201,
+     "rel": -0.3094,
+     "days": 121,
      "frozen": false,
      "addPx": 93.17,
      "g": {
       "from": "2026-11-23",
       "to": null,
-      "days": 23,
-      "r": -0.0896,
-      "rb": -0.0678,
-      "rel": -0.0234,
-      "adj": 0.0234,
+      "days": 24,
+      "r": 0.0637,
+      "rb": -0.0107,
+      "rel": 0.0753,
+      "adj": -0.0753,
       "graded": false,
-      "gradeIn": 67,
+      "gradeIn": 66,
       "stance": "bear"
      }
     },
     "stanceSince": "2026-11-23",
     "recent": {
-     "n": 42,
-     "share": 0.15
+     "n": 43,
+     "share": 0.14
     },
     "periods": [
      {
@@ -31496,9 +31696,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 14.01,
+    "score": 13.9,
     "lastMention": "2026-12-13",
-    "quietDays": 3,
+    "quietDays": 4,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -31613,24 +31813,24 @@ const DATA = {
      "sincePx": 865.46,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 793.647,
-     "lastDate": "2026-12-16",
+     "last": 823.11,
+     "lastDate": "2026-12-17",
      "benchSince": 558.83,
-     "benchLast": 428.98,
-     "r": -0.083,
-     "rb": -0.2324,
-     "rel": 0.1946,
-     "days": 149,
+     "benchLast": 455.24,
+     "r": -0.0489,
+     "rb": -0.1854,
+     "rel": 0.1675,
+     "days": 150,
      "frozen": false,
      "addPx": 865.46,
      "g": {
       "from": "2026-12-03",
       "to": null,
-      "days": 13,
-      "r": 0.0428,
-      "rb": -0.0857,
-      "rel": 0.1405,
-      "adj": 0.1405,
+      "days": 14,
+      "r": 0.0815,
+      "rb": -0.0297,
+      "rel": 0.1146,
+      "adj": 0.1146,
       "graded": false,
       "gradeIn": null,
       "stance": "two"
@@ -31638,8 +31838,8 @@ const DATA = {
     },
     "stanceSince": "2026-12-03",
     "recent": {
-     "n": 20,
-     "share": 0.65
+     "n": 19,
+     "share": 0.64
     },
     "periods": [
      {
@@ -31658,7 +31858,7 @@ const DATA = {
     "nextEvents": [
      {
       "date": "2026-12-17",
-      "event": "Micron FQ1 2027 results; call 4:30 ET (consensus about $38.28 EPS on about $62B revenue)"
+      "event": "Micron FQ1 2027 results; call 4:30 ET (consensus about $38.38 EPS on about $62.2B revenue)"
      }
     ],
     "watchStale": false,
@@ -31675,8 +31875,8 @@ const DATA = {
     "bench": "IGV",
     "benchName": "Software (IGV)",
     "status": "active",
-    "score": 13.38,
-    "lastMention": "2026-12-16",
+    "score": 13.33,
+    "lastMention": "2026-12-17",
     "quietDays": 0,
     "fadingSince": null,
     "fadeReason": null,
@@ -31703,8 +31903,14 @@ const DATA = {
      }
     ],
     "houses": 19,
-    "mentionCount": 48,
+    "mentionCount": 49,
     "mentions": [
+     {
+      "id": "T504",
+      "date": "2026-12-17",
+      "who": "Odd Lots (Erik Bernhardsson)",
+      "s": 0
+     },
      {
       "id": "T501",
       "date": "2026-12-16",
@@ -31746,12 +31952,6 @@ const DATA = {
       "date": "2026-12-11",
       "who": "The Compound and Friends (Tom Lee)",
       "s": -1
-     },
-     {
-      "id": "T470",
-      "date": "2026-12-10",
-      "who": "Odd Lots (Gorjan Alagic)",
-      "s": null
      }
     ],
     "lean": -15,
@@ -31782,24 +31982,24 @@ const DATA = {
      "sincePx": 121.38,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 113.43,
-     "lastDate": "2026-12-16",
+     "last": 118.75,
+     "lastDate": "2026-12-17",
      "benchSince": 92.98,
-     "benchLast": 97.63,
-     "r": -0.0655,
-     "rb": 0.05,
-     "rel": -0.11,
-     "days": 149,
+     "benchLast": 99.47,
+     "r": -0.0217,
+     "rb": 0.0698,
+     "rel": -0.0855,
+     "days": 150,
      "frozen": false,
      "addPx": 121.38,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.0655,
-      "rb": 0.05,
-      "rel": -0.11,
-      "adj": -0.11,
+      "days": 150,
+      "r": -0.0217,
+      "rb": 0.0698,
+      "rel": -0.0855,
+      "adj": -0.0855,
       "graded": false,
       "gradeIn": null,
       "stance": "monitor"
@@ -31807,15 +32007,15 @@ const DATA = {
     },
     "stanceSince": "2026-07-20",
     "recent": {
-     "n": 24,
-     "share": 0.31
+     "n": 23,
+     "share": 0.3
     },
     "periods": [],
     "nextEvents": [],
     "watchStale": true,
     "rank": 12,
     "isNew": false,
-    "delta": 5
+    "delta": 4
    },
    {
     "tkr": "NBIS",
@@ -31826,9 +32026,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 13.16,
-    "lastMention": "2026-12-14",
-    "quietDays": 2,
+    "score": 13.06,
+    "lastMention": "2026-12-17",
+    "quietDays": 0,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-18",
@@ -31854,8 +32054,14 @@ const DATA = {
      }
     ],
     "houses": 17,
-    "mentionCount": 40,
+    "mentionCount": 41,
     "mentions": [
+     {
+      "id": "T505",
+      "date": "2026-12-17",
+      "who": "Prof G Markets (Elson w/ John Foley)",
+      "s": -1
+     },
      {
       "id": "T489",
       "date": "2026-12-14",
@@ -31897,15 +32103,9 @@ const DATA = {
       "date": "2026-11-24",
       "who": "Leopold Aschenbrenner",
       "s": 1
-     },
-     {
-      "id": "T395",
-      "date": "2026-11-23",
-      "who": "Prof G Markets (Galloway, Elson)",
-      "s": -1
      }
     ],
-    "lean": -16,
+    "lean": -17,
     "leanFlag": "",
     "history": [
      {
@@ -31938,33 +32138,33 @@ const DATA = {
      "sincePx": 248.43,
      "sinceDate": "2026-08-18",
      "firstAfter": false,
-     "last": 87.745,
-     "lastDate": "2026-12-16",
+     "last": 103.72,
+     "lastDate": "2026-12-17",
      "benchSince": 569.77,
-     "benchLast": 428.98,
-     "r": -0.6468,
-     "rb": -0.2471,
-     "rel": -0.5309,
-     "days": 120,
+     "benchLast": 455.24,
+     "r": -0.5825,
+     "rb": -0.201,
+     "rel": -0.4775,
+     "days": 121,
      "frozen": false,
      "addPx": 248.43,
      "g": {
       "from": "2026-11-23",
       "to": null,
-      "days": 23,
-      "r": -0.1028,
-      "rb": -0.0678,
-      "rel": -0.0376,
-      "adj": 0.0376,
+      "days": 24,
+      "r": 0.0605,
+      "rb": -0.0107,
+      "rel": 0.072,
+      "adj": -0.072,
       "graded": false,
-      "gradeIn": 67,
+      "gradeIn": 66,
       "stance": "bear"
      }
     },
     "stanceSince": "2026-11-23",
     "recent": {
-     "n": 18,
-     "share": 0.21
+     "n": 19,
+     "share": 0.19
     },
     "periods": [
      {
@@ -31995,9 +32195,9 @@ const DATA = {
     "bench": "SPY",
     "benchName": "S&P 500 (SPY)",
     "status": "active",
-    "score": 12.8,
+    "score": 12.7,
     "lastMention": "2026-12-12",
-    "quietDays": 4,
+    "quietDays": 5,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-28",
@@ -32097,24 +32297,24 @@ const DATA = {
      "sincePx": 408.89,
      "sinceDate": "2026-08-28",
      "firstAfter": false,
-     "last": 334.11,
-     "lastDate": "2026-12-16",
+     "last": 335.73,
+     "lastDate": "2026-12-17",
      "benchSince": 769.35,
-     "benchLast": 691.325,
-     "r": -0.1829,
-     "rb": -0.1014,
-     "rel": -0.0907,
-     "days": 110,
+     "benchLast": 710.43,
+     "r": -0.1789,
+     "rb": -0.0766,
+     "rel": -0.1108,
+     "days": 111,
      "frozen": false,
      "addPx": 408.89,
      "g": {
       "from": "2026-08-28",
       "to": null,
-      "days": 110,
-      "r": -0.1829,
-      "rb": -0.1014,
-      "rel": -0.0907,
-      "adj": -0.0907,
+      "days": 111,
+      "r": -0.1789,
+      "rb": -0.0766,
+      "rel": -0.1108,
+      "adj": -0.1108,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -32141,9 +32341,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 12.73,
+    "score": 12.63,
     "lastMention": "2026-12-11",
-    "quietDays": 5,
+    "quietDays": 6,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -32253,26 +32453,26 @@ const DATA = {
      "sincePx": 97.06,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 54.09,
-     "lastDate": "2026-12-16",
+     "last": 57.065,
+     "lastDate": "2026-12-17",
      "benchSince": 558.83,
-     "benchLast": 428.98,
-     "r": -0.4427,
-     "rb": -0.2324,
-     "rel": -0.274,
-     "days": 149,
+     "benchLast": 455.24,
+     "r": -0.4121,
+     "rb": -0.1854,
+     "rel": -0.2783,
+     "days": 150,
      "frozen": false,
      "addPx": 97.06,
      "g": {
       "from": "2026-12-07",
       "to": null,
-      "days": 9,
-      "r": -0.0279,
-      "rb": 0.0134,
-      "rel": -0.0407,
-      "adj": 0.0407,
+      "days": 10,
+      "r": 0.0256,
+      "rb": 0.0754,
+      "rel": -0.0463,
+      "adj": 0.0463,
       "graded": false,
-      "gradeIn": 81,
+      "gradeIn": 80,
       "stance": "bear"
      }
     },
@@ -32299,7 +32499,7 @@ const DATA = {
     "watchStale": false,
     "rank": 15,
     "isNew": false,
-    "delta": 1
+    "delta": -1
    },
    {
     "tkr": "TSLA",
@@ -32310,9 +32510,9 @@ const DATA = {
     "bench": "QQQ",
     "benchName": "Nasdaq-100 (QQQ)",
     "status": "active",
-    "score": 12.32,
+    "score": 12.22,
     "lastMention": "2026-12-11",
-    "quietDays": 5,
+    "quietDays": 6,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-11-08",
@@ -32412,24 +32612,24 @@ const DATA = {
      "sincePx": 358.22,
      "sinceDate": "2026-11-06",
      "firstAfter": false,
-     "last": 364.275,
-     "lastDate": "2026-12-16",
+     "last": 379.73,
+     "lastDate": "2026-12-17",
      "benchSince": 656.1,
-     "benchLast": 634.65,
-     "r": 0.0169,
-     "rb": -0.0327,
-     "rel": 0.0513,
-     "days": 38,
+     "benchLast": 656.84,
+     "r": 0.06,
+     "rb": 0.0011,
+     "rel": 0.0589,
+     "days": 39,
      "frozen": false,
      "addPx": 358.22,
      "g": {
       "from": "2026-12-12",
       "to": null,
-      "days": 4,
-      "r": 0.0433,
-      "rb": -0.0092,
-      "rel": 0.053,
-      "adj": 0.053,
+      "days": 5,
+      "r": 0.0875,
+      "rb": 0.0254,
+      "rel": 0.0606,
+      "adj": 0.0606,
       "graded": false,
       "gradeIn": null,
       "stance": "two"
@@ -32454,11 +32654,16 @@ const DATA = {
       "gradeIn": 56
      }
     ],
-    "nextEvents": [],
+    "nextEvents": [
+     {
+      "date": "2027-01-27",
+      "event": "Tesla Q4 2026 results (estimated date; not company-confirmed)"
+     }
+    ],
     "watchStale": false,
     "rank": 16,
     "isNew": false,
-    "delta": -2
+    "delta": -1
    },
    {
     "tkr": "TSM",
@@ -32469,9 +32674,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 12.04,
+    "score": 11.94,
     "lastMention": "2026-12-08",
-    "quietDays": 8,
+    "quietDays": 9,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -32571,24 +32776,24 @@ const DATA = {
      "sincePx": 402.3,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 332,
-     "lastDate": "2026-12-16",
+     "last": 349.5,
+     "lastDate": "2026-12-17",
      "benchSince": 558.83,
-     "benchLast": 428.98,
-     "r": -0.1747,
-     "rb": -0.2324,
-     "rel": 0.0751,
-     "days": 149,
+     "benchLast": 455.24,
+     "r": -0.1312,
+     "rb": -0.1854,
+     "rel": 0.0664,
+     "days": 150,
      "frozen": false,
      "addPx": 402.3,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.1747,
-      "rb": -0.2324,
-      "rel": 0.0751,
-      "adj": 0.0751,
+      "days": 150,
+      "r": -0.1312,
+      "rb": -0.1854,
+      "rel": 0.0664,
+      "adj": 0.0664,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -32606,14 +32811,14 @@ const DATA = {
       "event": "TSMC December monthly revenue (usually ~10th; Jan 10 is a Sunday)"
      },
      {
-      "date": "2027-01-14",
-      "event": "TSMC Q4 2026 results (typical mid-January timing; not confirmed)"
+      "date": "2027-01-21",
+      "event": "TSMC Q4 2026 results, around 1:00 AM ET (expected; not yet on TSMC's calendar)"
      }
     ],
     "watchStale": false,
     "rank": 17,
     "isNew": false,
-    "delta": 2
+    "delta": 1
    },
    {
     "tkr": "AMD",
@@ -32624,9 +32829,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 11.69,
+    "score": 11.6,
     "lastMention": "2026-12-14",
-    "quietDays": 2,
+    "quietDays": 3,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-11-08",
@@ -32726,26 +32931,26 @@ const DATA = {
      "sincePx": 449.04,
      "sinceDate": "2026-11-06",
      "firstAfter": false,
-     "last": 441.67,
-     "lastDate": "2026-12-16",
+     "last": 483.72,
+     "lastDate": "2026-12-17",
      "benchSince": 463.96,
-     "benchLast": 428.98,
-     "r": -0.0164,
-     "rb": -0.0754,
-     "rel": 0.0638,
-     "days": 38,
+     "benchLast": 455.24,
+     "r": 0.0772,
+     "rb": -0.0188,
+     "rel": 0.0979,
+     "days": 39,
      "frozen": false,
      "addPx": 449.04,
      "g": {
       "from": "2026-11-23",
       "to": null,
-      "days": 23,
-      "r": -0.026,
-      "rb": -0.0678,
-      "rel": 0.0448,
-      "adj": 0.0448,
+      "days": 24,
+      "r": 0.0667,
+      "rb": -0.0107,
+      "rel": 0.0783,
+      "adj": 0.0783,
       "graded": false,
-      "gradeIn": 67,
+      "gradeIn": 66,
       "stance": "bull"
      }
     },
@@ -32772,7 +32977,7 @@ const DATA = {
     "watchStale": false,
     "rank": 18,
     "isNew": false,
-    "delta": 0
+    "delta": 1
    },
    {
     "tkr": "ASML",
@@ -32783,9 +32988,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 11.65,
+    "score": 11.56,
     "lastMention": "2026-11-24",
-    "quietDays": 22,
+    "quietDays": 23,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -32880,24 +33085,24 @@ const DATA = {
      "sincePx": 1739.02,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 1330.743,
-     "lastDate": "2026-12-16",
+     "last": 1391.01,
+     "lastDate": "2026-12-17",
      "benchSince": 558.83,
-     "benchLast": 428.98,
-     "r": -0.2348,
-     "rb": -0.2324,
-     "rel": -0.0031,
-     "days": 149,
+     "benchLast": 455.24,
+     "r": -0.2001,
+     "rb": -0.1854,
+     "rel": -0.0181,
+     "days": 150,
      "frozen": false,
      "addPx": 1739.02,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.2348,
-      "rb": -0.2324,
-      "rel": -0.0031,
-      "adj": -0.0031,
+      "days": 150,
+      "r": -0.2001,
+      "rb": -0.1854,
+      "rel": -0.0181,
+      "adj": -0.0181,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -32918,7 +33123,7 @@ const DATA = {
     "watchStale": false,
     "rank": 19,
     "isNew": false,
-    "delta": -4
+    "delta": -2
    },
    {
     "tkr": "AVGO",
@@ -32929,9 +33134,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 10.45,
+    "score": 10.37,
     "lastMention": "2026-12-14",
-    "quietDays": 2,
+    "quietDays": 3,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -33031,24 +33236,24 @@ const DATA = {
      "sincePx": 378.16,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 364.825,
-     "lastDate": "2026-12-16",
+     "last": 381.77,
+     "lastDate": "2026-12-17",
      "benchSince": 558.83,
-     "benchLast": 428.98,
-     "r": -0.0353,
-     "rb": -0.2324,
-     "rel": 0.2568,
-     "days": 149,
+     "benchLast": 455.24,
+     "r": 0.0095,
+     "rb": -0.1854,
+     "rel": 0.2393,
+     "days": 150,
      "frozen": false,
      "addPx": 378.16,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.0353,
-      "rb": -0.2324,
-      "rel": 0.2568,
-      "adj": 0.2568,
+      "days": 150,
+      "r": 0.0095,
+      "rb": -0.1854,
+      "rel": 0.2393,
+      "adj": 0.2393,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -33064,7 +33269,7 @@ const DATA = {
     "watchStale": false,
     "rank": 20,
     "isNew": false,
-    "delta": 2
+    "delta": 0
    },
    {
     "tkr": "CRM",
@@ -33075,9 +33280,9 @@ const DATA = {
     "bench": "IGV",
     "benchName": "Software (IGV)",
     "status": "active",
-    "score": 9.03,
+    "score": 8.96,
     "lastMention": "2026-12-14",
-    "quietDays": 2,
+    "quietDays": 3,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -33172,24 +33377,24 @@ const DATA = {
      "sincePx": 173.79,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 158.59,
-     "lastDate": "2026-12-16",
+     "last": 157.18,
+     "lastDate": "2026-12-17",
      "benchSince": 92.98,
-     "benchLast": 97.63,
-     "r": -0.0875,
-     "rb": 0.05,
-     "rel": -0.1309,
-     "days": 149,
+     "benchLast": 99.47,
+     "r": -0.0956,
+     "rb": 0.0698,
+     "rel": -0.1546,
+     "days": 150,
      "frozen": false,
      "addPx": 173.79,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.0875,
-      "rb": 0.05,
-      "rel": -0.1309,
-      "adj": 0.1309,
+      "days": 150,
+      "r": -0.0956,
+      "rb": 0.0698,
+      "rel": -0.1546,
+      "adj": 0.1546,
       "graded": true,
       "gradeIn": null,
       "stance": "bear"
@@ -33205,7 +33410,7 @@ const DATA = {
     "watchStale": false,
     "rank": 21,
     "isNew": false,
-    "delta": -1
+    "delta": 1
    },
    {
     "tkr": "CRWD",
@@ -33216,9 +33421,9 @@ const DATA = {
     "bench": "IGV",
     "benchName": "Software (IGV)",
     "status": "active",
-    "score": 8.96,
+    "score": 8.89,
     "lastMention": "2026-12-09",
-    "quietDays": 7,
+    "quietDays": 8,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-31",
@@ -33323,24 +33528,24 @@ const DATA = {
      "sincePx": 231,
      "sinceDate": "2026-08-31",
      "firstAfter": false,
-     "last": 233.15,
-     "lastDate": "2026-12-16",
+     "last": 239.28,
+     "lastDate": "2026-12-17",
      "benchSince": 109.98,
-     "benchLast": 97.63,
-     "r": 0.0093,
-     "rb": -0.1123,
-     "rel": 0.137,
-     "days": 107,
+     "benchLast": 99.47,
+     "r": 0.0358,
+     "rb": -0.0956,
+     "rel": 0.1453,
+     "days": 108,
      "frozen": false,
      "addPx": 231,
      "g": {
       "from": "2026-08-31",
       "to": null,
-      "days": 107,
-      "r": 0.0093,
-      "rb": -0.1123,
-      "rel": 0.137,
-      "adj": 0.137,
+      "days": 108,
+      "r": 0.0358,
+      "rb": -0.0956,
+      "rel": 0.1453,
+      "adj": 0.1453,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -33356,7 +33561,7 @@ const DATA = {
     "watchStale": false,
     "rank": 22,
     "isNew": false,
-    "delta": 1
+    "delta": -1
    },
    {
     "tkr": "HYNIX",
@@ -33367,9 +33572,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 8.48,
+    "score": 8.41,
     "lastMention": "2026-12-04",
-    "quietDays": 12,
+    "quietDays": 13,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-11-04",
@@ -33464,26 +33669,26 @@ const DATA = {
      "sincePx": 1396000,
      "sinceDate": "2026-11-04",
      "firstAfter": false,
-     "last": 1176000,
-     "lastDate": "2026-12-16",
+     "last": 1224000,
+     "lastDate": "2026-12-17",
      "benchSince": 504.27,
-     "benchLast": 428.98,
-     "r": -0.1576,
-     "rb": -0.1493,
-     "rel": -0.0097,
-     "days": 42,
+     "benchLast": 455.24,
+     "r": -0.1232,
+     "rb": -0.0972,
+     "rel": -0.0288,
+     "days": 43,
      "frozen": false,
      "addPx": 1396000,
      "g": {
       "from": "2026-11-04",
       "to": null,
-      "days": 42,
-      "r": -0.1576,
-      "rb": -0.1493,
-      "rel": -0.0097,
-      "adj": -0.0097,
+      "days": 43,
+      "r": -0.1232,
+      "rb": -0.0972,
+      "rel": -0.0288,
+      "adj": -0.0288,
       "graded": false,
-      "gradeIn": 48,
+      "gradeIn": 47,
       "stance": "bull"
      }
     },
@@ -33497,7 +33702,7 @@ const DATA = {
     "watchStale": false,
     "rank": 23,
     "isNew": false,
-    "delta": -2
+    "delta": 0
    },
    {
     "tkr": "LLY",
@@ -33508,9 +33713,9 @@ const DATA = {
     "bench": "XLV",
     "benchName": "Health care (XLV)",
     "status": "active",
-    "score": 8.04,
+    "score": 7.98,
     "lastMention": "2026-12-13",
-    "quietDays": 3,
+    "quietDays": 4,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -33615,24 +33820,24 @@ const DATA = {
      "sincePx": 1146.9,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 1328.075,
-     "lastDate": "2026-12-16",
+     "last": 1319.94,
+     "lastDate": "2026-12-17",
      "benchSince": 159.25,
-     "benchLast": 174.205,
-     "r": 0.158,
-     "rb": 0.0939,
-     "rel": 0.0586,
-     "days": 149,
+     "benchLast": 176.25,
+     "r": 0.1509,
+     "rb": 0.1068,
+     "rel": 0.0399,
+     "days": 150,
      "frozen": false,
      "addPx": 1146.9,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": 0.158,
-      "rb": 0.0939,
-      "rel": 0.0586,
-      "adj": 0.0586,
+      "days": 150,
+      "r": 0.1509,
+      "rb": 0.1068,
+      "rel": 0.0399,
+      "adj": 0.0399,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -33640,7 +33845,7 @@ const DATA = {
     },
     "stanceSince": "2026-07-20",
     "recent": {
-     "n": 9,
+     "n": 8,
      "share": 1
     },
     "periods": [],
@@ -33659,9 +33864,9 @@ const DATA = {
     "bench": "IGV",
     "benchName": "Software (IGV)",
     "status": "active",
-    "score": 7.56,
+    "score": 7.5,
     "lastMention": "2026-12-14",
-    "quietDays": 2,
+    "quietDays": 3,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-09-28",
@@ -33751,26 +33956,26 @@ const DATA = {
      "sincePx": 392.09,
      "sinceDate": "2026-09-28",
      "firstAfter": false,
-     "last": 448.26,
-     "lastDate": "2026-12-16",
+     "last": 456.48,
+     "lastDate": "2026-12-17",
      "benchSince": 105.43,
-     "benchLast": 97.63,
-     "r": 0.1433,
-     "rb": -0.074,
-     "rel": 0.2346,
-     "days": 79,
+     "benchLast": 99.47,
+     "r": 0.1642,
+     "rb": -0.0565,
+     "rel": 0.234,
+     "days": 80,
      "frozen": false,
      "addPx": 392.09,
      "g": {
       "from": "2026-09-28",
       "to": null,
-      "days": 79,
-      "r": 0.1433,
-      "rb": -0.074,
-      "rel": 0.2346,
-      "adj": 0.2346,
+      "days": 80,
+      "r": 0.1642,
+      "rb": -0.0565,
+      "rel": 0.234,
+      "adj": 0.234,
       "graded": false,
-      "gradeIn": 11,
+      "gradeIn": 10,
       "stance": "bull"
      }
     },
@@ -33784,7 +33989,7 @@ const DATA = {
     "watchStale": false,
     "rank": 25,
     "isNew": false,
-    "delta": 11
+    "delta": 3
    },
    {
     "tkr": "V",
@@ -33795,9 +34000,9 @@ const DATA = {
     "bench": "XLF",
     "benchName": "Financials (XLF)",
     "status": "active",
-    "score": 7.29,
+    "score": 7.24,
     "lastMention": "2026-12-15",
-    "quietDays": 1,
+    "quietDays": 2,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -33907,26 +34112,26 @@ const DATA = {
      "sincePx": 360.57,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 414.13,
-     "lastDate": "2026-12-16",
+     "last": 420.2,
+     "lastDate": "2026-12-17",
      "benchSince": 56.04,
-     "benchLast": 52.64,
-     "r": 0.1485,
-     "rb": -0.0607,
-     "rel": 0.2227,
-     "days": 149,
+     "benchLast": 53.675,
+     "r": 0.1654,
+     "rb": -0.0422,
+     "rel": 0.2167,
+     "days": 150,
      "frozen": false,
      "addPx": 360.57,
      "g": {
       "from": "2026-11-23",
       "to": null,
-      "days": 23,
-      "r": 0.0116,
-      "rb": -0.0541,
-      "rel": 0.0694,
-      "adj": 0.0694,
+      "days": 24,
+      "r": 0.0264,
+      "rb": -0.0355,
+      "rel": 0.0641,
+      "adj": 0.0641,
       "graded": false,
-      "gradeIn": 67,
+      "gradeIn": 66,
       "stance": "bull"
      }
     },
@@ -33953,7 +34158,7 @@ const DATA = {
     "watchStale": false,
     "rank": 26,
     "isNew": false,
-    "delta": 0
+    "delta": 3
    },
    {
     "tkr": "IREN",
@@ -33964,9 +34169,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 6.61,
-    "lastMention": "2026-12-14",
-    "quietDays": 2,
+    "score": 6.83,
+    "lastMention": "2026-12-17",
+    "quietDays": 0,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-11-04",
@@ -33992,8 +34197,20 @@ const DATA = {
      }
     ],
     "houses": 7,
-    "mentionCount": 17,
+    "mentionCount": 19,
     "mentions": [
+     {
+      "id": "T504",
+      "date": "2026-12-17",
+      "who": "Odd Lots (Erik Bernhardsson)",
+      "s": 0
+     },
+     {
+      "id": "T505",
+      "date": "2026-12-17",
+      "who": "Prof G Markets (Elson w/ John Foley)",
+      "s": -1
+     },
      {
       "id": "T489",
       "date": "2026-12-14",
@@ -34029,21 +34246,9 @@ const DATA = {
       "date": "2026-11-23",
       "who": "Prof G Markets (Galloway, Elson)",
       "s": -1
-     },
-     {
-      "id": "T361",
-      "date": "2026-11-18",
-      "who": "Prof G Markets (Elson/Luria)",
-      "s": -1
-     },
-     {
-      "id": "T371",
-      "date": "2026-11-17",
-      "who": "Dylan Patel / SemiAnalysis (Sourcery)",
-      "s": 0
      }
     ],
-    "lean": -14,
+    "lean": -15,
     "leanFlag": "",
     "history": [
      {
@@ -34066,32 +34271,32 @@ const DATA = {
      "sincePx": 21.71,
      "sinceDate": "2026-11-04",
      "firstAfter": false,
-     "last": 12.37,
-     "lastDate": "2026-12-16",
+     "last": 13.665,
+     "lastDate": "2026-12-17",
      "benchSince": 504.27,
-     "benchLast": 428.98,
-     "r": -0.4302,
-     "rb": -0.1493,
-     "rel": -0.3302,
-     "days": 42,
+     "benchLast": 455.24,
+     "r": -0.3706,
+     "rb": -0.0972,
+     "rel": -0.3028,
+     "days": 43,
      "frozen": false,
      "addPx": 21.71,
      "g": {
       "from": "2026-11-23",
       "to": null,
-      "days": 23,
-      "r": -0.1551,
-      "rb": -0.0678,
-      "rel": -0.0936,
-      "adj": 0.0936,
+      "days": 24,
+      "r": -0.0666,
+      "rb": -0.0107,
+      "rel": -0.0565,
+      "adj": 0.0565,
       "graded": false,
-      "gradeIn": 67,
+      "gradeIn": 66,
       "stance": "bear"
      }
     },
     "stanceSince": "2026-11-23",
     "recent": {
-     "n": 11,
+     "n": 12,
      "share": 0
     },
     "periods": [
@@ -34112,7 +34317,7 @@ const DATA = {
     "watchStale": false,
     "rank": 27,
     "isNew": false,
-    "delta": -2
+    "delta": -1
    },
    {
     "tkr": "ETH",
@@ -34123,9 +34328,9 @@ const DATA = {
     "bench": "BTC-USD",
     "benchName": "Bitcoin",
     "status": "active",
-    "score": 6.57,
+    "score": 6.52,
     "lastMention": "2026-12-15",
-    "quietDays": 1,
+    "quietDays": 2,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-09-20",
@@ -34225,26 +34430,26 @@ const DATA = {
      "sincePx": 2642.9976,
      "sinceDate": "2026-09-20",
      "firstAfter": false,
-     "last": 1346.87,
-     "lastDate": "2026-12-16",
+     "last": 1479.96,
+     "lastDate": "2026-12-17",
      "benchSince": 81142.6094,
-     "benchLast": 43537.18,
-     "r": -0.4904,
-     "rb": -0.4634,
-     "rel": -0.0502,
-     "days": 87,
+     "benchLast": 45943.08,
+     "r": -0.44,
+     "rb": -0.4338,
+     "rel": -0.011,
+     "days": 88,
      "frozen": false,
      "addPx": 2642.9976,
      "g": {
       "from": "2026-09-20",
       "to": null,
-      "days": 87,
-      "r": -0.4904,
-      "rb": -0.4634,
-      "rel": -0.0502,
-      "adj": -0.0502,
+      "days": 88,
+      "r": -0.44,
+      "rb": -0.4338,
+      "rel": -0.011,
+      "adj": -0.011,
       "graded": false,
-      "gradeIn": 3,
+      "gradeIn": 2,
       "stance": "bull"
      }
     },
@@ -34258,7 +34463,7 @@ const DATA = {
     "watchStale": false,
     "rank": 28,
     "isNew": false,
-    "delta": 0
+    "delta": -3
    },
    {
     "tkr": "TLT",
@@ -34269,9 +34474,9 @@ const DATA = {
     "bench": "AGG",
     "benchName": "US bonds (AGG)",
     "status": "active",
-    "score": 6.5,
+    "score": 6.45,
     "lastMention": "2026-12-12",
-    "quietDays": 4,
+    "quietDays": 5,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-28",
@@ -34371,24 +34576,24 @@ const DATA = {
      "sincePx": 82.88,
      "sinceDate": "2026-08-28",
      "firstAfter": false,
-     "last": 81.79,
-     "lastDate": "2026-12-16",
+     "last": 80.742,
+     "lastDate": "2026-12-17",
      "benchSince": 97.49,
-     "benchLast": 96.32,
-     "r": -0.0132,
-     "rb": -0.012,
-     "rel": -0.0012,
-     "days": 110,
+     "benchLast": 95.835,
+     "r": -0.0258,
+     "rb": -0.017,
+     "rel": -0.009,
+     "days": 111,
      "frozen": false,
      "addPx": 82.88,
      "g": {
       "from": "2026-08-28",
       "to": null,
-      "days": 110,
-      "r": -0.0132,
-      "rb": -0.012,
-      "rel": -0.0012,
-      "adj": -0.0012,
+      "days": 111,
+      "r": -0.0258,
+      "rb": -0.017,
+      "rel": -0.009,
+      "adj": -0.009,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -34404,7 +34609,7 @@ const DATA = {
     "watchStale": false,
     "rank": 29,
     "isNew": false,
-    "delta": 2
+    "delta": 4
    },
    {
     "tkr": "COIN",
@@ -34415,9 +34620,9 @@ const DATA = {
     "bench": "BTC-USD",
     "benchName": "Bitcoin",
     "status": "active",
-    "score": 6.28,
+    "score": 6.23,
     "lastMention": "2026-12-09",
-    "quietDays": 7,
+    "quietDays": 8,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-09-20",
@@ -34517,26 +34722,26 @@ const DATA = {
      "sincePx": 194.25,
      "sinceDate": "2026-09-18",
      "firstAfter": false,
-     "last": 88.835,
-     "lastDate": "2026-12-16",
+     "last": 91.55,
+     "lastDate": "2026-12-17",
      "benchSince": 81142.6094,
-     "benchLast": 43537.18,
-     "r": -0.5427,
-     "rb": -0.4634,
-     "rel": -0.1477,
-     "days": 87,
+     "benchLast": 45943.08,
+     "r": -0.5287,
+     "rb": -0.4338,
+     "rel": -0.1676,
+     "days": 88,
      "frozen": false,
      "addPx": 194.25,
      "g": {
       "from": "2026-09-20",
       "to": null,
-      "days": 87,
-      "r": -0.5427,
-      "rb": -0.4634,
-      "rel": -0.1477,
-      "adj": -0.1477,
+      "days": 88,
+      "r": -0.5287,
+      "rb": -0.4338,
+      "rel": -0.1676,
+      "adj": -0.1676,
       "graded": false,
-      "gradeIn": 3,
+      "gradeIn": 2,
       "stance": "bull"
      }
     },
@@ -34550,7 +34755,7 @@ const DATA = {
     "watchStale": false,
     "rank": 30,
     "isNew": false,
-    "delta": 4
+    "delta": -3
    },
    {
     "tkr": "ADBE",
@@ -34561,9 +34766,9 @@ const DATA = {
     "bench": "IGV",
     "benchName": "Software (IGV)",
     "status": "active",
-    "score": 6.1,
+    "score": 6.05,
     "lastMention": "2026-12-15",
-    "quietDays": 1,
+    "quietDays": 2,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -34653,24 +34858,24 @@ const DATA = {
      "sincePx": 234.74,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 196.12,
-     "lastDate": "2026-12-16",
+     "last": 199.57,
+     "lastDate": "2026-12-17",
      "benchSince": 92.98,
-     "benchLast": 97.63,
-     "r": -0.1645,
-     "rb": 0.05,
-     "rel": -0.2043,
-     "days": 149,
+     "benchLast": 99.47,
+     "r": -0.1498,
+     "rb": 0.0698,
+     "rel": -0.2053,
+     "days": 150,
      "frozen": false,
      "addPx": 234.74,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.1645,
-      "rb": 0.05,
-      "rel": -0.2043,
-      "adj": 0.2043,
+      "days": 150,
+      "r": -0.1498,
+      "rb": 0.0698,
+      "rel": -0.2053,
+      "adj": 0.2053,
       "graded": true,
       "gradeIn": null,
       "stance": "bear"
@@ -34686,7 +34891,7 @@ const DATA = {
     "watchStale": false,
     "rank": 31,
     "isNew": false,
-    "delta": 4
+    "delta": 6
    },
    {
     "tkr": "HOOD",
@@ -34697,9 +34902,9 @@ const DATA = {
     "bench": "XLF",
     "benchName": "Financials (XLF)",
     "status": "active",
-    "score": 6.03,
+    "score": 5.98,
     "lastMention": "2026-12-07",
-    "quietDays": 9,
+    "quietDays": 10,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-09-15",
@@ -34804,24 +35009,24 @@ const DATA = {
      "sincePx": 110.45,
      "sinceDate": "2026-09-15",
      "firstAfter": false,
-     "last": 64.727,
-     "lastDate": "2026-12-16",
+     "last": 69.68,
+     "lastDate": "2026-12-17",
      "benchSince": 56.85,
-     "benchLast": 52.64,
-     "r": -0.414,
-     "rb": -0.0741,
-     "rel": -0.3671,
-     "days": 92,
+     "benchLast": 53.675,
+     "r": -0.3691,
+     "rb": -0.0558,
+     "rel": -0.3318,
+     "days": 93,
      "frozen": false,
      "addPx": 110.45,
      "g": {
       "from": "2026-09-15",
       "to": null,
-      "days": 92,
-      "r": -0.414,
-      "rb": -0.0741,
-      "rel": -0.3671,
-      "adj": -0.3671,
+      "days": 93,
+      "r": -0.3691,
+      "rb": -0.0558,
+      "rel": -0.3318,
+      "adj": -0.3318,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -34837,7 +35042,7 @@ const DATA = {
     "watchStale": false,
     "rank": 32,
     "isNew": false,
-    "delta": 0
+    "delta": -2
    },
    {
     "tkr": "DELL",
@@ -34848,9 +35053,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 5.88,
+    "score": 5.84,
     "lastMention": "2026-12-04",
-    "quietDays": 12,
+    "quietDays": 13,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-11-30",
@@ -34940,26 +35145,26 @@ const DATA = {
      "sincePx": 328.4,
      "sinceDate": "2026-11-30",
      "firstAfter": false,
-     "last": 312.265,
-     "lastDate": "2026-12-16",
+     "last": 345.91,
+     "lastDate": "2026-12-17",
      "benchSince": 449.22,
-     "benchLast": 428.98,
-     "r": -0.0491,
-     "rb": -0.0451,
-     "rel": -0.0043,
-     "days": 16,
+     "benchLast": 455.24,
+     "r": 0.0533,
+     "rb": 0.0134,
+     "rel": 0.0394,
+     "days": 17,
      "frozen": false,
      "addPx": 328.4,
      "g": {
       "from": "2026-11-30",
       "to": null,
-      "days": 16,
-      "r": -0.0491,
-      "rb": -0.0451,
-      "rel": -0.0043,
-      "adj": -0.0043,
+      "days": 17,
+      "r": 0.0533,
+      "rb": 0.0134,
+      "rel": 0.0394,
+      "adj": 0.0394,
       "graded": false,
-      "gradeIn": 74,
+      "gradeIn": 73,
       "stance": "bull"
      }
     },
@@ -34973,7 +35178,7 @@ const DATA = {
     "watchStale": false,
     "rank": 33,
     "isNew": false,
-    "delta": -6
+    "delta": -2
    },
    {
     "tkr": "MA",
@@ -34984,9 +35189,9 @@ const DATA = {
     "bench": "XLF",
     "benchName": "Financials (XLF)",
     "status": "active",
-    "score": 5.84,
+    "score": 5.8,
     "lastMention": "2026-12-15",
-    "quietDays": 1,
+    "quietDays": 2,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -35091,24 +35296,24 @@ const DATA = {
      "sincePx": 547.44,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 635.125,
-     "lastDate": "2026-12-16",
+     "last": 643.17,
+     "lastDate": "2026-12-17",
      "benchSince": 56.04,
-     "benchLast": 52.64,
-     "r": 0.1602,
-     "rb": -0.0607,
-     "rel": 0.2351,
-     "days": 149,
+     "benchLast": 53.675,
+     "r": 0.1749,
+     "rb": -0.0422,
+     "rel": 0.2266,
+     "days": 150,
      "frozen": false,
      "addPx": 547.44,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": 0.1602,
-      "rb": -0.0607,
-      "rel": 0.2351,
-      "adj": 0.2351,
+      "days": 150,
+      "r": 0.1749,
+      "rb": -0.0422,
+      "rel": 0.2266,
+      "adj": 0.2266,
       "graded": false,
       "gradeIn": null,
       "stance": "two"
@@ -35124,7 +35329,7 @@ const DATA = {
     "watchStale": false,
     "rank": 34,
     "isNew": false,
-    "delta": -1
+    "delta": 1
    },
    {
     "tkr": "NET",
@@ -35135,9 +35340,9 @@ const DATA = {
     "bench": "IGV",
     "benchName": "Software (IGV)",
     "status": "active",
-    "score": 5.72,
+    "score": 5.67,
     "lastMention": "2026-12-14",
-    "quietDays": 2,
+    "quietDays": 3,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-12-13",
@@ -35227,26 +35432,26 @@ const DATA = {
      "sincePx": 309.43,
      "sinceDate": "2026-12-11",
      "firstAfter": false,
-     "last": 350.035,
-     "lastDate": "2026-12-16",
+     "last": 362.43,
+     "lastDate": "2026-12-17",
      "benchSince": 97.09,
-     "benchLast": 97.63,
-     "r": 0.1312,
-     "rb": 0.0056,
-     "rel": 0.125,
-     "days": 3,
+     "benchLast": 99.47,
+     "r": 0.1713,
+     "rb": 0.0245,
+     "rel": 0.1433,
+     "days": 4,
      "frozen": false,
      "addPx": 309.43,
      "g": {
       "from": "2026-12-13",
       "to": null,
-      "days": 3,
-      "r": 0.1312,
-      "rb": 0.0056,
-      "rel": 0.125,
-      "adj": 0.125,
+      "days": 4,
+      "r": 0.1713,
+      "rb": 0.0245,
+      "rel": 0.1433,
+      "adj": 0.1433,
       "graded": false,
-      "gradeIn": 87,
+      "gradeIn": 86,
       "stance": "bull"
      }
     },
@@ -35271,9 +35476,9 @@ const DATA = {
     "bench": "XLP",
     "benchName": "XLP",
     "status": "active",
-    "score": 5.41,
+    "score": 5.37,
     "lastMention": "2026-12-11",
-    "quietDays": 5,
+    "quietDays": 6,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-11-08",
@@ -35368,24 +35573,24 @@ const DATA = {
      "sincePx": 125.52,
      "sinceDate": "2026-11-06",
      "firstAfter": false,
-     "last": 119.555,
-     "lastDate": "2026-12-16",
+     "last": 118.91,
+     "lastDate": "2026-12-17",
      "benchSince": 90.08,
-     "benchLast": 87.01,
-     "r": -0.0475,
-     "rb": -0.0341,
-     "rel": -0.0139,
-     "days": 38,
+     "benchLast": 87.58,
+     "r": -0.0527,
+     "rb": -0.0278,
+     "rel": -0.0256,
+     "days": 39,
      "frozen": false,
      "addPx": 125.52,
      "g": {
       "from": "2026-12-02",
       "to": null,
-      "days": 14,
-      "r": -0.0559,
-      "rb": -0.0508,
-      "rel": -0.0054,
-      "adj": -0.0054,
+      "days": 15,
+      "r": -0.061,
+      "rb": -0.0446,
+      "rel": -0.0172,
+      "adj": -0.0172,
       "graded": false,
       "gradeIn": null,
       "stance": "two"
@@ -35414,7 +35619,7 @@ const DATA = {
     "watchStale": false,
     "rank": 36,
     "isNew": false,
-    "delta": -7
+    "delta": -4
    },
    {
     "tkr": "BX",
@@ -35425,9 +35630,9 @@ const DATA = {
     "bench": "XLF",
     "benchName": "Financials (XLF)",
     "status": "active",
-    "score": 5.36,
+    "score": 5.32,
     "lastMention": "2026-12-15",
-    "quietDays": 1,
+    "quietDays": 2,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-18",
@@ -35517,24 +35722,24 @@ const DATA = {
      "sincePx": 140.59,
      "sinceDate": "2026-08-18",
      "firstAfter": false,
-     "last": 108.75,
-     "lastDate": "2026-12-16",
+     "last": 111.125,
+     "lastDate": "2026-12-17",
      "benchSince": 57.84,
-     "benchLast": 52.64,
-     "r": -0.2265,
-     "rb": -0.0899,
-     "rel": -0.1501,
-     "days": 120,
+     "benchLast": 53.675,
+     "r": -0.2096,
+     "rb": -0.072,
+     "rel": -0.1482,
+     "days": 121,
      "frozen": false,
      "addPx": 140.59,
      "g": {
       "from": "2026-08-18",
       "to": null,
-      "days": 120,
-      "r": -0.2265,
-      "rb": -0.0899,
-      "rel": -0.1501,
-      "adj": -0.1501,
+      "days": 121,
+      "r": -0.2096,
+      "rb": -0.072,
+      "rel": -0.1482,
+      "adj": -0.1482,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -35550,7 +35755,7 @@ const DATA = {
     "watchStale": false,
     "rank": 37,
     "isNew": false,
-    "delta": -7
+    "delta": -3
    },
    {
     "tkr": "SLV",
@@ -35561,9 +35766,9 @@ const DATA = {
     "bench": "SPY",
     "benchName": "S&P 500 (SPY)",
     "status": "active",
-    "score": 4.55,
+    "score": 4.52,
     "lastMention": "2026-12-12",
-    "quietDays": 4,
+    "quietDays": 5,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-28",
@@ -35653,24 +35858,24 @@ const DATA = {
      "sincePx": 60.02,
      "sinceDate": "2026-08-28",
      "firstAfter": false,
-     "last": 38.015,
-     "lastDate": "2026-12-16",
+     "last": 39.06,
+     "lastDate": "2026-12-17",
      "benchSince": 769.35,
-     "benchLast": 691.325,
-     "r": -0.3666,
-     "rb": -0.1014,
-     "rel": -0.2951,
-     "days": 110,
+     "benchLast": 710.43,
+     "r": -0.3492,
+     "rb": -0.0766,
+     "rel": -0.2952,
+     "days": 111,
      "frozen": false,
      "addPx": 60.02,
      "g": {
       "from": "2026-08-28",
       "to": null,
-      "days": 110,
-      "r": -0.3666,
-      "rb": -0.1014,
-      "rel": -0.2951,
-      "adj": -0.2951,
+      "days": 111,
+      "r": -0.3492,
+      "rb": -0.0766,
+      "rel": -0.2952,
+      "adj": -0.2952,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -35678,7 +35883,7 @@ const DATA = {
     },
     "stanceSince": "2026-08-28",
     "recent": {
-     "n": 2,
+     "n": 1,
      "share": 1
     },
     "periods": [],
@@ -35686,7 +35891,7 @@ const DATA = {
     "watchStale": false,
     "rank": 38,
     "isNew": false,
-    "delta": 2
+    "delta": -2
    },
    {
     "tkr": "SNDK",
@@ -35697,9 +35902,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "active",
-    "score": 4.5,
+    "score": 4.47,
     "lastMention": "2026-12-13",
-    "quietDays": 3,
+    "quietDays": 4,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-11-04",
@@ -35799,24 +36004,24 @@ const DATA = {
      "sincePx": 129.675,
      "sinceDate": "2026-11-04",
      "firstAfter": false,
-     "last": 88.1,
-     "lastDate": "2026-12-16",
+     "last": 94.68,
+     "lastDate": "2026-12-17",
      "benchSince": 504.27,
-     "benchLast": 428.98,
-     "r": -0.3206,
-     "rb": -0.1493,
-     "rel": -0.2014,
-     "days": 42,
+     "benchLast": 455.24,
+     "r": -0.2699,
+     "rb": -0.0972,
+     "rel": -0.1912,
+     "days": 43,
      "frozen": false,
      "addPx": 129.675,
      "g": {
       "from": "2026-12-10",
       "to": null,
-      "days": 6,
-      "r": 0.0313,
-      "rb": 0.0375,
-      "rel": -0.006,
-      "adj": -0.006,
+      "days": 7,
+      "r": 0.1083,
+      "rb": 0.101,
+      "rel": 0.0066,
+      "adj": 0.0066,
       "graded": false,
       "gradeIn": null,
       "stance": "two"
@@ -35857,7 +36062,7 @@ const DATA = {
     "watchStale": false,
     "rank": 39,
     "isNew": false,
-    "delta": -2
+    "delta": 0
    },
    {
     "tkr": "BLK",
@@ -35868,9 +36073,9 @@ const DATA = {
     "bench": "XLF",
     "benchName": "Financials (XLF)",
     "status": "active",
-    "score": 3.71,
+    "score": 3.68,
     "lastMention": "2026-12-09",
-    "quietDays": 7,
+    "quietDays": 8,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-18",
@@ -35948,24 +36153,24 @@ const DATA = {
      "sincePx": 1154.35,
      "sinceDate": "2026-08-18",
      "firstAfter": false,
-     "last": 1061.925,
-     "lastDate": "2026-12-16",
+     "last": 1091.68,
+     "lastDate": "2026-12-17",
      "benchSince": 57.84,
-     "benchLast": 52.64,
-     "r": -0.0801,
-     "rb": -0.0899,
-     "rel": 0.0108,
-     "days": 120,
+     "benchLast": 53.675,
+     "r": -0.0543,
+     "rb": -0.072,
+     "rel": 0.0191,
+     "days": 121,
      "frozen": false,
      "addPx": 1154.35,
      "g": {
       "from": "2026-08-18",
       "to": null,
-      "days": 120,
-      "r": -0.0801,
-      "rb": -0.0899,
-      "rel": 0.0108,
-      "adj": 0.0108,
+      "days": 121,
+      "r": -0.0543,
+      "rb": -0.072,
+      "rel": 0.0191,
+      "adj": 0.0191,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -35981,7 +36186,7 @@ const DATA = {
     "watchStale": false,
     "rank": 40,
     "isNew": false,
-    "delta": 7
+    "delta": -2
    },
    {
     "tkr": "CSCO",
@@ -35992,9 +36197,9 @@ const DATA = {
     "bench": "XLK",
     "benchName": "XLK",
     "status": "active",
-    "score": 3.66,
+    "score": 3.63,
     "lastMention": "2026-12-02",
-    "quietDays": 14,
+    "quietDays": 15,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-11-22",
@@ -36084,26 +36289,26 @@ const DATA = {
      "sincePx": 90.64,
      "sinceDate": "2026-11-20",
      "firstAfter": false,
-     "last": 121.24,
-     "lastDate": "2026-12-16",
+     "last": 122.81,
+     "lastDate": "2026-12-17",
      "benchSince": 149.01,
-     "benchLast": 155.72,
-     "r": 0.3376,
-     "rb": 0.045,
-     "rel": 0.28,
-     "days": 24,
+     "benchLast": 162.08,
+     "r": 0.3549,
+     "rb": 0.0877,
+     "rel": 0.2457,
+     "days": 25,
      "frozen": false,
      "addPx": 90.64,
      "g": {
       "from": "2026-11-22",
       "to": null,
-      "days": 24,
-      "r": 0.3376,
-      "rb": 0.045,
-      "rel": 0.28,
-      "adj": 0.28,
+      "days": 25,
+      "r": 0.3549,
+      "rb": 0.0877,
+      "rel": 0.2457,
+      "adj": 0.2457,
       "graded": false,
-      "gradeIn": 66,
+      "gradeIn": 65,
       "stance": "bull"
      }
     },
@@ -36117,7 +36322,7 @@ const DATA = {
     "watchStale": false,
     "rank": 41,
     "isNew": false,
-    "delta": -3
+    "delta": -1
    },
    {
     "tkr": "MSTR",
@@ -36128,9 +36333,9 @@ const DATA = {
     "bench": "BTC-USD",
     "benchName": "Bitcoin",
     "status": "active",
-    "score": 3.56,
+    "score": 3.53,
     "lastMention": "2026-12-09",
-    "quietDays": 7,
+    "quietDays": 8,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-28",
@@ -36214,24 +36419,24 @@ const DATA = {
      "sincePx": 127.31,
      "sinceDate": "2026-08-28",
      "firstAfter": false,
-     "last": 55.338,
-     "lastDate": "2026-12-16",
+     "last": 58.165,
+     "lastDate": "2026-12-17",
      "benchSince": 77830.2891,
-     "benchLast": 43537.18,
-     "r": -0.5653,
-     "rb": -0.4406,
-     "rel": -0.2229,
-     "days": 110,
+     "benchLast": 45943.08,
+     "r": -0.5431,
+     "rb": -0.4097,
+     "rel": -0.226,
+     "days": 111,
      "frozen": false,
      "addPx": 127.31,
      "g": {
       "from": "2026-08-28",
       "to": null,
-      "days": 110,
-      "r": -0.5653,
-      "rb": -0.4406,
-      "rel": -0.2229,
-      "adj": -0.2229,
+      "days": 111,
+      "r": -0.5431,
+      "rb": -0.4097,
+      "rel": -0.226,
+      "adj": -0.226,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -36247,7 +36452,7 @@ const DATA = {
     "watchStale": false,
     "rank": 42,
     "isNew": false,
-    "delta": 15
+    "delta": -1
    },
    {
     "tkr": "GEV",
@@ -36258,9 +36463,9 @@ const DATA = {
     "bench": "XLI",
     "benchName": "Industrials (XLI)",
     "status": "active",
-    "score": 3.36,
+    "score": 3.34,
     "lastMention": "2026-12-02",
-    "quietDays": 14,
+    "quietDays": 15,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -36360,24 +36565,24 @@ const DATA = {
      "sincePx": 1079.1801,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 743.91,
-     "lastDate": "2026-12-16",
+     "last": 798.475,
+     "lastDate": "2026-12-17",
      "benchSince": 178.12,
-     "benchLast": 159.57,
-     "r": -0.3107,
-     "rb": -0.1041,
-     "rel": -0.2305,
-     "days": 149,
+     "benchLast": 162.64,
+     "r": -0.2601,
+     "rb": -0.0869,
+     "rel": -0.1897,
+     "days": 150,
      "frozen": false,
      "addPx": 1079.1801,
      "g": {
       "from": "2026-11-23",
       "to": null,
-      "days": 23,
-      "r": -0.0169,
-      "rb": -0.0178,
-      "rel": 0.001,
-      "adj": 0.001,
+      "days": 24,
+      "r": 0.0552,
+      "rb": 0.001,
+      "rel": 0.0541,
+      "adj": 0.0541,
       "graded": false,
       "gradeIn": null,
       "stance": "two"
@@ -36406,7 +36611,7 @@ const DATA = {
     "watchStale": false,
     "rank": 43,
     "isNew": false,
-    "delta": -4
+    "delta": -1
    },
    {
     "tkr": "NFLX",
@@ -36417,9 +36622,9 @@ const DATA = {
     "bench": "QQQ",
     "benchName": "Nasdaq-100 (QQQ)",
     "status": "active",
-    "score": 3.3,
+    "score": 3.27,
     "lastMention": "2026-12-15",
-    "quietDays": 1,
+    "quietDays": 2,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-11-08",
@@ -36509,26 +36714,26 @@ const DATA = {
      "sincePx": 63.41,
      "sinceDate": "2026-11-06",
      "firstAfter": false,
-     "last": 58.6,
-     "lastDate": "2026-12-16",
+     "last": 59.445,
+     "lastDate": "2026-12-17",
      "benchSince": 656.1,
-     "benchLast": 634.65,
-     "r": -0.0759,
-     "rb": -0.0327,
-     "rel": -0.0446,
-     "days": 38,
+     "benchLast": 656.84,
+     "r": -0.0625,
+     "rb": 0.0011,
+     "rel": -0.0636,
+     "days": 39,
      "frozen": false,
      "addPx": 63.41,
      "g": {
       "from": "2026-11-08",
       "to": null,
-      "days": 38,
-      "r": -0.0759,
-      "rb": -0.0327,
-      "rel": -0.0446,
-      "adj": 0.0446,
+      "days": 39,
+      "r": -0.0625,
+      "rb": 0.0011,
+      "rel": -0.0636,
+      "adj": 0.0636,
       "graded": false,
-      "gradeIn": 52,
+      "gradeIn": 51,
       "stance": "bear"
      }
     },
@@ -36547,7 +36752,7 @@ const DATA = {
     "watchStale": false,
     "rank": 44,
     "isNew": false,
-    "delta": 0
+    "delta": -1
    },
    {
     "tkr": "FIG",
@@ -36558,9 +36763,9 @@ const DATA = {
     "bench": "IGV",
     "benchName": "Software (IGV)",
     "status": "active",
-    "score": 3.23,
+    "score": 3.2,
     "lastMention": "2026-12-14",
-    "quietDays": 2,
+    "quietDays": 3,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -36626,24 +36831,24 @@ const DATA = {
      "sincePx": 24.02,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 14.516,
-     "lastDate": "2026-12-16",
+     "last": 15.01,
+     "lastDate": "2026-12-17",
      "benchSince": 92.98,
-     "benchLast": 97.63,
-     "r": -0.3957,
-     "rb": 0.05,
-     "rel": -0.4245,
-     "days": 149,
+     "benchLast": 99.47,
+     "r": -0.3751,
+     "rb": 0.0698,
+     "rel": -0.4159,
+     "days": 150,
      "frozen": false,
      "addPx": 24.02,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.3957,
-      "rb": 0.05,
-      "rel": -0.4245,
-      "adj": 0.4245,
+      "days": 150,
+      "r": -0.3751,
+      "rb": 0.0698,
+      "rel": -0.4159,
+      "adj": 0.4159,
       "graded": true,
       "gradeIn": null,
       "stance": "bear"
@@ -36659,7 +36864,7 @@ const DATA = {
     "watchStale": false,
     "rank": 45,
     "isNew": false,
-    "delta": 4
+    "delta": 5
    },
    {
     "tkr": "RSP",
@@ -36670,9 +36875,9 @@ const DATA = {
     "bench": "SPY",
     "benchName": "S&P 500 (SPY)",
     "status": "fading",
-    "score": 2.98,
+    "score": 2.96,
     "lastMention": "2026-12-14",
-    "quietDays": 2,
+    "quietDays": 3,
     "fadingSince": "2026-12-16",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-12-06",
@@ -36749,24 +36954,24 @@ const DATA = {
      "sincePx": 219.78,
      "sinceDate": "2026-12-04",
      "firstAfter": false,
-     "last": 207.28,
-     "lastDate": "2026-12-16",
+     "last": 210.89,
+     "lastDate": "2026-12-17",
      "benchSince": 728.08,
-     "benchLast": 691.325,
-     "r": -0.0569,
-     "rb": -0.0505,
-     "rel": -0.0067,
-     "days": 10,
+     "benchLast": 710.43,
+     "r": -0.0404,
+     "rb": -0.0242,
+     "rel": -0.0166,
+     "days": 11,
      "frozen": false,
      "addPx": 219.78,
      "g": {
       "from": "2026-12-06",
       "to": null,
-      "days": 10,
-      "r": -0.0569,
-      "rb": -0.0505,
-      "rel": -0.0067,
-      "adj": -0.0067,
+      "days": 11,
+      "r": -0.0404,
+      "rb": -0.0242,
+      "rel": -0.0166,
+      "adj": -0.0166,
       "graded": false,
       "gradeIn": null,
       "stance": "monitor"
@@ -36782,7 +36987,7 @@ const DATA = {
     "watchStale": false,
     "rank": 46,
     "isNew": false,
-    "delta": null
+    "delta": 1
    },
    {
     "tkr": "NOW",
@@ -36793,9 +36998,9 @@ const DATA = {
     "bench": "IGV",
     "benchName": "Software (IGV)",
     "status": "fading",
-    "score": 2.93,
+    "score": 2.91,
     "lastMention": "2026-12-14",
-    "quietDays": 2,
+    "quietDays": 3,
     "fadingSince": "2026-11-24",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-07-20",
@@ -36884,24 +37089,24 @@ const DATA = {
      "sincePx": 104.7,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 76.47,
-     "lastDate": "2026-12-16",
+     "last": 76.95,
+     "lastDate": "2026-12-17",
      "benchSince": 92.98,
-     "benchLast": 97.63,
-     "r": -0.2696,
-     "rb": 0.05,
-     "rel": -0.3044,
-     "days": 149,
+     "benchLast": 99.47,
+     "r": -0.265,
+     "rb": 0.0698,
+     "rel": -0.313,
+     "days": 150,
      "frozen": false,
      "addPx": 104.7,
      "g": {
       "from": "2026-12-14",
       "to": null,
-      "days": 2,
-      "r": -0.0195,
-      "rb": 0.017,
-      "rel": -0.0359,
-      "adj": -0.0359,
+      "days": 3,
+      "r": -0.0133,
+      "rb": 0.0361,
+      "rel": -0.0478,
+      "adj": -0.0478,
       "graded": false,
       "gradeIn": null,
       "stance": "two"
@@ -36930,7 +37135,7 @@ const DATA = {
     "watchStale": false,
     "rank": 47,
     "isNew": false,
-    "delta": -2
+    "delta": -1
    },
    {
     "tkr": "ALAB",
@@ -36941,9 +37146,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "fading",
-    "score": 2.9,
+    "score": 2.88,
     "lastMention": "2026-12-08",
-    "quietDays": 3,
+    "quietDays": 4,
     "fadingSince": "2026-12-13",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-12-13",
@@ -37003,26 +37208,26 @@ const DATA = {
      "sincePx": 187.07,
      "sinceDate": "2026-12-11",
      "firstAfter": false,
-     "last": 199.52,
-     "lastDate": "2026-12-16",
+     "last": 229.52,
+     "lastDate": "2026-12-17",
      "benchSince": 427.03,
-     "benchLast": 428.98,
-     "r": 0.0666,
-     "rb": 0.0046,
-     "rel": 0.0617,
-     "days": 3,
+     "benchLast": 455.24,
+     "r": 0.2269,
+     "rb": 0.0661,
+     "rel": 0.1509,
+     "days": 4,
      "frozen": false,
      "addPx": 187.07,
      "g": {
       "from": "2026-12-13",
       "to": null,
-      "days": 3,
-      "r": 0.0666,
-      "rb": 0.0046,
-      "rel": 0.0617,
-      "adj": 0.0617,
+      "days": 4,
+      "r": 0.2269,
+      "rb": 0.0661,
+      "rel": 0.1509,
+      "adj": 0.1509,
       "graded": false,
-      "gradeIn": 87,
+      "gradeIn": 86,
       "stance": "bull"
      }
     },
@@ -37047,9 +37252,9 @@ const DATA = {
     "bench": "XLI",
     "benchName": "Industrials (XLI)",
     "status": "fading",
-    "score": 2.83,
+    "score": 2.8,
     "lastMention": "2026-12-02",
-    "quietDays": 14,
+    "quietDays": 15,
     "fadingSince": "2026-12-10",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-07-20",
@@ -37144,24 +37349,24 @@ const DATA = {
      "sincePx": 401.41,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 312.17,
-     "lastDate": "2026-12-16",
+     "last": 328.33,
+     "lastDate": "2026-12-17",
      "benchSince": 178.12,
-     "benchLast": 159.57,
-     "r": -0.2223,
-     "rb": -0.1041,
-     "rel": -0.1319,
-     "days": 149,
+     "benchLast": 162.64,
+     "r": -0.1821,
+     "rb": -0.0869,
+     "rel": -0.1042,
+     "days": 150,
      "frozen": false,
      "addPx": 401.41,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.2223,
-      "rb": -0.1041,
-      "rel": -0.1319,
-      "adj": -0.1319,
+      "days": 150,
+      "r": -0.1821,
+      "rb": -0.0869,
+      "rel": -0.1042,
+      "adj": -0.1042,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -37177,7 +37382,7 @@ const DATA = {
     "watchStale": false,
     "rank": 49,
     "isNew": false,
-    "delta": -8
+    "delta": -5
    },
    {
     "tkr": "CRCL",
@@ -37188,11 +37393,11 @@ const DATA = {
     "bench": "BTC-USD",
     "benchName": "Bitcoin",
     "status": "fading",
-    "score": 2.74,
+    "score": 2.72,
     "lastMention": "2026-11-10",
-    "quietDays": 36,
+    "quietDays": 37,
     "fadingSince": "2026-12-05",
-    "fadeReason": "No new mention in 36 days",
+    "fadeReason": "No new mention in 37 days",
     "added": "2026-07-20",
     "since": "2026-07-20",
     "readded": null,
@@ -37295,24 +37500,24 @@ const DATA = {
      "sincePx": 65.45,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 40.62,
-     "lastDate": "2026-12-16",
+     "last": 43.485,
+     "lastDate": "2026-12-17",
      "benchSince": 65230.0273,
-     "benchLast": 43537.18,
-     "r": -0.3794,
-     "rb": -0.3326,
-     "rel": -0.0701,
-     "days": 149,
+     "benchLast": 45943.08,
+     "r": -0.3356,
+     "rb": -0.2957,
+     "rel": -0.0567,
+     "days": 150,
      "frozen": false,
      "addPx": 65.45,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.3794,
-      "rb": -0.3326,
-      "rel": -0.0701,
-      "adj": -0.0701,
+      "days": 150,
+      "r": -0.3356,
+      "rb": -0.2957,
+      "rel": -0.0567,
+      "adj": -0.0567,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -37328,7 +37533,7 @@ const DATA = {
     "watchStale": false,
     "rank": 50,
     "isNew": false,
-    "delta": -7
+    "delta": -5
    },
    {
     "tkr": "ABNB",
@@ -37339,9 +37544,9 @@ const DATA = {
     "bench": "XLY",
     "benchName": "Consumer discretionary (XLY)",
     "status": "fading",
-    "score": 2.53,
+    "score": 2.51,
     "lastMention": "2026-11-19",
-    "quietDays": 27,
+    "quietDays": 28,
     "fadingSince": "2026-11-24",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-08-28",
@@ -37407,24 +37612,24 @@ const DATA = {
      "sincePx": 189.43,
      "sinceDate": "2026-08-28",
      "firstAfter": false,
-     "last": 179.335,
-     "lastDate": "2026-12-16",
+     "last": 182.178,
+     "lastDate": "2026-12-17",
      "benchSince": 117.21,
-     "benchLast": 112.7,
-     "r": -0.0533,
-     "rb": -0.0385,
-     "rel": -0.0154,
-     "days": 110,
+     "benchLast": 114.9,
+     "r": -0.0383,
+     "rb": -0.0197,
+     "rel": -0.0189,
+     "days": 111,
      "frozen": false,
      "addPx": 189.43,
      "g": {
       "from": "2026-08-28",
       "to": null,
-      "days": 110,
-      "r": -0.0533,
-      "rb": -0.0385,
-      "rel": -0.0154,
-      "adj": -0.0154,
+      "days": 111,
+      "r": -0.0383,
+      "rb": -0.0197,
+      "rel": -0.0189,
+      "adj": -0.0189,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -37440,7 +37645,7 @@ const DATA = {
     "watchStale": false,
     "rank": 51,
     "isNew": false,
-    "delta": -5
+    "delta": -3
    },
    {
     "tkr": "BE",
@@ -37451,9 +37656,9 @@ const DATA = {
     "bench": "XLI",
     "benchName": "Industrials (XLI)",
     "status": "fading",
-    "score": 2.47,
+    "score": 2.45,
     "lastMention": "2026-11-24",
-    "quietDays": 22,
+    "quietDays": 23,
     "fadingSince": "2026-11-30",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-07-20",
@@ -37530,26 +37735,26 @@ const DATA = {
      "sincePx": 156.41,
      "sinceDate": "2026-11-24",
      "firstAfter": false,
-     "last": 185.99,
-     "lastDate": "2026-12-16",
+     "last": 212.26,
+     "lastDate": "2026-12-17",
      "benchSince": 161.61,
-     "benchLast": 159.57,
-     "r": 0.1891,
-     "rb": -0.0126,
-     "rel": 0.2043,
-     "days": 22,
+     "benchLast": 162.64,
+     "r": 0.3571,
+     "rb": 0.0064,
+     "rel": 0.3485,
+     "days": 23,
      "frozen": false,
      "addPx": 197.06,
      "g": {
       "from": "2026-11-24",
       "to": null,
-      "days": 22,
-      "r": 0.1891,
-      "rb": -0.0126,
-      "rel": 0.2043,
-      "adj": 0.2043,
+      "days": 23,
+      "r": 0.3571,
+      "rb": 0.0064,
+      "rel": 0.3485,
+      "adj": 0.3485,
       "graded": false,
-      "gradeIn": 68,
+      "gradeIn": 67,
       "stance": "bull"
      }
     },
@@ -37563,7 +37768,7 @@ const DATA = {
     "watchStale": false,
     "rank": 52,
     "isNew": false,
-    "delta": -4
+    "delta": -3
    },
    {
     "tkr": "NVO",
@@ -37574,11 +37779,11 @@ const DATA = {
     "bench": "XLV",
     "benchName": "Health care (XLV)",
     "status": "fading",
-    "score": 1.91,
+    "score": 1.89,
     "lastMention": "2026-11-11",
-    "quietDays": 35,
+    "quietDays": 36,
     "fadingSince": "2026-11-23",
-    "fadeReason": "No new mention in 35 days",
+    "fadeReason": "No new mention in 36 days",
     "added": "2026-08-10",
     "since": "2026-08-10",
     "readded": null,
@@ -37636,24 +37841,24 @@ const DATA = {
      "sincePx": 47.73,
      "sinceDate": "2026-08-10",
      "firstAfter": false,
-     "last": 39.77,
-     "lastDate": "2026-12-16",
+     "last": 39.544,
+     "lastDate": "2026-12-17",
      "benchSince": 168.44,
-     "benchLast": 174.205,
-     "r": -0.1668,
-     "rb": 0.0342,
-     "rel": -0.1943,
-     "days": 128,
+     "benchLast": 176.25,
+     "r": -0.1715,
+     "rb": 0.0464,
+     "rel": -0.2082,
+     "days": 129,
      "frozen": false,
      "addPx": 47.73,
      "g": {
       "from": "2026-08-10",
       "to": null,
-      "days": 128,
-      "r": -0.1668,
-      "rb": 0.0342,
-      "rel": -0.1943,
-      "adj": -0.1943,
+      "days": 129,
+      "r": -0.1715,
+      "rb": 0.0464,
+      "rel": -0.2082,
+      "adj": -0.2082,
       "graded": false,
       "gradeIn": null,
       "stance": "two"
@@ -37680,9 +37885,9 @@ const DATA = {
     "bench": "XLU",
     "benchName": "Utilities (XLU)",
     "status": "fading",
-    "score": 1.91,
+    "score": 1.89,
     "lastMention": "2026-11-20",
-    "quietDays": 26,
+    "quietDays": 27,
     "fadingSince": "2026-11-23",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-07-20",
@@ -37742,24 +37947,24 @@ const DATA = {
      "sincePx": 253.5,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 245.985,
-     "lastDate": "2026-12-16",
+     "last": 259.885,
+     "lastDate": "2026-12-17",
      "benchSince": 44.94,
-     "benchLast": 41.74,
-     "r": -0.0296,
-     "rb": -0.0712,
-     "rel": 0.0447,
-     "days": 149,
+     "benchLast": 42.49,
+     "r": 0.0252,
+     "rb": -0.0545,
+     "rel": 0.0843,
+     "days": 150,
      "frozen": false,
      "addPx": 253.5,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.0296,
-      "rb": -0.0712,
-      "rel": 0.0447,
-      "adj": 0.0447,
+      "days": 150,
+      "r": 0.0252,
+      "rb": -0.0545,
+      "rel": 0.0843,
+      "adj": 0.0843,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -37775,7 +37980,7 @@ const DATA = {
     "watchStale": false,
     "rank": 54,
     "isNew": false,
-    "delta": -4
+    "delta": -2
    },
    {
     "tkr": "ANET",
@@ -37786,9 +37991,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "fading",
-    "score": 1.59,
+    "score": 1.57,
     "lastMention": "2026-12-02",
-    "quietDays": 14,
+    "quietDays": 15,
     "fadingSince": "2026-11-23",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-07-20",
@@ -37877,26 +38082,26 @@ const DATA = {
      "sincePx": 170.8,
      "sinceDate": "2026-11-06",
      "firstAfter": false,
-     "last": 198.84,
-     "lastDate": "2026-12-16",
+     "last": 212.15,
+     "lastDate": "2026-12-17",
      "benchSince": 463.96,
-     "benchLast": 428.98,
-     "r": 0.1642,
-     "rb": -0.0754,
-     "rel": 0.2591,
-     "days": 40,
+     "benchLast": 455.24,
+     "r": 0.2421,
+     "rb": -0.0188,
+     "rel": 0.2659,
+     "days": 41,
      "frozen": false,
      "addPx": 169.35,
      "g": {
       "from": "2026-11-06",
       "to": null,
-      "days": 40,
-      "r": 0.1642,
-      "rb": -0.0754,
-      "rel": 0.2591,
-      "adj": 0.2591,
+      "days": 41,
+      "r": 0.2421,
+      "rb": -0.0188,
+      "rel": 0.2659,
+      "adj": 0.2659,
       "graded": false,
-      "gradeIn": 50,
+      "gradeIn": 49,
       "stance": "bull"
      }
     },
@@ -37910,7 +38115,7 @@ const DATA = {
     "watchStale": false,
     "rank": 55,
     "isNew": false,
-    "delta": -3
+    "delta": -2
    },
    {
     "tkr": "VRT",
@@ -37921,9 +38126,9 @@ const DATA = {
     "bench": "XLI",
     "benchName": "Industrials (XLI)",
     "status": "fading",
-    "score": 1.51,
+    "score": 1.5,
     "lastMention": "2026-11-23",
-    "quietDays": 23,
+    "quietDays": 24,
     "fadingSince": "2026-11-23",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-07-20",
@@ -37988,24 +38193,24 @@ const DATA = {
      "sincePx": 291.67,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 177.145,
-     "lastDate": "2026-12-16",
+     "last": 193.49,
+     "lastDate": "2026-12-17",
      "benchSince": 178.12,
-     "benchLast": 159.57,
-     "r": -0.3927,
-     "rb": -0.1041,
-     "rel": -0.322,
-     "days": 149,
+     "benchLast": 162.64,
+     "r": -0.3366,
+     "rb": -0.0869,
+     "rel": -0.2735,
+     "days": 150,
      "frozen": false,
      "addPx": 291.67,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.3927,
-      "rb": -0.1041,
-      "rel": -0.322,
-      "adj": -0.322,
+      "days": 150,
+      "r": -0.3366,
+      "rb": -0.0869,
+      "rel": -0.2735,
+      "adj": -0.2735,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -38021,7 +38226,7 @@ const DATA = {
     "watchStale": false,
     "rank": 56,
     "isNew": false,
-    "delta": -3
+    "delta": -2
    },
    {
     "tkr": "MRVL",
@@ -38032,9 +38237,9 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "fading",
-    "score": 1.48,
+    "score": 1.47,
     "lastMention": "2026-11-21",
-    "quietDays": 25,
+    "quietDays": 26,
     "fadingSince": "2026-11-23",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-07-20",
@@ -38129,24 +38334,24 @@ const DATA = {
      "sincePx": 194.94,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 157.99,
-     "lastDate": "2026-12-16",
+     "last": 168.55,
+     "lastDate": "2026-12-17",
      "benchSince": 558.83,
-     "benchLast": 428.98,
-     "r": -0.1895,
-     "rb": -0.2324,
-     "rel": 0.0558,
-     "days": 149,
+     "benchLast": 455.24,
+     "r": -0.1354,
+     "rb": -0.1854,
+     "rel": 0.0614,
+     "days": 150,
      "frozen": false,
      "addPx": 194.94,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.1895,
-      "rb": -0.2324,
-      "rel": 0.0558,
-      "adj": 0.0558,
+      "days": 150,
+      "r": -0.1354,
+      "rb": -0.1854,
+      "rel": 0.0614,
+      "adj": 0.0614,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -38154,15 +38359,15 @@ const DATA = {
     },
     "stanceSince": "2026-07-20",
     "recent": {
-     "n": 2,
-     "share": 0.56
+     "n": 1,
+     "share": 1
     },
     "periods": [],
     "nextEvents": [],
     "watchStale": false,
     "rank": 57,
     "isNew": false,
-    "delta": -3
+    "delta": -2
    },
    {
     "tkr": "PWR",
@@ -38173,9 +38378,9 @@ const DATA = {
     "bench": "XLI",
     "benchName": "Industrials (XLI)",
     "status": "fading",
-    "score": 1.42,
+    "score": 1.41,
     "lastMention": "2026-12-02",
-    "quietDays": 14,
+    "quietDays": 15,
     "fadingSince": "2026-11-23",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-07-20",
@@ -38258,24 +38463,24 @@ const DATA = {
      "sincePx": 632.56,
      "sinceDate": "2026-07-20",
      "firstAfter": false,
-     "last": 594.295,
-     "lastDate": "2026-12-16",
+     "last": 643.18,
+     "lastDate": "2026-12-17",
      "benchSince": 178.12,
-     "benchLast": 159.57,
-     "r": -0.0605,
-     "rb": -0.1041,
-     "rel": 0.0487,
-     "days": 149,
+     "benchLast": 162.64,
+     "r": 0.0168,
+     "rb": -0.0869,
+     "rel": 0.1136,
+     "days": 150,
      "frozen": false,
      "addPx": 632.56,
      "g": {
       "from": "2026-07-20",
       "to": null,
-      "days": 149,
-      "r": -0.0605,
-      "rb": -0.1041,
-      "rel": 0.0487,
-      "adj": 0.0487,
+      "days": 150,
+      "r": 0.0168,
+      "rb": -0.0869,
+      "rel": 0.1136,
+      "adj": 0.1136,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -38291,7 +38496,7 @@ const DATA = {
     "watchStale": false,
     "rank": 58,
     "isNew": false,
-    "delta": -2
+    "delta": -1
    },
    {
     "tkr": "LITE",
@@ -38302,11 +38507,11 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "fading",
-    "score": 1.18,
+    "score": 1.17,
     "lastMention": "2026-11-01",
-    "quietDays": 42,
+    "quietDays": 43,
     "fadingSince": "2026-11-23",
-    "fadeReason": "No new mention in 42 days",
+    "fadeReason": "No new mention in 43 days",
     "added": "2026-11-04",
     "since": "2026-11-04",
     "readded": null,
@@ -38376,26 +38581,26 @@ const DATA = {
      "sincePx": 626.75,
      "sinceDate": "2026-11-04",
      "firstAfter": false,
-     "last": 616.845,
-     "lastDate": "2026-12-16",
+     "last": 668,
+     "lastDate": "2026-12-17",
      "benchSince": 504.27,
-     "benchLast": 428.98,
-     "r": -0.0158,
-     "rb": -0.1493,
-     "rel": 0.1569,
-     "days": 42,
+     "benchLast": 455.24,
+     "r": 0.0658,
+     "rb": -0.0972,
+     "rel": 0.1806,
+     "days": 43,
      "frozen": false,
      "addPx": 626.75,
      "g": {
       "from": "2026-11-04",
       "to": null,
-      "days": 42,
-      "r": -0.0158,
-      "rb": -0.1493,
-      "rel": 0.1569,
-      "adj": 0.1569,
+      "days": 43,
+      "r": 0.0658,
+      "rb": -0.0972,
+      "rel": 0.1806,
+      "adj": 0.1806,
       "graded": false,
-      "gradeIn": 48,
+      "gradeIn": 47,
       "stance": "bull"
      }
     },
@@ -38420,9 +38625,9 @@ const DATA = {
     "bench": "GLD",
     "benchName": "Gold (GLD)",
     "status": "fading",
-    "score": 1.11,
+    "score": 1.1,
     "lastMention": "2026-12-11",
-    "quietDays": 5,
+    "quietDays": 6,
     "fadingSince": "2026-12-11",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-08-28",
@@ -38475,26 +38680,26 @@ const DATA = {
      "sincePx": 78.86,
      "sinceDate": "2026-12-11",
      "firstAfter": false,
-     "last": 74.865,
-     "lastDate": "2026-12-16",
+     "last": 76.85,
+     "lastDate": "2026-12-17",
      "benchSince": 340.79,
-     "benchLast": 334.11,
-     "r": -0.0507,
-     "rb": -0.0196,
-     "rel": -0.0317,
-     "days": 5,
+     "benchLast": 335.73,
+     "r": -0.0255,
+     "rb": -0.0148,
+     "rel": -0.0108,
+     "days": 6,
      "frozen": false,
      "addPx": 99.65,
      "g": {
       "from": "2026-12-11",
       "to": null,
-      "days": 5,
-      "r": -0.0507,
-      "rb": -0.0196,
-      "rel": -0.0317,
-      "adj": -0.0317,
+      "days": 6,
+      "r": -0.0255,
+      "rb": -0.0148,
+      "rel": -0.0108,
+      "adj": -0.0108,
       "graded": false,
-      "gradeIn": 85,
+      "gradeIn": 84,
       "stance": "bull"
      }
     },
@@ -38508,7 +38713,7 @@ const DATA = {
     "watchStale": false,
     "rank": 60,
     "isNew": true,
-    "delta": null
+    "delta": -1
    },
    {
     "tkr": "SIL",
@@ -38519,9 +38724,9 @@ const DATA = {
     "bench": "SLV",
     "benchName": "Silver (SLV)",
     "status": "fading",
-    "score": 1.11,
+    "score": 1.1,
     "lastMention": "2026-12-11",
-    "quietDays": 5,
+    "quietDays": 6,
     "fadingSince": "2026-12-11",
     "fadeReason": "Watch score under 3 (too few recent sources)",
     "added": "2026-08-28",
@@ -38574,26 +38779,26 @@ const DATA = {
      "sincePx": 70.39,
      "sinceDate": "2026-12-11",
      "firstAfter": false,
-     "last": 67.13,
-     "lastDate": "2026-12-16",
+     "last": 69.2,
+     "lastDate": "2026-12-17",
      "benchSince": 39.32,
-     "benchLast": 38.015,
-     "r": -0.0463,
-     "rb": -0.0332,
-     "rel": -0.0136,
-     "days": 5,
+     "benchLast": 39.06,
+     "r": -0.0169,
+     "rb": -0.0066,
+     "rel": -0.0104,
+     "days": 6,
      "frozen": false,
      "addPx": 99.14,
      "g": {
       "from": "2026-12-11",
       "to": null,
-      "days": 5,
-      "r": -0.0463,
-      "rb": -0.0332,
-      "rel": -0.0136,
-      "adj": -0.0136,
+      "days": 6,
+      "r": -0.0169,
+      "rb": -0.0066,
+      "rel": -0.0104,
+      "adj": -0.0104,
       "graded": false,
-      "gradeIn": 85,
+      "gradeIn": 84,
       "stance": "bull"
      }
     },
@@ -38607,7 +38812,7 @@ const DATA = {
     "watchStale": false,
     "rank": 61,
     "isNew": true,
-    "delta": null
+    "delta": -1
    },
    {
     "tkr": "GLW",
@@ -38618,11 +38823,11 @@ const DATA = {
     "bench": "SMH",
     "benchName": "Semiconductors (SMH)",
     "status": "fading",
-    "score": 0.98,
+    "score": 0.97,
     "lastMention": "2026-11-01",
-    "quietDays": 42,
+    "quietDays": 43,
     "fadingSince": "2026-11-23",
-    "fadeReason": "No new mention in 42 days",
+    "fadeReason": "No new mention in 43 days",
     "added": "2026-11-04",
     "since": "2026-11-04",
     "readded": null,
@@ -38674,40 +38879,40 @@ const DATA = {
      "sincePx": 118.77,
      "sinceDate": "2026-11-04",
      "firstAfter": false,
-     "last": 104.048,
-     "lastDate": "2026-12-16",
+     "last": 110.97,
+     "lastDate": "2026-12-17",
      "benchSince": 504.27,
-     "benchLast": 428.98,
-     "r": -0.124,
-     "rb": -0.1493,
-     "rel": 0.0298,
-     "days": 42,
+     "benchLast": 455.24,
+     "r": -0.0657,
+     "rb": -0.0972,
+     "rel": 0.035,
+     "days": 43,
      "frozen": false,
      "addPx": 118.77,
      "g": {
       "from": "2026-11-04",
       "to": null,
-      "days": 42,
-      "r": -0.124,
-      "rb": -0.1493,
-      "rel": 0.0298,
-      "adj": 0.0298,
+      "days": 43,
+      "r": -0.0657,
+      "rb": -0.0972,
+      "rel": 0.035,
+      "adj": 0.035,
       "graded": false,
-      "gradeIn": 48,
+      "gradeIn": 47,
       "stance": "bull"
      }
     },
     "stanceSince": "2026-11-04",
     "recent": {
-     "n": 1,
-     "share": 1
+     "n": 0,
+     "share": null
     },
     "periods": [],
     "nextEvents": [],
     "watchStale": false,
     "rank": 62,
     "isNew": false,
-    "delta": -3
+    "delta": -1
    },
    {
     "tkr": "DAL",
@@ -38720,9 +38925,9 @@ const DATA = {
     "status": "fading",
     "score": 0.82,
     "lastMention": "2026-11-04",
-    "quietDays": 42,
+    "quietDays": 43,
     "fadingSince": "2026-11-23",
-    "fadeReason": "No new mention in 42 days",
+    "fadeReason": "No new mention in 43 days",
     "added": "2026-08-28",
     "since": "2026-08-28",
     "readded": null,
@@ -38768,24 +38973,24 @@ const DATA = {
      "sincePx": 80.07,
      "sinceDate": "2026-08-28",
      "firstAfter": false,
-     "last": 79.74,
-     "lastDate": "2026-12-16",
+     "last": 79.44,
+     "lastDate": "2026-12-17",
      "benchSince": 177.14,
-     "benchLast": 159.57,
-     "r": -0.0041,
-     "rb": -0.0992,
-     "rel": 0.1055,
-     "days": 110,
+     "benchLast": 162.64,
+     "r": -0.0079,
+     "rb": -0.0819,
+     "rel": 0.0806,
+     "days": 111,
      "frozen": false,
      "addPx": 80.07,
      "g": {
       "from": "2026-08-28",
       "to": null,
-      "days": 110,
-      "r": -0.0041,
-      "rb": -0.0992,
-      "rel": 0.1055,
-      "adj": 0.1055,
+      "days": 111,
+      "r": -0.0079,
+      "rb": -0.0819,
+      "rel": 0.0806,
+      "adj": 0.0806,
       "graded": true,
       "gradeIn": null,
       "stance": "bull"
@@ -38801,7 +39006,7 @@ const DATA = {
     "watchStale": false,
     "rank": 63,
     "isNew": false,
-    "delta": -3
+    "delta": -1
    },
    {
     "tkr": "COHR",
@@ -38814,9 +39019,9 @@ const DATA = {
     "status": "fading",
     "score": 0.51,
     "lastMention": "2026-07-28",
-    "quietDays": 42,
+    "quietDays": 43,
     "fadingSince": "2026-11-23",
-    "fadeReason": "No new mention in 42 days",
+    "fadeReason": "No new mention in 43 days",
     "added": "2026-11-04",
     "since": "2026-11-04",
     "readded": null,
@@ -38855,26 +39060,26 @@ const DATA = {
      "sincePx": 195.09,
      "sinceDate": "2026-11-04",
      "firstAfter": false,
-     "last": 262.26,
-     "lastDate": "2026-12-16",
+     "last": 276.93,
+     "lastDate": "2026-12-17",
      "benchSince": 504.27,
-     "benchLast": 428.98,
-     "r": 0.3443,
-     "rb": -0.1493,
-     "rel": 0.5802,
-     "days": 42,
+     "benchLast": 455.24,
+     "r": 0.4195,
+     "rb": -0.0972,
+     "rel": 0.5724,
+     "days": 43,
      "frozen": false,
      "addPx": 195.09,
      "g": {
       "from": "2026-11-04",
       "to": null,
-      "days": 42,
-      "r": 0.3443,
-      "rb": -0.1493,
-      "rel": 0.5802,
-      "adj": 0.5802,
+      "days": 43,
+      "r": 0.4195,
+      "rb": -0.0972,
+      "rel": 0.5724,
+      "adj": 0.5724,
       "graded": false,
-      "gradeIn": 48,
+      "gradeIn": 47,
       "stance": "bull"
      }
     },
@@ -38888,7 +39093,7 @@ const DATA = {
     "watchStale": false,
     "rank": 64,
     "isNew": false,
-    "delta": -2
+    "delta": 0
    },
    {
     "tkr": "PYPL",
@@ -38899,9 +39104,9 @@ const DATA = {
     "bench": "XLF",
     "benchName": "Financials (XLF)",
     "status": "retired",
-    "score": 1.46,
+    "score": 1.45,
     "lastMention": "2026-10-15",
-    "quietDays": 62,
+    "quietDays": 63,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -39016,7 +39221,7 @@ const DATA = {
     "status": "retired",
     "score": 0.62,
     "lastMention": "2026-10-15",
-    "quietDays": 62,
+    "quietDays": 63,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-10-05",
@@ -39092,9 +39297,9 @@ const DATA = {
     "bench": "IGV",
     "benchName": "Software (IGV)",
     "status": "retired",
-    "score": 2.77,
+    "score": 2.75,
     "lastMention": "2026-10-07",
-    "quietDays": 70,
+    "quietDays": 71,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-31",
@@ -39225,7 +39430,7 @@ const DATA = {
     "status": "retired",
     "score": 0.55,
     "lastMention": "2026-09-15",
-    "quietDays": 87,
+    "quietDays": 88,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-09-20",
@@ -39307,9 +39512,9 @@ const DATA = {
     "bench": "XLI",
     "benchName": "Industrials (XLI)",
     "status": "retired",
-    "score": 0.76,
+    "score": 0.75,
     "lastMention": "2026-08-15",
-    "quietDays": 120,
+    "quietDays": 121,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-10",
@@ -39398,7 +39603,7 @@ const DATA = {
     "status": "retired",
     "score": 0.35,
     "lastMention": "2026-09-15",
-    "quietDays": 92,
+    "quietDays": 93,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -39480,9 +39685,9 @@ const DATA = {
     "bench": "IGV",
     "benchName": "Software (IGV)",
     "status": "retired",
-    "score": 2.77,
+    "score": 2.75,
     "lastMention": "2026-10-07",
-    "quietDays": 70,
+    "quietDays": 71,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-08-31",
@@ -39595,7 +39800,7 @@ const DATA = {
     "status": "retired",
     "score": 0,
     "lastMention": null,
-    "quietDays": 149,
+    "quietDays": 150,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -39666,7 +39871,7 @@ const DATA = {
     "status": "retired",
     "score": 0,
     "lastMention": null,
-    "quietDays": 149,
+    "quietDays": 150,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -39737,7 +39942,7 @@ const DATA = {
     "status": "retired",
     "score": 0,
     "lastMention": null,
-    "quietDays": 149,
+    "quietDays": 150,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -39808,7 +40013,7 @@ const DATA = {
     "status": "retired",
     "score": 0.16,
     "lastMention": "2026-04-20",
-    "quietDays": 149,
+    "quietDays": 150,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -39886,7 +40091,7 @@ const DATA = {
     "status": "retired",
     "score": 0.16,
     "lastMention": "2026-04-20",
-    "quietDays": 149,
+    "quietDays": 150,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -39964,7 +40169,7 @@ const DATA = {
     "status": "retired",
     "score": 0,
     "lastMention": null,
-    "quietDays": 149,
+    "quietDays": 150,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -40035,7 +40240,7 @@ const DATA = {
     "status": "retired",
     "score": 0,
     "lastMention": null,
-    "quietDays": 149,
+    "quietDays": 150,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -40106,7 +40311,7 @@ const DATA = {
     "status": "retired",
     "score": 0,
     "lastMention": null,
-    "quietDays": 149,
+    "quietDays": 150,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -40177,7 +40382,7 @@ const DATA = {
     "status": "retired",
     "score": 0.08,
     "lastMention": "2026-02-05",
-    "quietDays": 149,
+    "quietDays": 150,
     "fadingSince": null,
     "fadeReason": null,
     "added": "2026-07-20",
@@ -40815,7 +41020,11 @@ const DATA = {
   "Oracle (earnings)": "earn",
   "Prof G Markets (Bremmer, Soffer)": "markets",
   "a16z (Alan Waxman)": "vc",
-  "Invest Like the Best (Todd Combs)": "vc"
+  "Invest Like the Best (Todd Combs)": "vc",
+  "Andy Jassy (All-In)": "vc",
+  "Odd Lots (Erik Bernhardsson)": "macro",
+  "Prof G Markets (Elson w/ John Foley)": "markets",
+  "a16z (Big Ideas 2027)": "vc"
  },
  "sourceGroups": [
   {
@@ -40959,7 +41168,7 @@ const DATA = {
   "Instinct founder": "Instinct founder|Startup founder|Invest Like the Best",
   "a16z (Pollen/Assistant Bench)": "David Pollen|Founder of Assistant Bench|a16z podcast",
   "a16z": "David Pawlan|Consumer-AI founder, with a16z partners|a16z podcast",
-  "a16z (Andy Jassy)": "Andy Jassy|Amazon CEO|a16z podcast",
+  "a16z (Andy Jassy)": "Andy Jassy|Amazon CEO|a16z and All-In",
   "a16z (Gruenstein, Tutor Intelligence)": "Josh Gruenstein|Tutor Intelligence co-founder (robotics)|a16z podcast",
   "a16z (Madheswaran, Eve)": "Jay Madheswaran|Eve co-founder (legal AI)|a16z podcast",
   "a16z American Dynamism": "a16z American Dynamism|a16z's defense and industrial team|a16z podcast",
@@ -41176,7 +41385,11 @@ const DATA = {
   "Oracle (earnings)": "Oracle|Co-CEOs Clay Magouyrk and Mike Sicilia and CFO Hilary Maxson|Quarterly earnings call",
   "Prof G Markets (Bremmer, Soffer)": "Ian Bremmer & Gil Soffer|Eurasia Group founder; law firm chairman and former federal prosecutor|Prof G Markets",
   "a16z (Alan Waxman)": "Alan Waxman|Co-founder and CEO of Sixth Street, a private-capital firm|a16z podcast",
-  "Invest Like the Best (Todd Combs)": "Todd Combs|Invests JPMorgan's own money; about 15 years at Berkshire Hathaway|Invest Like the Best"
+  "Invest Like the Best (Todd Combs)": "Todd Combs|Invests JPMorgan's own money; about 15 years at Berkshire Hathaway|Invest Like the Best",
+  "Andy Jassy (All-In)": "Andy Jassy|Amazon CEO|a16z and All-In",
+  "Prof G Markets (Elson w/ John Foley)": "John Foley & Jonathan Kanter|Head of the Financial Times' Lex column; former US antitrust chief|Prof G Markets",
+  "Odd Lots (Erik Bernhardsson)": "Erik Bernhardsson|Co-founder and CEO of Modal, a cloud company that rents and resells AI chips|Odd Lots",
+  "a16z (Big Ideas 2027)": "Eleven a16z investors|Partners sharing what they expect in 2027|a16z podcast"
  }
 };
 
@@ -41186,7 +41399,7 @@ const $=(s,el=document)=>el.querySelector(s);
 const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e;};
 
 /* canonical source per library card (repeat appearances of one person lumped; multi-guest panels use the show name) */
-const LIBSRC={"T01":"Jordi Visser","T02":"Jordi Visser","T03":"Jensen Huang","T04":"Jensen Huang","T05":"Jensen Huang","T06":"Demis Hassabis","T07":"Demis Hassabis","T08":"Demis Hassabis","T09":"Dario Amodei","T10":"Elon Musk","T11":"Elon Musk","T12":"Jordi Visser","T13":"All-In","T14":"All-In","T15":"All-In","T16":"Aswath Damodaran","T17":"Aswath Damodaran","T18":"Aswath Damodaran","T19":"Doug O'Laughlin","T20":"Doug O'Laughlin","T21":"Boris Cherny","T22":"Jeremy Grantham","T23":"Menand & Tankus","T24":"Gary Marcus","T25":"Gary Marcus","T26":"David Hunter","T27":"Marc Andreessen","T28":"Marc Andreessen","T29":"Moonshots (Diamandis)","T30":"Moonshots (Diamandis)","T31":"Elon Musk","T32":"The Compound","T33":"ChinAI (Jeff Ding)","T34":"ServiceNow (earnings)","T35":"Alphabet (earnings)","T36":"Jordi Visser","T37":"Ron & Michael Baron","T38":"Jeremy Eliuveros (SemiAnalysis)","T39":"Bob Sorensen","T40":"Ember","T41":"John Davis","T42":"Marc Rowan","T43":"Marc Lipschultz","T44":"Russell Clark","T45":"Liaquat Ahamed","T46":"Eric (YWR)","T47":"Ben Pulandian","T48":"Sean McGould","T49":"Takahē Capital","T51":"Nick Carter","T52":"Nick Carter","T53":"Austin Campbell","T54":"Austin Campbell","T55":"BG2","T56":"Applied Intuition","T57":"David George","T58":"On the Tape","T59":"Animal Spirits","T60":"Jordi Visser","T61":"Steve (Silicon Data)","T62":"Jonathan Thomas","T63":"Peter Schiff","T64":"Dylan Patel (SemiAnalysis)","T65":"Imas & Trammell","T66":"Jensen Huang","T67":"Jensen Huang","T68":"Jensen Huang","T69":"Dylan Patel (SemiAnalysis)","T70":"Dan Ives","T71":"Tino","T72":"Jurrien Timmer","T73":"Michael Cembalest","T74":"Bloom Energy (earnings)","T75":"The Compound","T76":"Jordi Visser","T77":"Jordi Visser","T78":"Alex Kantrowitz","T79":"Moonshots (Diamandis)","T80":"All-In","T81":"Meta (earnings)","T82":"Microsoft (earnings)","T83":"Amazon (earnings)","T84":"Apple (earnings)","T85":"The Compound","T86":"Tesla (earnings)","T87":"David Hunter","T88":"Matt McLennan","T89":"Gavin Baker","T90":"Animal Spirits","T91":"Sam Altman","T92":"Odd Lots (Granato & Drall)","T93":"Jordi Visser","T94":"Eli Lilly (earnings)","T95":"Ed Yardeni","T96":"All-In","T97":"Jordi Visser","T98":"Dylan LeClair","T99":"Bloomberg (Open Interest)","T100":"Bloomberg (Surveillance)","T101":"Moonshots (Diamandis)","T102":"Elon Musk","T103":"Elon Musk","T104":"Gavin Baker","T105":"Nebius (earnings)","T106":"Jordi Visser","T107":"Jordi Visser","T108":"Travis Kalanick","T109":"Stripe (Gaybrick)","T110":"The Compound (Todd Sohn)","T111":"Ramez Naam","T112":"Moonshots (Diamandis)","T113":"NVIDIA / CNBC ($500B round table)","T114":"NVIDIA (earnings)","T115":"Jordi Visser","T116":"Arthur Hayes","T117":"Jordi Visser","T118":"Moonshots (Diamandis)","T120":"Eric Weinstein","T121":"Michael Kratsios (OSTP)","T122":"All-In","T123":"Marc Andreessen (2014 ref)","T124":"Animal Spirits","T125":"The Compound","T126":"Nick Colas (DataTrek)","T127":"Dylan Patel (SemiAnalysis)","T128":"Jordi Visser","T129":"Roman Yampolskiy","T130":"All-In","T131":"Steno Larsen & Raoul Pal","T132":"CNBC Halftime/Closing (desk)","T133":"Moonshots (Diamandis)","T134":"Moonshots (Diamandis)","T135":"Gavin Baker","T136":"Sinofsky & Casado (a16z)","T137":"Jordi Visser","T138":"Jordi Visser","T139":"The AI Show (TAIS)","T140":"The AI Show (TAIS)","T141":"The AI Show (TAIS)","T142":"Dan Skelly (Morgan Stanley)","T143":"All-In","T144":"Jensen Huang","T145":"Levchin & Rampell","T146":"World Labs (Fei-Fei Li)","T147":"Jordi Visser","T148":"Jordi Visser","T149":"Jensen Huang","T150":"Raoul Pal & Jordi Visser","T151":"Gwynne Shotwell (SpaceX)","T152":"David Sacks","T153":"Moonshots (Diamandis)","T154":"Greg Brockman (OpenAI)","T155":"David George (a16z)","T156":"Jordi Visser","T157":"The Compound (Ives & Lee)","T158":"Jordi Visser","T159":"Animal Spirits (Cullen Roche)","T160":"Moonshots (Diamandis)","T161":"Lightfield (Keith Peiris)","T162":"Ali Ghodsi (Databricks)","T163":"Dina Powell McCormick (Meta)","T164":"Jordi Visser","T165":"Brad Gerstner (Altimeter)","T166":"Leopold Aschenbrenner","T167":"Jordi Visser","T168":"Jensen Huang","T169":"Jordi Visser","T170":"Noam Brown (OpenAI)","T171":"Vlad Tenev (Robinhood)","T172":"Moonshots (Diamandis)","T173":"Erik Hirsch (Hamilton Lane)","T174":"Animal Spirits","T175":"All-In","T176":"Casado, Sinofsky & Levie (a16z)","T177":"Tom Lee","T178":"Raoul Pal & Richard Galvin","T179":"Jordi Visser","T180":"Illia Polosukhin (NEAR)","T181":"William Mougayar","T182":"Joseph Chalom (SharpLink)","T183":"Tom Lee","T184":"Instinct founder","T185":"Jordi Visser & Anthony Pompliano","T186":"The Compound (Ed Elson)","T187":"The Compound (Chart Kid Matt)","T188":"Animal Spirits","T189":"Jordi Visser","T190":"Vitalik Buterin (OKX keynote)","T191":"Stripe Sessions (Kaliski)","T192":"The Compound (Brown/Batnik)","T193":"Animal Spirits (Carlson/Batnik)","T194":"Jurrien Timmer (Compound and Friends)","T195":"a16z (Pollen/Assistant Bench)","T196":"Moonshots (Diamandis)","T197":"Microsoft-Nvidia (Nadella/Huang)","T198":"Bloomberg Businessweek Daily (Moynihan/Whitney)","T199":"All-In","T200":"Jensen Huang (BG2)","T201":"Jordi Visser","T202":"Pomp x Jordi Visser","T203":"Dylan Patel / SemiAnalysis (Big Technology)","T204":"Meta (Zuckerberg/Wang on Cheeky Pint)","T205":"Jensen Huang (Ezra Klein)","T206":"Moonshots (Diamandis)","T207":"Moonshots (Diamandis)","T208":"All-In","T209":"Steve Eisman (The Compound)","T211":"Jordi Visser","T212":"Gavin Baker (TBPN)","T213":"Jordi Visser","T214":"Pomp (w/ Jordi Visser)","T215":"Pomp (w/ Jordi Visser)","T217":"All-In","T218":"All-In (w/ Nikesh Arora)","T219":"All-In (Krishna/Arora panel)","T220":"All-In (Dylan Field)","T221":"The Compound (Alex Altmann, Barclays)","T222":"The Compound (Jill Schlesinger)","T223":"Animal Spirits (Batnick/Carlson)","T224":"Animal Spirits (Batnick/Carlson)","T225":"Animal Spirits (Batnick/Carlson)","T226":"The Compound (Brown/Batnick)","T227":"The Compound (Brown/Batnick)","T228":"The Compound (Brown/Batnick)","T229":"Moonshots (Diamandis)","T230":"Moonshots (Diamandis)","T231":"Moonshots (Diamandis)","T232":"Moonshots (Diamandis) + Chamath","T233":"a16z (Andy Jassy)","T234":"a16z (Andreessen/Horowitz/Dixon)","T235":"a16z (Gruenstein, Tutor Intelligence)","T236":"a16z (Madheswaran, Eve)","T237":"a16z American Dynamism","T238":"a16z (Mark Cuban)","T239":"a16z (OpenAI computer-use leads)","T240":"a16z (Greze, Town)","T241":"a16z (Naous/Casado)","T242":"a16z (Angelos, VGS)","T243":"a16z (Nathan Lambert)","T244":"Steve Eisman","T245":"Steve Eisman","T246":"Steve Eisman (w/ Benn Steil)","T247":"Steve Eisman","T248":"Steve Eisman (w/ Danny Moses)","T249":"Steve Eisman","T250":"Prof G Markets (Elson w/ Foley, Bosa, Zandi)","T251":"Prof G Markets (Galloway/Elson)","T252":"Prof G Markets (w/ Josh Brown)","T253":"Prof G Markets (w/ Luria, Gapen)","T254":"Prof G Markets (Elson w/ Eisman)","T255":"Prof G Markets (Elson w/ Kedrosky, Armstrong)","T256":"Prof G Markets (Galloway/Elson)","T257":"Prof G Markets (Misha Laskin, Reflection AI)","T258":"Odd Lots (Nate Silver)","T259":"Odd Lots (Alex Micalizzi, Nomura)","T260":"Odd Lots (Lindsay Owens)","T261":"Odd Lots (Alex Altmann, Barclays)","T262":"Odd Lots (Terry Duffy, CME)","T263":"Sam Altman (Cheeky Pint)","T264":"Scott Nolan (General Matter, Cheeky Pint)","T265":"Dwarkesh Patel (Intel leaders)","T266":"Sundar Pichai (Big Technology)","T267":"Ethan Mollick (Big Technology)","T268":"Tesla (earnings)","T269":"Microsoft (earnings)","T270":"Alphabet (earnings)","T271":"Meta (earnings)","T272":"Apple (earnings)","T273":"Amazon (earnings)","T274":"SpaceX (earnings)","T275":"TSMC (earnings)","T276":"ASML (earnings)","T277":"Fed (FOMC/Warsh)","T280":"Jensen Huang (Yahoo Finance)","T281":"Brad Gerstner (CNBC)","T282":"Dylan Patel / SemiAnalysis (Modal Runtime)","T283":"Satya Nadella (Semafor)","T284":"Satya Nadella (20VC)","T285":"Dario & Daniela Amodei (The Builders)","T286":"Elon Musk (The Builders)","T287":"Sam Altman (Matthew Berman)","T288":"Sam Altman (Raj Shamani)","T289":"Sam Altman (Stanford GSB)","T290":"Goldman Sachs Exchanges (Lynam/Ablon)","T292":"Invest Like the Best (Cliff Sosin)","T293":"Invest Like the Best (Christina Cacioppo)","T294":"Animal Spirits (The Compound)","T295":"Prof G Markets (Tom Lee)","T296":"Invest Like the Best (Martin Casado)","T297":"Moonshots (Diamandis)","T298":"Prof G Markets (Ed Elson)","T299":"a16z","T300":"a16z (Figma CFO)","T301":"The Compound (Dan Clifton)","T302":"Invest Like the Best (Ramtin Naimi)","T303":"Odd Lots (Skanda Amarnath)","T304":"Prof G Markets (Scaramucci)","T305":"Dwarkesh Patel","T306":"Pomp (w/ Jordi Visser)","T307":"Moonshots (Ismail)","T308":"All-In","T309":"Steve Eisman","T310":"a16z (Somorjai)","T311":"Demis Hassabis (Masters of Scale)","T312":"Jordi Visser","T313":"Jordi Visser","T314":"Jordi Visser","T315":"Odd Lots (James Bosworth)","T316":"Prof G Markets (Galloway & Elson)","T317":"Odd Lots (guest)","T318":"Prof G Markets (Elson)","T319":"Steve Eisman","T320":"Cheeky Pint (Storonsky)","T321":"Prof G Markets (Elson)","T322":"Odd Lots (guests)","T323":"Animal Spirits (Compound)","T324":"WAYT (Compound)","T325":"a16z (Dharmesh Shah)","T326":"Invest Like the Best (Zach Reitano, Ro)","T327":"All-In (Rick Smith, Axon)","T328":"CoreWeave (earnings)","T329":"Moonshots (Diamandis)","T330":"a16z (Volpi)","T331":"Prof G Markets (Elson)","T332":"The Compound (Brown, Batnick, Parets)","T333":"a16z (Luttwak)","T334":"Moonshots (Diamandis)","T335":"All-In","T336":"Dylan Patel (SemiAnalysis)","T337":"Elon Musk (Baron conference)","T338":"Dwarkesh Patel","T339":"Steve Eisman","T340":"Prof G Markets (Edwards)","T341":"Odd Lots (Morley)","T342":"Jordi Visser","T343":"Odd Lots (Rasgon)","T344":"Prof G Markets (Elson)","T345":"Jordi Visser","T346":"Pomp Podcast (Visser)","T347":"Prof G Markets (Galloway/Elson)","T348":"Odd Lots (Tian Yang)","T349":"Prof G Markets (Bosa/Goswami)","T350":"Sam Altman (OpenAI)","T351":"Brad Gerstner (ILTB)","T352":"Satya Nadella (Microsoft)","T353":"a16z (Chen, Schulman)","T354":"a16z (Cowen, Imas)","T355":"All-In (Ghodsi)","T356":"Animal Spirits (Compound)","T357":"The Compound (WAYT)","T358":"Dwarkesh Podcast (Paul Christiano)","T359":"Steve Eisman (Ives, Luria)","T360":"Moonshots (Brett Adcock)","T361":"Prof G Markets (Elson/Luria)","T362":"Brad Gerstner (Altimeter)","T364":"Satya Nadella (Microsoft)","T365":"Nvidia (earnings)","T366":"Odd Lots (Lee, Kedrosky)","T367":"Prof G Markets (Elson, Kedrosky)","T368":"Sergio Gago, Cloudera (Big Technology sponsored)","T369":"a16z (Ken Liu, First Person Labs)","T370":"Gavin Baker (Sourcery)","T371":"Dylan Patel / SemiAnalysis (Sourcery)","T372":"Elon Musk (NYT DealBook)","T373":"Sam Altman and Greg Brockman (NYT DealBook)","T374":"The Compound and Friends","T375":"Aswath Damodaran (Prof G Markets)","T376":"Moonshots (Diamandis)","T377":"a16z (Nick Bostrom)","T378":"Elon Musk (TomorrowX)","T379":"Brian Rosso, Cloudera (Big Technology sponsored)","T380":"Odd Lots (Daniel Saedi, Minerva)","T381":"Jordi Visser","T382":"All-In","T383":"Steve Eisman","T384":"a16z (DHH)","T385":"Brad Gerstner","T386":"Satya Nadella","T387":"Jordi Visser","T388":"Moonshots (Diamandis)","T389":"Odd Lots (Kyle Chan)","T390":"Odd Lots (Afra Wang)","T391":"All-In (George Kurtz)","T392":"Prof G Markets (Galloway, Elson)","T393":"Gavin Baker (Atreides)","T394":"Steve Eisman (Steve Tusa)","T395":"Prof G Markets (Galloway, Elson)","T396":"a16z (OpenAI Life Sciences)","T397":"Sam Altman and Greg Brockman (DealBook)","T398":"Moonshots (Diamandis)","T399":"Animal Spirits (Batnick, Carlson)","T400":"The Compound (Sam Koppelman, Hunterbrook)","T401":"Prof G Markets (George Noble, Charles Elson)","T403":"Dwarkesh Patel","T404":"Invest Like the Best (Scott Wu, Cognition)","T407":"Odd Lots (Alexander Altmann)","T408":"Elon Musk","T409":"Odd Lots (Marc Levinson)","T410":"Jordi Visser","T411":"The Compound and Friends","T412":"Prof G Markets (Elson, Patrick Boyle)","T413":"Dwarkesh Podcast (Erdil, Kokotajlo)","T414":"Steve Eisman","T415":"Odd Lots (Isabella Weber)","T416":"Jordi Visser","T417":"Odd Lots (Louis-Vincent Gave)","T418":"Prof G Markets (Galloway & Elson)","T419":"Leopold Aschenbrenner","T420":"a16z (Casado & Fradkin)","T421":"Steve Eisman (w/ Sarah Bianchi)","T422":"Prof G Markets (Elson)","T423":"Satya Nadella","T424":"Animal Spirits (Batnick/Carlson)","T425":"The Compound (WAYT)","T426":"Prof G Markets (Elson)","T427":"a16z (Spawn, Sansbury)","T428":"Dylan Patel","T429":"Elon Musk","T430":"Prof G Markets (Elson w/ Robert Armstrong)","T431":"Odd Lots (Ezra Klein)","T432":"Brad Gerstner (Breakfast Club)","T433":"Jordi Visser","T434":"Jensen Huang (Senate Banking hearing)","T435":"Tesla (annual meeting)","T436":"The Compound and Friends (Saccocia, Lamont)","T437":"Animal Spirits (Batnick, Carlson)","T438":"Moonshots (Diamandis)","T439":"Dwarkesh Patel","T440":"a16z (Max Spero, Pangram)","T441":"Invest Like the Best (Michael Dell)","T442":"Odd Lots (Bing Gordon)","T443":"Steve Eisman","T444":"Prof G Markets (Elson w/ Paul Kedrosky)","T445":"Jordi Visser","T446":"All-In","T447":"Steve Eisman","T448":"Prof G Markets (Elson)","T449":"Jordi Visser","T450":"Moonshots (Diamandis)","T451":"Sam Altman","T452":"Pomp (Mike Novogratz)","T453":"Prof G Markets (Galloway, Elson)","T454":"Steve Eisman (Moffett, Nathanson)","T455":"Prof G Markets (Elson, Zitron)","T456":"Animal Spirits (Batnick, Carlson)","T457":"Moonshots (Diamandis)","T458":"Prof G Markets (Elson/Luria)","T459":"Prof G Markets (Goswami, Gapen)","T460":"Odd Lots (Anna Wong)","T461":"Invest Like the Best (Ben & Asher Spector)","T462":"a16z (Jai Malik, Amca)","T463":"Dario Amodei","T464":"Gavin Baker","T465":"Demis Hassabis","T466":"Sam Altman","T467":"Elon Musk","T468":"Broadcom (earnings)","T469":"Fed (FOMC/Warsh)","T470":"Odd Lots (Gorjan Alagic)","T471":"Odd Lots (Jake Sherman)","T472":"Odd Lots (Nicholas Mulder)","T473":"Prof G Markets (George Noble)","T474":"The Compound and Friends (Tom Lee)","T475":"The Compound (Parker, Crawford)","T476":"a16z (Nicole Fitzgerald, Tacit)","T477":"Jordi Visser","T478":"All-In","T479":"Moonshots (Diamandis)","T480":"a16z (Benedict Evans)","T481":"Steve Eisman","T482":"Ed Elson (Prof G)","T483":"SemiAnalysis","T484":"Bill Gates and Brad Gerstner (CNBC)","T485":"Jordi Visser","T486":"Jordi Visser","T487":"Dario Amodei","T488":"Steve Eisman (w/ Rob Oliver)","T489":"Prof G Markets (Galloway, Elson)","T490":"a16z (Reid Hoffman)","T491":"The Compound (Nick Colas, Jessica Rabe)","T492":"Pomp (Clement Delangue)","T493":"Odd Lots (Lina Khan)","T494":"Oracle (earnings)","T495":"Prof G Markets (Bremmer, Soffer)","T496":"a16z (Alan Waxman)","T497":"Invest Like the Best (Todd Combs)","T498":"Animal Spirits (The Compound)","T499":"The Compound (WAYT)","T500":"Moonshots (Diamandis)","T501":"Prof G Markets (Elson w/ Paul Kedrosky)","T502":"Jordi Visser"};
+const LIBSRC={"T01":"Jordi Visser","T02":"Jordi Visser","T03":"Jensen Huang","T04":"Jensen Huang","T05":"Jensen Huang","T06":"Demis Hassabis","T07":"Demis Hassabis","T08":"Demis Hassabis","T09":"Dario Amodei","T10":"Elon Musk","T11":"Elon Musk","T12":"Jordi Visser","T13":"All-In","T14":"All-In","T15":"All-In","T16":"Aswath Damodaran","T17":"Aswath Damodaran","T18":"Aswath Damodaran","T19":"Doug O'Laughlin","T20":"Doug O'Laughlin","T21":"Boris Cherny","T22":"Jeremy Grantham","T23":"Menand & Tankus","T24":"Gary Marcus","T25":"Gary Marcus","T26":"David Hunter","T27":"Marc Andreessen","T28":"Marc Andreessen","T29":"Moonshots (Diamandis)","T30":"Moonshots (Diamandis)","T31":"Elon Musk","T32":"The Compound","T33":"ChinAI (Jeff Ding)","T34":"ServiceNow (earnings)","T35":"Alphabet (earnings)","T36":"Jordi Visser","T37":"Ron & Michael Baron","T38":"Jeremy Eliuveros (SemiAnalysis)","T39":"Bob Sorensen","T40":"Ember","T41":"John Davis","T42":"Marc Rowan","T43":"Marc Lipschultz","T44":"Russell Clark","T45":"Liaquat Ahamed","T46":"Eric (YWR)","T47":"Ben Pulandian","T48":"Sean McGould","T49":"Takahē Capital","T51":"Nick Carter","T52":"Nick Carter","T53":"Austin Campbell","T54":"Austin Campbell","T55":"BG2","T56":"Applied Intuition","T57":"David George","T58":"On the Tape","T59":"Animal Spirits","T60":"Jordi Visser","T61":"Steve (Silicon Data)","T62":"Jonathan Thomas","T63":"Peter Schiff","T64":"Dylan Patel (SemiAnalysis)","T65":"Imas & Trammell","T66":"Jensen Huang","T67":"Jensen Huang","T68":"Jensen Huang","T69":"Dylan Patel (SemiAnalysis)","T70":"Dan Ives","T71":"Tino","T72":"Jurrien Timmer","T73":"Michael Cembalest","T74":"Bloom Energy (earnings)","T75":"The Compound","T76":"Jordi Visser","T77":"Jordi Visser","T78":"Alex Kantrowitz","T79":"Moonshots (Diamandis)","T80":"All-In","T81":"Meta (earnings)","T82":"Microsoft (earnings)","T83":"Amazon (earnings)","T84":"Apple (earnings)","T85":"The Compound","T86":"Tesla (earnings)","T87":"David Hunter","T88":"Matt McLennan","T89":"Gavin Baker","T90":"Animal Spirits","T91":"Sam Altman","T92":"Odd Lots (Granato & Drall)","T93":"Jordi Visser","T94":"Eli Lilly (earnings)","T95":"Ed Yardeni","T96":"All-In","T97":"Jordi Visser","T98":"Dylan LeClair","T99":"Bloomberg (Open Interest)","T100":"Bloomberg (Surveillance)","T101":"Moonshots (Diamandis)","T102":"Elon Musk","T103":"Elon Musk","T104":"Gavin Baker","T105":"Nebius (earnings)","T106":"Jordi Visser","T107":"Jordi Visser","T108":"Travis Kalanick","T109":"Stripe (Gaybrick)","T110":"The Compound (Todd Sohn)","T111":"Ramez Naam","T112":"Moonshots (Diamandis)","T113":"NVIDIA / CNBC ($500B round table)","T114":"NVIDIA (earnings)","T115":"Jordi Visser","T116":"Arthur Hayes","T117":"Jordi Visser","T118":"Moonshots (Diamandis)","T120":"Eric Weinstein","T121":"Michael Kratsios (OSTP)","T122":"All-In","T123":"Marc Andreessen (2014 ref)","T124":"Animal Spirits","T125":"The Compound","T126":"Nick Colas (DataTrek)","T127":"Dylan Patel (SemiAnalysis)","T128":"Jordi Visser","T129":"Roman Yampolskiy","T130":"All-In","T131":"Steno Larsen & Raoul Pal","T132":"CNBC Halftime/Closing (desk)","T133":"Moonshots (Diamandis)","T134":"Moonshots (Diamandis)","T135":"Gavin Baker","T136":"Sinofsky & Casado (a16z)","T137":"Jordi Visser","T138":"Jordi Visser","T139":"The AI Show (TAIS)","T140":"The AI Show (TAIS)","T141":"The AI Show (TAIS)","T142":"Dan Skelly (Morgan Stanley)","T143":"All-In","T144":"Jensen Huang","T145":"Levchin & Rampell","T146":"World Labs (Fei-Fei Li)","T147":"Jordi Visser","T148":"Jordi Visser","T149":"Jensen Huang","T150":"Raoul Pal & Jordi Visser","T151":"Gwynne Shotwell (SpaceX)","T152":"David Sacks","T153":"Moonshots (Diamandis)","T154":"Greg Brockman (OpenAI)","T155":"David George (a16z)","T156":"Jordi Visser","T157":"The Compound (Ives & Lee)","T158":"Jordi Visser","T159":"Animal Spirits (Cullen Roche)","T160":"Moonshots (Diamandis)","T161":"Lightfield (Keith Peiris)","T162":"Ali Ghodsi (Databricks)","T163":"Dina Powell McCormick (Meta)","T164":"Jordi Visser","T165":"Brad Gerstner (Altimeter)","T166":"Leopold Aschenbrenner","T167":"Jordi Visser","T168":"Jensen Huang","T169":"Jordi Visser","T170":"Noam Brown (OpenAI)","T171":"Vlad Tenev (Robinhood)","T172":"Moonshots (Diamandis)","T173":"Erik Hirsch (Hamilton Lane)","T174":"Animal Spirits","T175":"All-In","T176":"Casado, Sinofsky & Levie (a16z)","T177":"Tom Lee","T178":"Raoul Pal & Richard Galvin","T179":"Jordi Visser","T180":"Illia Polosukhin (NEAR)","T181":"William Mougayar","T182":"Joseph Chalom (SharpLink)","T183":"Tom Lee","T184":"Instinct founder","T185":"Jordi Visser & Anthony Pompliano","T186":"The Compound (Ed Elson)","T187":"The Compound (Chart Kid Matt)","T188":"Animal Spirits","T189":"Jordi Visser","T190":"Vitalik Buterin (OKX keynote)","T191":"Stripe Sessions (Kaliski)","T192":"The Compound (Brown/Batnik)","T193":"Animal Spirits (Carlson/Batnik)","T194":"Jurrien Timmer (Compound and Friends)","T195":"a16z (Pollen/Assistant Bench)","T196":"Moonshots (Diamandis)","T197":"Microsoft-Nvidia (Nadella/Huang)","T198":"Bloomberg Businessweek Daily (Moynihan/Whitney)","T199":"All-In","T200":"Jensen Huang (BG2)","T201":"Jordi Visser","T202":"Pomp x Jordi Visser","T203":"Dylan Patel / SemiAnalysis (Big Technology)","T204":"Meta (Zuckerberg/Wang on Cheeky Pint)","T205":"Jensen Huang (Ezra Klein)","T206":"Moonshots (Diamandis)","T207":"Moonshots (Diamandis)","T208":"All-In","T209":"Steve Eisman (The Compound)","T211":"Jordi Visser","T212":"Gavin Baker (TBPN)","T213":"Jordi Visser","T214":"Pomp (w/ Jordi Visser)","T215":"Pomp (w/ Jordi Visser)","T217":"All-In","T218":"All-In (w/ Nikesh Arora)","T219":"All-In (Krishna/Arora panel)","T220":"All-In (Dylan Field)","T221":"The Compound (Alex Altmann, Barclays)","T222":"The Compound (Jill Schlesinger)","T223":"Animal Spirits (Batnick/Carlson)","T224":"Animal Spirits (Batnick/Carlson)","T225":"Animal Spirits (Batnick/Carlson)","T226":"The Compound (Brown/Batnick)","T227":"The Compound (Brown/Batnick)","T228":"The Compound (Brown/Batnick)","T229":"Moonshots (Diamandis)","T230":"Moonshots (Diamandis)","T231":"Moonshots (Diamandis)","T232":"Moonshots (Diamandis) + Chamath","T233":"a16z (Andy Jassy)","T234":"a16z (Andreessen/Horowitz/Dixon)","T235":"a16z (Gruenstein, Tutor Intelligence)","T236":"a16z (Madheswaran, Eve)","T237":"a16z American Dynamism","T238":"a16z (Mark Cuban)","T239":"a16z (OpenAI computer-use leads)","T240":"a16z (Greze, Town)","T241":"a16z (Naous/Casado)","T242":"a16z (Angelos, VGS)","T243":"a16z (Nathan Lambert)","T244":"Steve Eisman","T245":"Steve Eisman","T246":"Steve Eisman (w/ Benn Steil)","T247":"Steve Eisman","T248":"Steve Eisman (w/ Danny Moses)","T249":"Steve Eisman","T250":"Prof G Markets (Elson w/ Foley, Bosa, Zandi)","T251":"Prof G Markets (Galloway/Elson)","T252":"Prof G Markets (w/ Josh Brown)","T253":"Prof G Markets (w/ Luria, Gapen)","T254":"Prof G Markets (Elson w/ Eisman)","T255":"Prof G Markets (Elson w/ Kedrosky, Armstrong)","T256":"Prof G Markets (Galloway/Elson)","T257":"Prof G Markets (Misha Laskin, Reflection AI)","T258":"Odd Lots (Nate Silver)","T259":"Odd Lots (Alex Micalizzi, Nomura)","T260":"Odd Lots (Lindsay Owens)","T261":"Odd Lots (Alex Altmann, Barclays)","T262":"Odd Lots (Terry Duffy, CME)","T263":"Sam Altman (Cheeky Pint)","T264":"Scott Nolan (General Matter, Cheeky Pint)","T265":"Dwarkesh Patel (Intel leaders)","T266":"Sundar Pichai (Big Technology)","T267":"Ethan Mollick (Big Technology)","T268":"Tesla (earnings)","T269":"Microsoft (earnings)","T270":"Alphabet (earnings)","T271":"Meta (earnings)","T272":"Apple (earnings)","T273":"Amazon (earnings)","T274":"SpaceX (earnings)","T275":"TSMC (earnings)","T276":"ASML (earnings)","T277":"Fed (FOMC/Warsh)","T280":"Jensen Huang (Yahoo Finance)","T281":"Brad Gerstner (CNBC)","T282":"Dylan Patel / SemiAnalysis (Modal Runtime)","T283":"Satya Nadella (Semafor)","T284":"Satya Nadella (20VC)","T285":"Dario & Daniela Amodei (The Builders)","T286":"Elon Musk (The Builders)","T287":"Sam Altman (Matthew Berman)","T288":"Sam Altman (Raj Shamani)","T289":"Sam Altman (Stanford GSB)","T290":"Goldman Sachs Exchanges (Lynam/Ablon)","T292":"Invest Like the Best (Cliff Sosin)","T293":"Invest Like the Best (Christina Cacioppo)","T294":"Animal Spirits (The Compound)","T295":"Prof G Markets (Tom Lee)","T296":"Invest Like the Best (Martin Casado)","T297":"Moonshots (Diamandis)","T298":"Prof G Markets (Ed Elson)","T299":"a16z","T300":"a16z (Figma CFO)","T301":"The Compound (Dan Clifton)","T302":"Invest Like the Best (Ramtin Naimi)","T303":"Odd Lots (Skanda Amarnath)","T304":"Prof G Markets (Scaramucci)","T305":"Dwarkesh Patel","T306":"Pomp (w/ Jordi Visser)","T307":"Moonshots (Ismail)","T308":"All-In","T309":"Steve Eisman","T310":"a16z (Somorjai)","T311":"Demis Hassabis (Masters of Scale)","T312":"Jordi Visser","T313":"Jordi Visser","T314":"Jordi Visser","T315":"Odd Lots (James Bosworth)","T316":"Prof G Markets (Galloway & Elson)","T317":"Odd Lots (guest)","T318":"Prof G Markets (Elson)","T319":"Steve Eisman","T320":"Cheeky Pint (Storonsky)","T321":"Prof G Markets (Elson)","T322":"Odd Lots (guests)","T323":"Animal Spirits (Compound)","T324":"WAYT (Compound)","T325":"a16z (Dharmesh Shah)","T326":"Invest Like the Best (Zach Reitano, Ro)","T327":"All-In (Rick Smith, Axon)","T328":"CoreWeave (earnings)","T329":"Moonshots (Diamandis)","T330":"a16z (Volpi)","T331":"Prof G Markets (Elson)","T332":"The Compound (Brown, Batnick, Parets)","T333":"a16z (Luttwak)","T334":"Moonshots (Diamandis)","T335":"All-In","T336":"Dylan Patel (SemiAnalysis)","T337":"Elon Musk (Baron conference)","T338":"Dwarkesh Patel","T339":"Steve Eisman","T340":"Prof G Markets (Edwards)","T341":"Odd Lots (Morley)","T342":"Jordi Visser","T343":"Odd Lots (Rasgon)","T344":"Prof G Markets (Elson)","T345":"Jordi Visser","T346":"Pomp Podcast (Visser)","T347":"Prof G Markets (Galloway/Elson)","T348":"Odd Lots (Tian Yang)","T349":"Prof G Markets (Bosa/Goswami)","T350":"Sam Altman (OpenAI)","T351":"Brad Gerstner (ILTB)","T352":"Satya Nadella (Microsoft)","T353":"a16z (Chen, Schulman)","T354":"a16z (Cowen, Imas)","T355":"All-In (Ghodsi)","T356":"Animal Spirits (Compound)","T357":"The Compound (WAYT)","T358":"Dwarkesh Podcast (Paul Christiano)","T359":"Steve Eisman (Ives, Luria)","T360":"Moonshots (Brett Adcock)","T361":"Prof G Markets (Elson/Luria)","T362":"Brad Gerstner (Altimeter)","T364":"Satya Nadella (Microsoft)","T365":"Nvidia (earnings)","T366":"Odd Lots (Lee, Kedrosky)","T367":"Prof G Markets (Elson, Kedrosky)","T368":"Sergio Gago, Cloudera (Big Technology sponsored)","T369":"a16z (Ken Liu, First Person Labs)","T370":"Gavin Baker (Sourcery)","T371":"Dylan Patel / SemiAnalysis (Sourcery)","T372":"Elon Musk (NYT DealBook)","T373":"Sam Altman and Greg Brockman (NYT DealBook)","T374":"The Compound and Friends","T375":"Aswath Damodaran (Prof G Markets)","T376":"Moonshots (Diamandis)","T377":"a16z (Nick Bostrom)","T378":"Elon Musk (TomorrowX)","T379":"Brian Rosso, Cloudera (Big Technology sponsored)","T380":"Odd Lots (Daniel Saedi, Minerva)","T381":"Jordi Visser","T382":"All-In","T383":"Steve Eisman","T384":"a16z (DHH)","T385":"Brad Gerstner","T386":"Satya Nadella","T387":"Jordi Visser","T388":"Moonshots (Diamandis)","T389":"Odd Lots (Kyle Chan)","T390":"Odd Lots (Afra Wang)","T391":"All-In (George Kurtz)","T392":"Prof G Markets (Galloway, Elson)","T393":"Gavin Baker (Atreides)","T394":"Steve Eisman (Steve Tusa)","T395":"Prof G Markets (Galloway, Elson)","T396":"a16z (OpenAI Life Sciences)","T397":"Sam Altman and Greg Brockman (DealBook)","T398":"Moonshots (Diamandis)","T399":"Animal Spirits (Batnick, Carlson)","T400":"The Compound (Sam Koppelman, Hunterbrook)","T401":"Prof G Markets (George Noble, Charles Elson)","T403":"Dwarkesh Patel","T404":"Invest Like the Best (Scott Wu, Cognition)","T407":"Odd Lots (Alexander Altmann)","T408":"Elon Musk","T409":"Odd Lots (Marc Levinson)","T410":"Jordi Visser","T411":"The Compound and Friends","T412":"Prof G Markets (Elson, Patrick Boyle)","T413":"Dwarkesh Podcast (Erdil, Kokotajlo)","T414":"Steve Eisman","T415":"Odd Lots (Isabella Weber)","T416":"Jordi Visser","T417":"Odd Lots (Louis-Vincent Gave)","T418":"Prof G Markets (Galloway & Elson)","T419":"Leopold Aschenbrenner","T420":"a16z (Casado & Fradkin)","T421":"Steve Eisman (w/ Sarah Bianchi)","T422":"Prof G Markets (Elson)","T423":"Satya Nadella","T424":"Animal Spirits (Batnick/Carlson)","T425":"The Compound (WAYT)","T426":"Prof G Markets (Elson)","T427":"a16z (Spawn, Sansbury)","T428":"Dylan Patel","T429":"Elon Musk","T430":"Prof G Markets (Elson w/ Robert Armstrong)","T431":"Odd Lots (Ezra Klein)","T432":"Brad Gerstner (Breakfast Club)","T433":"Jordi Visser","T434":"Jensen Huang (Senate Banking hearing)","T435":"Tesla (annual meeting)","T436":"The Compound and Friends (Saccocia, Lamont)","T437":"Animal Spirits (Batnick, Carlson)","T438":"Moonshots (Diamandis)","T439":"Dwarkesh Patel","T440":"a16z (Max Spero, Pangram)","T441":"Invest Like the Best (Michael Dell)","T442":"Odd Lots (Bing Gordon)","T443":"Steve Eisman","T444":"Prof G Markets (Elson w/ Paul Kedrosky)","T445":"Jordi Visser","T446":"All-In","T447":"Steve Eisman","T448":"Prof G Markets (Elson)","T449":"Jordi Visser","T450":"Moonshots (Diamandis)","T451":"Sam Altman","T452":"Pomp (Mike Novogratz)","T453":"Prof G Markets (Galloway, Elson)","T454":"Steve Eisman (Moffett, Nathanson)","T455":"Prof G Markets (Elson, Zitron)","T456":"Animal Spirits (Batnick, Carlson)","T457":"Moonshots (Diamandis)","T458":"Prof G Markets (Elson/Luria)","T459":"Prof G Markets (Goswami, Gapen)","T460":"Odd Lots (Anna Wong)","T461":"Invest Like the Best (Ben & Asher Spector)","T462":"a16z (Jai Malik, Amca)","T463":"Dario Amodei","T464":"Gavin Baker","T465":"Demis Hassabis","T466":"Sam Altman","T467":"Elon Musk","T468":"Broadcom (earnings)","T469":"Fed (FOMC/Warsh)","T470":"Odd Lots (Gorjan Alagic)","T471":"Odd Lots (Jake Sherman)","T472":"Odd Lots (Nicholas Mulder)","T473":"Prof G Markets (George Noble)","T474":"The Compound and Friends (Tom Lee)","T475":"The Compound (Parker, Crawford)","T476":"a16z (Nicole Fitzgerald, Tacit)","T477":"Jordi Visser","T478":"All-In","T479":"Moonshots (Diamandis)","T480":"a16z (Benedict Evans)","T481":"Steve Eisman","T482":"Ed Elson (Prof G)","T483":"SemiAnalysis","T484":"Bill Gates and Brad Gerstner (CNBC)","T485":"Jordi Visser","T486":"Jordi Visser","T487":"Dario Amodei","T488":"Steve Eisman (w/ Rob Oliver)","T489":"Prof G Markets (Galloway, Elson)","T490":"a16z (Reid Hoffman)","T491":"The Compound (Nick Colas, Jessica Rabe)","T492":"Pomp (Clement Delangue)","T493":"Odd Lots (Lina Khan)","T494":"Oracle (earnings)","T495":"Prof G Markets (Bremmer, Soffer)","T496":"a16z (Alan Waxman)","T497":"Invest Like the Best (Todd Combs)","T498":"Animal Spirits (The Compound)","T499":"The Compound (WAYT)","T500":"Moonshots (Diamandis)","T501":"Prof G Markets (Elson w/ Paul Kedrosky)","T502":"Jordi Visser","T503":"Andy Jassy (All-In)","T504":"Odd Lots (Erik Bernhardsson)","T505":"Prof G Markets (Elson w/ John Foley)","T506":"a16z (Big Ideas 2027)"};
 const srcOf=t=>LIBSRC[t.id]||(t.title||"").split(/ [—–-] | on | w\//)[0].trim();
 const addNum=t=>parseInt(String(t.id).replace(/\D/g,""),10)||0;
 let libMode="added";
